@@ -1,0 +1,8 @@
+{
+  "appId": "be.dwkwelding.app",
+  "appName": "DWK Welding Solutions",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#ffffff"
+  }
+}

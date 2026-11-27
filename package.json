@@ -1,0 +1,16 @@
+{
+  "name": "dwk-welding-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DWK Welding Solutions - Android app",
+  "scripts": {
+    "sync": "cap sync android",
+    "open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/cli": "^7.6.11",
+    "@capacitor/core": "^7.6.11",
+    "@capacitor/ios": "^7.6.11"
+  }
+}

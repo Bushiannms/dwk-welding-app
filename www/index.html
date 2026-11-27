@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>DWK Welding Solutions</title>
+<link rel="icon" type="image/svg+xml" href="img/icon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-title" content="DWK">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: dwk-welding.be in je broekzak: zakelijk, helder, technisch
+   IDEA: de site zelf, als app: witte kop met logo, fototegels met grijze titelband, blauwe knoppen in kapitalen
+   PICTURE: echte DWK-foto's (laserlassen, cobot, tractoren) uit de site
+   COLOUR and TYPE: wit, DWK-blauw #4B99D9, inkt #172029, grijs #F3F3F3/#F7F7F7; Mulish (dicht bij Museo Sans)
+   LAYOUT: app-shell: kop, view, footer zoals de site, tabbalk onderaan; 2 kolommen tegels op gsm, 4 op breed */
+:root{color-scheme:light;--blue:#4b99d9;--blue2:#3a86c4;--ink:#172029;--mute:#757575;--line:#e6e6e6;--gray:#f3f3f3;--foot:#f7f7f7;--bg:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Mulish,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,h3{font-weight:800;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,7vw,48px)}h2{font-size:clamp(24px,5vw,32px);color:var(--blue);margin-bottom:16px}h3{font-size:19px;color:var(--blue);font-weight:700}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;padding:calc(8px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 8px max(16px,env(safe-area-inset-left));background:#fff;border-bottom:1px solid var(--line)}
+.logo{display:block;height:44px;width:auto}
+header a{flex:1;display:flex}
+.lang{display:flex;gap:2px;background:var(--gray);border-radius:4px;padding:3px}
+.lang button{border:0;background:none;min-width:40px;min-height:38px;border-radius:3px;font-weight:700;font-size:14px;letter-spacing:.08em;cursor:pointer;color:var(--ink)}
+.lang button[aria-pressed=true]{background:var(--blue);color:#fff}
+main{min-height:60vh}
+.view{display:none}.view.on{display:block}
+@keyframes in{from{opacity:0}}
+@media(prefers-reduced-motion:reduce){.view.on{animation:none}}
+.wrap{max-width:1200px;margin:0 auto;padding:clamp(28px,5vw,56px) max(5vw,16px)}
+.grayband{background:var(--gray)}
+.hero{position:relative;min-height:clamp(340px,62vh,560px);display:flex;align-items:center;color:#fff;background:#2b2b2b url(img/hero.jpg) 8% 75%/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,20,26,.72),rgba(15,20,26,.25) 70%,rgba(15,20,26,.1))}
+.hero .wrap{position:relative;width:100%}
+.hero p{font-size:18px;max-width:34ch;margin:14px 0 26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:3px;border:2px solid var(--blue);background:var(--blue);color:#fff;text-decoration:none;font-weight:600;font-size:15px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;text-align:center}
+.btn:hover{background:var(--blue2);border-color:var(--blue2)}
+.btn.ghost{background:transparent;color:var(--blue)}
+.hero .btn.ghost{color:#fff;border-color:#fff}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.status{display:flex;align-items:center;gap:12px;background:#fff;border-left:4px solid var(--blue);padding:14px 16px;box-shadow:0 2px 14px rgba(0,0,0,.06)}
+.dot{width:12px;height:12px;border-radius:50%;flex:none;background:#b9b9b9}.dot.open{background:#36a76a;box-shadow:0 0 0 4px rgba(54,167,106,.18)}
+.quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.qa{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-decoration:none;background:#fff;border:1px solid var(--line);padding:14px 6px;min-height:88px;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;text-align:center;cursor:pointer}
+.qa svg{width:28px;height:28px;stroke:var(--blue);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:760px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}}
+.tile{position:relative;display:block;aspect-ratio:3/4;overflow:hidden;text-decoration:none;background:#333}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.tile:hover img{transform:scale(1.05)}
+.tile span{position:absolute;left:0;right:0;top:0;padding:10px 8px;background:rgba(70,74,80,.72);color:#fff;font-size:clamp(17px,4.4vw,24px);font-weight:600;line-height:1.15;text-align:center;hyphens:auto}
+.search{width:100%;min-height:50px;font-size:16px;padding:0 14px;border:1px solid #d6d6d6;border-radius:3px;margin-bottom:18px;background:#fff}
+.cards{display:grid;gap:16px}
+@media(min-width:700px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.cards.c4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.card{background:#fff;padding:22px;display:flex;flex-direction:column;gap:8px}
+.card p{margin:0}
+.card .btns{margin-top:auto;padding-top:10px}
+.brands{display:flex;flex-wrap:wrap;gap:8px}
+.brands span{font-weight:800;font-size:15px;padding:8px 12px;background:#fff;border:1px solid var(--line);letter-spacing:.04em}
+.detail-img{width:100%;max-height:380px;object-fit:cover;display:block}
+.split{display:grid;gap:28px}
+@media(min-width:820px){.split{grid-template-columns:1fr 1fr;align-items:start}}
+.models{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 22px;padding:0;list-style:none}
+.models li{padding:7px 12px;background:var(--gray);font-size:14px;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:8px 0 24px}
+@media(min-width:600px){.pgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1000px){.pgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.prod{display:flex;flex-direction:column;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);padding:10px 8px 14px;text-align:center;cursor:pointer;font:inherit;color:inherit}
+.prod img{width:100%;aspect-ratio:1;object-fit:contain}
+.prod b{font-weight:500;font-size:14px;letter-spacing:.06em;text-transform:uppercase;line-height:1.35}
+.prod small{color:var(--blue);font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.back{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--blue);font-weight:700;text-decoration:none;margin-bottom:8px}
+form{display:grid;gap:14px;max-width:620px}
+label{display:grid;gap:4px;font-weight:700;font-size:15px}
+input,select,textarea{min-height:50px;font-size:16px;padding:10px 12px;border:1px solid #d6d6d6;border-radius:3px;background:#fff;font-weight:400}
+textarea{min-height:130px;resize:vertical}
+.req{color:#c0392b}
+.out{display:none;gap:12px;max-width:620px;margin-top:20px;background:var(--gray);padding:18px}
+.out.on{display:grid}
+.out pre{white-space:pre-wrap;margin:0;font:15px/1.55 Mulish,sans-serif;background:#fff;padding:14px}
+.small{font-size:14px;color:var(--mute)}
+footer{background:var(--foot);color:var(--mute)}
+footer .wrap{display:grid;gap:26px;padding-bottom:calc(110px + env(safe-area-inset-bottom))}
+@media(min-width:760px){footer .wrap{grid-template-columns:repeat(3,minmax(0,1fr))}}
+footer h3{font-weight:600;font-size:21px;margin-bottom:10px}
+footer p{margin:0}
+footer a{text-decoration:none}
+.hours{display:grid;grid-template-columns:auto auto;gap:2px 18px;justify-content:start}
+.hours i{font-style:italic;color:#555}.hours b{font-weight:400;white-space:nowrap}
+.hours .today{color:var(--blue);font-weight:700}
+.kmo{display:inline-block;margin-top:14px;background:#3c9a4a;color:#fff;padding:8px 14px;font-size:12px;line-height:1.3}
+.kmo strong{display:block;font-size:15px;letter-spacing:.04em}
+.social{display:flex;gap:10px;margin-top:12px}
+.social a{display:grid;place-items:center;width:44px;height:44px;background:var(--ink);color:#fff;font-weight:800;border-radius:3px}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:6;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 2px;min-height:62px;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8a8f94}
+nav svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav a[aria-current=page]{color:var(--blue)}
+.top{position:fixed;right:16px;bottom:calc(76px + env(safe-area-inset-bottom));z-index:6;width:52px;height:52px;border:0;background:var(--blue);color:#fff;display:grid;place-items:center;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s}
+.top.on{opacity:1;pointer-events:auto}
+.top svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:2.5}
+.toast{position:fixed;left:50%;bottom:calc(140px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:3px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s;z-index:7}
+.toast.on{opacity:1}
+</style>
+</head>
+<body>
+<header>
+  <a href="#home" aria-label="DWK Welding Solutions"><img class="logo" src="img/logo.jpg" alt="DWK welding solutions" width="300" height="117"></a>
+  <div class="lang" role="group" aria-label="Taal / Langue / Language">
+    <button data-l="nl">NL</button><button data-l="fr">FR</button><button data-l="en">EN</button>
+  </div>
+</header>
+
+<main>
+<section class="view" id="v-home">
+  <div class="hero"><div class="wrap">
+    <h1 data-i="heroT"></h1>
+    <p data-i="heroP"></p>
+    <div class="btns"><a class="btn" href="#offerte" data-i="quoteBtn"></a><a class="btn ghost" href="tel:+3251491491" data-i="call"></a></div>
+  </div></div>
+  <div class="wrap" style="padding-bottom:0">
+    <div class="status"><span class="dot" id="dot"></span><div><b id="stT"></b><div id="stS" class="small"></div></div></div>
+    <div class="quick">
+      <a class="qa" href="tel:+3251491491"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><span data-i="call"></span></a>
+      <a class="qa" href="#offerte"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg><span data-i="quote"></span></a>
+      <a class="qa" href="https://www.google.com/maps/search/?api=1&query=Krommebeekpark+7+8800+Roeselare" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span data-i="route"></span></a>
+    </div>
+  </div>
+  <div class="wrap">
+    <h2 data-i="gammaT"></h2>
+    <div class="tiles" id="homeTiles"></div>
+    <div style="margin-top:22px"><a class="btn ghost" href="#producten" data-i="allProd"></a></div>
+  </div>
+  <div class="grayband"><div class="wrap">
+    <h2 data-i="whyT"></h2>
+    <div class="cards c4" id="why"></div>
+    <h3 style="margin:28px 0 12px" data-i="brandsT"></h3>
+    <div class="brands" id="brands"></div>
+  </div></div>
+</section>
+
+<section class="view" id="v-producten"><div class="wrap">
+  <h2 data-i="prodT"></h2>
+  <input class="search" id="q" type="search" autocomplete="off">
+  <div class="tiles" id="prods"></div>
+  <p id="none" hidden data-i="none"></p>
+</div></section>
+
+<section class="view" id="v-detail"><div class="wrap">
+  <a class="back" href="#producten">‹ <span data-i="prodT"></span></a>
+  <div class="split">
+    <img class="detail-img" id="dImg" alt="">
+    <div>
+      <h1 id="dT" style="color:var(--blue);font-size:clamp(28px,6vw,42px);margin-bottom:12px"></h1>
+      <p id="dP" style="margin:0 0 14px"></p>
+      <h3 data-i="rangeT" style="color:var(--ink);font-size:17px"></h3>
+      <div class="pgrid" id="dG"></div><ul class="models" id="dM"></ul>
+      <div class="btns"><button class="btn" type="button" id="dAsk" data-i="quoteBtn"></button><a class="btn ghost" id="dWeb" target="_blank" rel="noopener" data-i="more"></a></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="view" id="v-service">
+  <div class="grayband"><div class="wrap">
+    <h2 data-i="servT"></h2>
+    <div class="cards" id="servs"></div>
+  </div></div>
+  <div class="wrap">
+    <h2 data-i="trainT"></h2>
+    <div class="cards" id="trains"></div>
+  </div>
+</section>
+
+<section class="view" id="v-offerte"><div class="wrap">
+  <h2 data-i="quoteT"></h2>
+  <p style="margin:-6px 0 20px" data-i="quoteP"></p>
+  <form id="f" novalidate>
+    <label><span><span data-i="fName"></span> <span class="req">*</span></span><input id="fn" required autocomplete="name"></label>
+    <label><span data-i="fComp"></span><input id="fc" autocomplete="organization"></label>
+    <label><span><span data-i="fPhone"></span> <span class="req">*</span></span><input id="fp" type="tel" required autocomplete="tel"></label>
+    <label><span data-i="fMail"></span><input id="fe" type="email" autocomplete="email"></label>
+    <label><span data-i="fInt"></span><select id="fi"></select></label>
+    <label><span><span data-i="fMsg"></span> <span class="req">*</span></span><textarea id="fm" required></textarea></label>
+    <p id="err" class="req" hidden data-i="err" style="margin:0"></p>
+    <div><button class="btn" type="submit" data-i="fSend"></button></div>
+  </form>
+  <div class="out" id="out">
+    <b data-i="readyT"></b>
+    <pre id="msg"></pre>
+    <div class="btns">
+      <a class="btn" id="mail" data-i="mailBtn"></a>
+      <button class="btn ghost" id="copy" type="button" data-i="copy"></button>
+    </div>
+    <p class="small" style="margin:0"><span data-i="mailHint"></span> info@dwk-welding.be · +32 51 491 491</p>
+  </div>
+</div></section>
+
+<section class="view" id="v-contact"><div class="wrap">
+  <h2>Contact</h2>
+  <div class="split">
+    <div>
+      <p style="margin:0 0 6px"><b>DWK Welding Solutions</b> (DWK bv)</p>
+      <p style="margin:0">Krommebeekpark 7<br>8800 Roeselare</p>
+      <p style="margin:12px 0 0"><a href="tel:+3251491491" style="color:var(--blue);font-weight:700;text-decoration:none">+32 51 491 491</a><br><a href="mailto:info@dwk-welding.be" style="color:var(--blue);font-weight:700;text-decoration:none">info@dwk-welding.be</a></p>
+      <div class="btns" style="margin-top:20px">
+        <a class="btn" href="tel:+3251491491" data-i="call"></a>
+        <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Krommebeekpark+7+8800+Roeselare" target="_blank" rel="noopener" data-i="route"></a>
+      </div>
+    </div>
+    <div>
+      <h3 data-i="hoursT" style="margin-bottom:8px"></h3>
+      <div class="hours" id="hours2"></div>
+      <div class="btns" style="margin-top:22px">
+        <a class="btn ghost" href="https://dwk-welding.be/catalogus/" target="_blank" rel="noopener" data-i="cat"></a>
+        <a class="btn ghost" href="https://dwk-welding.be/vacatures/" target="_blank" rel="noopener">Jobs</a>
+        <a class="btn ghost" href="https://dwk-welding.be/nieuws/" target="_blank" rel="noopener" data-i="news"></a>
+      </div>
+    </div>
+  </div>
+  <p class="small" style="margin-top:26px" data-i="install"></p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div>
+    <h3 data-i="contactT"></h3>
+    <p>Krommebeekpark 7<br>8800 Roeselare</p>
+    <p style="margin-top:12px"><a href="tel:+3251491491">+32 51 491 491</a><br><a href="mailto:info@dwk-welding.be">info@dwk-welding.be</a></p>
+    <div class="social"><a href="https://www.facebook.com/DWKwelding" target="_blank" rel="noopener" aria-label="Facebook">f</a><a href="https://www.linkedin.com/company/dwk-welding/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a></div>
+  </div>
+  <div>
+    <h3 data-i="hoursT"></h3>
+    <div class="hours" id="hours"></div>
+  </div>
+  <div>
+    <h3>DWK</h3>
+    <p data-i="footAbout"></p>
+    <div class="kmo"><span data-i="kmo1"></span><strong>KMO-PORTEFEUILLE</strong></div>
+  </div>
+</div></footer>
+
+<nav aria-label="Menu">
+  <a href="#home"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span data-i="nHome"></span></a>
+  <a href="#producten"><svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4zM3 7v10l9 4 9-4V7M12 11v10"/></svg><span data-i="nProd"></span></a>
+  <a href="#service"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8V21h3.2l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.4-.5-.5-2.4z"/></svg><span data-i="nServ"></span></a>
+  <a href="#offerte"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg><span data-i="nQuote"></span></a>
+  <a href="#contact"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span>Contact</span></a>
+</nav>
+<button class="top" id="top" type="button" aria-label="Naar boven"><svg viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg></button>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const S='https://dwk-welding.be';
+const T={
+nl:{heroT:'Betere lassen, vlottere processen & meer winst',heroP:'Uw partner voor lasapparatuur, lastoebehoren en lastechnisch advies. Dagelijkse levering met eigen bestelwagens.',quoteBtn:'Offerte opvragen',call:'Bel ons',quote:'Offerte',route:'Route',gammaT:'Een greep uit ons ruime gamma',allProd:'Alle producten',whyT:'Met DWK haalt u meer uit uw bedrijf',brandsT:'Onze merken',prodT:'Producten',servT:'Ondersteuning',trainT:'Opleidingen',search:'Zoek een product of merk…',none:'Geen resultaten. Bel ons gerust, we hebben een grote stock.',more:'Meer info',ask:'Aanvragen',rangeT:'Uit ons gamma',quoteT:'Offerte of vraag',quoteP:'Vul in wat u nodig hebt. Wij nemen snel contact met u op.',fName:'Naam',fComp:'Bedrijf',fPhone:'Telefoon',fMail:'E-mail',fInt:'Interesse',fMsg:'Bericht',fSend:'Bericht klaarmaken',err:'Vul naam, telefoon en bericht in.',readyT:'Uw bericht staat klaar',mailBtn:'Verstuur per e-mail',copy:'Kopiëren',copied:'Gekopieerd',mailHint:'Opent uw e-mail niet? Kopieer het bericht en stuur het naar',hoursT:'Openingsuren',cat:'Catalogus',news:'Nieuws',contactT:'Contacteer ons',open:'Nu open',closed:'Nu gesloten',until:'tot',opens:'Opent',today:'vandaag',tomorrow:'morgen',appt:'op afspraak',shut:'gesloten',install:'Tip: open deze app in uw browser en kies "Toevoegen aan startscherm" om ze als app te installeren.',footAbout:'Modern en dynamisch bedrijf in Roeselare met technische kennis, service en een grote stock.',kmo1:'Dienstverlener voor de',nHome:'Start',nProd:'Producten',nServ:'Service',nQuote:'Offerte',general:'Algemene vraag',days:['Zondag','Maandag','Dinsdag','Woensdag','Donderdag','Vrijdag','Zaterdag'],mt:'Maandag tot donderdag',hol:'Zon- en feestdagen',subj:'Offerteaanvraag via app',
+why:[['Technische kennis','Eigen lastechnisch ingenieursbureau: normering, kwalificatie en projectbegeleiding.'],['Grote stock','Toevoegmateriaal, toortsen en onderdelen direct leverbaar.'],['Eigen levering','Dagelijkse levering met eigen bestelwagens.'],['Eigen service atelier','Onderhoud, herstelling en kalibratie, ook van toestellen die niet bij ons gekocht zijn.']]},
+fr:{heroT:'De meilleures soudures, des process plus fluides et plus de profit',heroP:'Votre partenaire en matériel de soudage, accessoires et conseil technique. Livraison quotidienne avec nos propres camionnettes.',quoteBtn:'Demander un devis',call:'Appelez-nous',quote:'Devis',route:'Itinéraire',gammaT:'Un aperçu de notre large gamme',allProd:'Tous les produits',whyT:'Avec DWK, tirez plus de votre entreprise',brandsT:'Nos marques',prodT:'Produits',servT:'Support',trainT:'Formations',search:'Chercher un produit ou une marque…',none:'Aucun résultat. Appelez-nous, nous avons un grand stock.',more:"Plus d'infos",ask:'Demander',rangeT:'Dans notre gamme',quoteT:'Devis ou question',quoteP:'Indiquez ce dont vous avez besoin. Nous vous recontactons rapidement.',fName:'Nom',fComp:'Entreprise',fPhone:'Téléphone',fMail:'E-mail',fInt:'Intérêt',fMsg:'Message',fSend:'Préparer le message',err:'Indiquez nom, téléphone et message.',readyT:'Votre message est prêt',mailBtn:'Envoyer par e-mail',copy:'Copier',copied:'Copié',mailHint:"Votre e-mail ne s'ouvre pas ? Copiez le message et envoyez-le à",hoursT:"Heures d'ouverture",cat:'Catalogue',news:'Actualités',contactT:'Contactez-nous',open:'Ouvert',closed:'Fermé',until:"jusqu'à",opens:'Ouvre',today:"aujourd'hui",tomorrow:'demain',appt:'sur rendez-vous',shut:'fermé',install:"Astuce : ouvrez l'app dans votre navigateur et choisissez « Ajouter à l'écran d'accueil ».",footAbout:'Entreprise moderne et dynamique à Roeselare : expertise technique, service et grand stock.',kmo1:'Prestataire agréé',nHome:'Accueil',nProd:'Produits',nServ:'Service',nQuote:'Devis',general:'Question générale',days:['Dimanche','Lundi','Mardi','Mercredi','Jeudi','Vendredi','Samedi'],mt:'Lundi à jeudi',hol:'Dimanches et jours fériés',subj:"Demande de devis via l'app",
+why:[['Expertise technique','Bureau d’ingénierie en soudage : normes, qualifications et suivi de projet.'],['Grand stock','Métal d’apport, torches et pièces livrables directement.'],['Livraison propre','Livraison quotidienne avec nos camionnettes.'],['Atelier de service','Entretien, réparation et calibrage, même pour du matériel acheté ailleurs.']]},
+en:{heroT:'Better welds, smoother processes and more profit',heroP:'Your partner for welding equipment, accessories and welding engineering. Daily delivery with our own vans.',quoteBtn:'Request a quote',call:'Call us',quote:'Quote',route:'Directions',gammaT:'A selection from our wide range',allProd:'All products',whyT:'With DWK you get more out of your business',brandsT:'Our brands',prodT:'Products',servT:'Support',trainT:'Training',search:'Search a product or brand…',none:'No results. Give us a call, we keep a large stock.',more:'More info',ask:'Request',rangeT:'From our range',quoteT:'Quote or question',quoteP:'Tell us what you need. We will get back to you quickly.',fName:'Name',fComp:'Company',fPhone:'Phone',fMail:'Email',fInt:'Interest',fMsg:'Message',fSend:'Prepare message',err:'Please fill in name, phone and message.',readyT:'Your message is ready',mailBtn:'Send by email',copy:'Copy',copied:'Copied',mailHint:"Email app didn't open? Copy the message and send it to",hoursT:'Opening hours',cat:'Catalogue',news:'News',contactT:'Contact us',open:'Open now',closed:'Closed now',until:'until',opens:'Opens',today:'today',tomorrow:'tomorrow',appt:'by appointment',shut:'closed',install:'Tip: open this app in your browser and choose "Add to Home screen" to install it.',footAbout:'Modern, dynamic company in Roeselare with technical know-how, service and a large stock.',kmo1:'Approved provider for',nHome:'Home',nProd:'Products',nServ:'Service',nQuote:'Quote',general:'General question',days:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],mt:'Monday to Thursday',hol:'Sundays and holidays',subj:'Quote request via app',
+why:[['Technical know-how','In-house welding engineering: standards, qualification and project support.'],['Large stock','Filler metals, torches and parts ready to ship.'],['Own delivery','Daily delivery with our own vans.'],['Own service workshop','Maintenance, repair and calibration, even for equipment bought elsewhere.']]}
+};
+// [key, img, url, title{nl,fr,en}, desc{nl,fr,en}, models, home?]
+const P=[
+['lasapparaten','t-lasapparaten','/kemppi/',{nl:'Lasapparaten',fr:'Postes à souder',en:'Welding machines'},{nl:'Kemppi lasapparaten voor elektrode (MMA), halfautomaat (MIG/MAG) en TIG.',fr:'Postes Kemppi pour électrode (MMA), semi-auto (MIG/MAG) et TIG.',en:'Kemppi machines for stick (MMA), MIG/MAG and TIG welding.'},['Minarc 150','Minarc Evo 180','Master S 400/500','Kempact MIG 2530','Minarc MIG Auto 190/220','Minarc M 223 Auto','Minarc M 223P Auto','Master M','Master M Pulse','Kempact RA','FastMig X3','FastMig X3 Pulse','FastMig X5','FastMig X5 Pulse','Minarc T DC','Minarc T AC/DC','Master T DC','Master T AC/DC','MOST Pontig 200 AC/DC'],1],
+['plasma','t-plasma','/hypertherm-plasmasnijder-kopen/',{nl:'Plasmasnijden',fr:'Découpe plasma',en:'Plasma cutting'},{nl:'Hypertherm Powermax plasmasnijders voor werkplaats en werf.',fr:'Découpeurs plasma Hypertherm Powermax pour atelier et chantier.',en:'Hypertherm Powermax plasma cutters for shop and site.'},['Powermax 30 AIR','Powermax 33 XP','Powermax 45 SYNC','Powermax 65 SYNC','Powermax 85 SYNC','Powermax 105 SYNC','Powermax 125'],1],
+['laser','t-laser','/laserlassen/',{nl:'Laserlassen',fr:'Soudage laser',en:'Laser welding'},{nl:'Kemppi en THEO laser lastoestellen, met de juiste laserlashelmen en -brillen.',fr:'Postes laser Kemppi et THEO, avec masques et lunettes laser adaptés.',en:'Kemppi and THEO laser welders, with matching laser helmets and glasses.'},['Kemppi FastBeam 3 3000W','THEO MA1-45 1200W','THEO MA1-65 1500W','MOST Pyxar laserlashelm','Optrel Panoramaxx Hybrid','Optrel Panoramaxx L','MOST laserbril'],1],
+['lastafels','t-lastafels','/demmeler-lastafels/',{nl:'Lastafels',fr:'Tables de soudage',en:'Welding tables'},{nl:'Originele Demmeler las- en opspantafels, uitbreidbaar met poten, opspansets en toebehoren.',fr:'Tables de soudage et de bridage Demmeler, extensibles avec pieds, kits de bridage et accessoires.',en:'Original Demmeler welding and clamping tables, expandable with legs, clamping sets and accessories.'},['Ø16 lichte toepassingen','Ø22 middelzwaar','Ø28 zwaar','Tafelpoten','Opspansets','Toebehoren'],1],
+['lashelmen','t-lashelmen','/lashelmen/',{nl:'Lashelmen',fr:'Masques de soudage',en:'Welding helmets'},{nl:'Optrel en 3M Speedglas: automatische lasfilters, verseluchtsystemen en laserfilters.',fr:'Optrel et 3M Speedglas : filtres automatiques, air frais et filtres laser.',en:'Optrel and 3M Speedglas: auto-darkening, fresh-air and laser filters.'},['Optrel Crystal 2.0 Airflow','Optrel Helix 2.5 Swiss Air','3M Speedglas G5-01','Optrel Swiss Air','Optrel Sphere X','Optrel Crystal 2.0','Optrel Helix 2.5','Tecmen Clearlens 900'],1],
+['afzuiging','t-afzuiging','/lasrookafzuiging/',{nl:'Lasrookafzuiging',fr:'Aspiration des fumées',en:'Fume extraction'},{nl:'Plymovent afzuiging bij de bron en ruimtelijke afzuiging, van engineering tot ingebruikstelling.',fr:'Aspiration Plymovent à la source et ambiante, de l’étude à la mise en service.',en:'Plymovent source and ambient extraction, from engineering to commissioning.'},['MobileGo','MobileGo Plus','MobilePro','KUA afzuigarm','EconomyArm','Ruimtelijke afzuiging'],1],
+['cobot','t-cobot','/cobot-lassen/',{nl:'Cobot lasrobots',fr:'Robots cobot',en:'Cobot welding'},{nl:'Programmeren met de hand, zonder software-kennis. Herkent elke Kemppi lasbron. Vraag een demo.',fr:'Programmation à la main, sans connaissances logicielles. Compatible Kemppi. Demandez une démo.',en:'Programme by hand, no software skills needed. Works with any Kemppi power source. Ask for a demo.'},['DWK cobot','Kemppi integratie','Demo op aanvraag'],1],
+['toevoeg','t-toevoeg','/lasdraad-toevoegmateriaal-kopen/',{nl:'Toevoegmaterialen',fr:"Métaux d'apport",en:'Filler metals'},{nl:'Lasdraad, elektroden en lasstaven voor elke lastechniek, uit stock leverbaar.',fr:'Fil, électrodes et baguettes pour chaque procédé, livrables du stock.',en:'Wire, electrodes and rods for every process, shipped from stock.'},['Viking Weld','Certilas','Kjellberg','Kobelco','Halfautomaat lasdraad','MMA elektroden','TIG lasstaven','SAW draad en flux','Hardfacing'],1],
+['manipulator','t-manipulator','/proarc-lasmanipulator/',{nl:'Manipulatoren',fr:'Positionneurs',en:'Positioners'},{nl:'ProArc lasmanipulatoren: veiliger, minder vermoeiend en efficiënter rondom lassen.',fr:'Positionneurs ProArc : souder tout autour, plus sûr et moins fatigant.',en:'ProArc positioners: safer, less tiring, more efficient all-round welding.'},['ProArc'],0],
+['autogeen','t-autogeen','/autogeen-lassen-en-snijden/',{nl:'Autogeeninstallaties',fr:'Oxycoupage',en:'Oxy-fuel'},{nl:'Gloor en GCE: branders, reduceerventielen, slangen en veiligheid.',fr:'Gloor et GCE : chalumeaux, détendeurs, tuyaux et sécurité.',en:'Gloor and GCE: torches, regulators, hoses and safety.'},['Reduceerventielen','Las- en snijbranders','Veiligheidsvoorzieningen','Snelkoppelingen','Tweelingslangen','Gloor','GCE'],0],
+['beveling','t-beveling','/bevel-afschuin-apparatuur/',{nl:'Beveling apparatuur',fr:'Chanfreinage',en:'Bevelling'},{nl:'Exclusief verdeler van Promotech: afschuinen van plaat en buis zonder warmte-inbreng.',fr:'Distributeur exclusif Promotech : chanfreinage tôle et tube sans apport de chaleur.',en:'Exclusive Promotech distributor: plate and pipe bevelling with no heat input.'},['BM6','BM7','BM18','BM18A','BM21','BM25','BM25S','BM30','PRO 2PB','PRO 5PB'],0],
+['toortsen','t-toortsen','/lastoortsen/',{nl:'Lastoortsen',fr:'Torches',en:'Welding torches'},{nl:'Binzel, Trafimet en Kemppi toortsen. Ons service atelier herstelt ook uw oude toortsen.',fr:'Torches Binzel, Trafimet et Kemppi. Notre atelier répare aussi vos anciennes torches.',en:'Binzel, Trafimet and Kemppi torches. Our workshop also repairs your old torches.'},['Abicor Binzel','Trafimet','Kemppi','Verlengde toortsen','Roteerbare halzen'],0],
+['bescherming','t-bescherming','/diversen/',{nl:'Beschermingsmateriaal',fr:'Protection',en:'Protective gear'},{nl:'Cepro en Weldas: lasgordijnen, schermen, dekens, handschoenen en schorten.',fr:'Cepro et Weldas : rideaux, écrans, couvertures, gants et tabliers.',en:'Cepro and Weldas: curtains, screens, blankets, gloves and aprons.'},['Lasgordijnen','Anti-spat wanden','Lamellen','Lasdekens','Lasschermen','Cabinesystemen','Lashandschoenen','Lasschorten'],0],
+['tractor','t-tractor','/las-en-snij-tractor/',{nl:'Las- en snijtractoren',fr:'Tracteurs soudage/coupe',en:'Welding & cutting tractors'},{nl:'Promotech tractoren voor constante kwaliteit, hogere productiviteit en minder fouten.',fr:'Tracteurs Promotech : qualité constante, plus de productivité, moins d’erreurs.',en:'Promotech carriages: consistent quality, higher output, fewer defects.'},['Mini Spider','Gecko','Gecko battery','Scorpio battery','Lizard','Mantis battery','Rail Bull','Rail Tug','Rail Titan 2','Dragon','Dragon battery'],0],
+['stift','t-stift','/hbs-stiftlasapparaat-kopen/',{nl:'Stiftlassen',fr:'Soudage de goujons',en:'Stud welding'},{nl:'HBS stiftlasapparatuur: al meer dan 40 jaar toonaangevend.',fr:'Matériel HBS : référence depuis plus de 40 ans.',en:'HBS stud welding: a leader for over 40 years.'},['HBS IT 2002','HBS Visar 650 & 1200','HBS CDi Heavy Duty','HBS CDi 502'],0],
+['puntlas','t-puntlas','/puntlasapparaten/',{nl:'Puntlasapparatuur',fr:'Soudage par points',en:'Spot welding'},{nl:'Tecna puntlasapparatuur en toebehoren.',fr:'Matériel de soudage par points Tecna et accessoires.',en:'Tecna spot welding equipment and accessories.'},['Stationaire puntlasmachines','Puntlastangen','Tafelmodel','Verrijdbare puntlasmachines','Toebehoren'],0]
+];
+const SV=[
+['/lastechnisch-ingenieursbureau/',{nl:'Onderhoud, herstelling en kalibratie',fr:'Entretien, réparation et calibrage',en:'Maintenance, repair and calibration'},{nl:'Eigen service atelier voor toortsen en lasapparatuur.',fr:'Atelier propre pour torches et postes.',en:'Own workshop for torches and machines.'}],
+['/projectondersteuning/',{nl:'Projectondersteuning',fr:'Support de projet',en:'Project support'},{nl:'Lastechnische begeleiding van uw project.',fr:'Accompagnement technique de votre projet.',en:'Welding engineering support for your project.'}],
+['/normeringen/',{nl:'Normeringen',fr:'Normes',en:'Standards'},{nl:'Hulp bij normen en codes.',fr:'Aide pour normes et codes.',en:'Help with standards and codes.'}],
+['/lasserskwalificatie/',{nl:'Lasserskwalificatie',fr:'Qualification des soudeurs',en:'Welder qualification'},{nl:'Kwalificatietesten voor uw lassers.',fr:'Tests de qualification pour vos soudeurs.',en:'Qualification testing for your welders.'}],
+['/niet-destructief-onderzoek/',{nl:'Niet-destructief lasonderzoek',fr:'Contrôle non destructif',en:'Non-destructive testing'},{nl:'NDO van uw lasnaden.',fr:'CND de vos soudures.',en:'NDT of your welds.'}],
+['/projectspecifiek-toevoegmateriaal/',{nl:'Projectspecifiek toevoegmateriaal',fr:"Métal d'apport spécifique",en:'Project-specific filler'},{nl:'Ook hardfacing: veel soorten hardlasdraad standaard op stock.',fr:'Y compris le rechargement dur : large stock.',en:'Including hardfacing: many hardfacing wires in stock.'}]
+];
+const TR=[
+[{nl:'Visueel lasinspecteur',fr:'Inspecteur visuel de soudure',en:'Visual welding inspector'},{nl:'Leer lasnaden visueel beoordelen.',fr:'Apprendre à évaluer visuellement les soudures.',en:'Learn to assess welds visually.'}],
+[{nl:'International Welding Technologist (IWT)',fr:'International Welding Technologist (IWT)',en:'International Welding Technologist (IWT)'},{nl:'Internationale opleiding lastechnicus.',fr:'Formation internationale de technologue.',en:'International welding technologist course.'}]
+];
+const IMG={'Minarc 150':'minarc-150','Minarc Evo 180':'minarc-evo-180','Master S 400/500':'master-s','Kempact MIG 2530':'kempact-2530','Minarc MIG Auto 190/220':'minarc-mig-auto','Minarc M 223 Auto':'minarc-m-223','Minarc M 223P Auto':'minarc-m-223p','Master M':'master-m','Master M Pulse':'master-m-pulse','Kempact RA':'kempact-ra','FastMig X3':'fastmig-x3','FastMig X3 Pulse':'fastmig-x3-pulse','FastMig X5':'fastmig-x5','FastMig X5 Pulse':'fastmig-x5-pulse','Minarc T DC':'minarc-t-dc','Minarc T AC/DC':'minarc-t-acdc','Master T DC':'master-t-dc','Master T AC/DC':'master-t-acdc','MOST Pontig 200 AC/DC':'pontig-200',
+'Powermax 30 AIR':'pm30','Powermax 33 XP':'pm33','Powermax 45 SYNC':'pm45','Powermax 65 SYNC':'pm65','Powermax 85 SYNC':'pm85','Powermax 105 SYNC':'pm105','Powermax 125':'pm125',
+'Kemppi FastBeam 3 3000W':'fastbeam','THEO MA1-45 1200W':'theo45','THEO MA1-65 1500W':'theo65','MOST Pyxar laserlashelm':'pyxar','Optrel Panoramaxx Hybrid':'panoramaxx-h','Optrel Panoramaxx L':'panoramaxx-l','MOST laserbril':'laserbril',
+'Ø16 lichte toepassingen':'d16','Ø22 middelzwaar':'d22','Ø28 zwaar':'d28','Tafelpoten':'poten','Opspansets':'opspan','Toebehoren':'toebeh',
+'Optrel Crystal 2.0 Airflow':'crystal-air','Optrel Helix 2.5 Swiss Air':'helix-air','3M Speedglas G5-01':'speedglas','Optrel Swiss Air':'swiss-air','Optrel Sphere X':'sphere-x','Optrel Crystal 2.0':'crystal','Optrel Helix 2.5':'helix','Tecmen Clearlens 900':'tecmen',
+'MobileGo':'mobilego','MobileGo Plus':'mobilego-plus','MobilePro':'mobilepro',
+'ProArc':'proarc','Abicor Binzel':'toortsen','Stationaire puntlasmachines':'tecna',
+'BM6':'bm6','BM7':'bm7','BM18':'bm18','BM18A':'bm18a','BM21':'bm21','BM25':'bm25','BM25S':'bm25s','BM30':'bm30','PRO 2PB':'pro2pb','PRO 5PB':'pro5pb',
+'Mini Spider':'mini-spider','Gecko':'gecko','Gecko battery':'gecko-b','Scorpio battery':'scorpio','Lizard':'lizard','Mantis battery':'mantis','Rail Bull':'rail-bull','Rail Tug':'rail-tug','Rail Titan 2':'rail-titan','Dragon':'dragon','Dragon battery':'dragon-b',
+'HBS IT 2002':'it2002','HBS Visar 650 & 1200':'visar','HBS CDi Heavy Duty':'cdi-hd','HBS CDi 502':'cdi502'};
+const NEW=new Set(['Minarc 150','Minarc M 223 Auto','Minarc M 223P Auto','FastMig X3','FastMig X3 Pulse','MOST Pontig 200 AC/DC','Master T AC/DC','Master T DC','Powermax 33 XP','Kemppi FastBeam 3 3000W','Optrel Panoramaxx Hybrid','Optrel Panoramaxx L','Mantis battery','BM6']);
+const BR=['Kemppi','Hypertherm','Demmeler','THEO','Binzel','Trafimet','Plymovent','Optrel','3M Speedglas','Promotech','ProArc','Kobelco','Viking Weld','Kjellberg','HBS','Tecna','Gloor','GCE','Cepro','Weldas'];
+const H={1:[8,17],2:[8,17],3:[8,17],4:[8,17],5:[8,15]};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+let L='nl';try{L=localStorage.getItem('dwk-l')||(navigator.language||'nl').slice(0,2)}catch(e){}
+if(!T[L])L='nl';
+const t=k=>T[L][k];
+const NEWL={nl:'Nieuw',fr:'Nouveau',en:'New'};
+const tile=p=>`<a class="tile" href="#${p[0]}"><img src="img/${p[1]}.jpg" alt="" loading="lazy"><span>${esc(p[3][L])}</span></a>`;
+
+function nowBE(){const p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Brussels',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());const g=k=>p.find(x=>x.type===k).value;return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),m:+g('hour')%24*60+ +g('minute')}}
+function status(){const n=nowBE(),h=H[n.d];
+  if(h&&n.m>=h[0]*60&&n.m<h[1]*60){$('dot').className='dot open';$('stT').textContent=t('open');$('stS').textContent=`${t('until')} ${h[1]}.00u`;return}
+  $('dot').className='dot';$('stT').textContent=t('closed');
+  let d=n.d,off=0;if(!(h&&n.m<h[0]*60)){do{d=(d+1)%7;off++}while(!H[d])}
+  const when=off===0?t('today'):off===1?t('tomorrow'):t('days')[d].toLowerCase();
+  $('stS').textContent=`${t('opens')} ${when} 08.00u`+((n.d===5&&n.m>=900)||n.d===6?` · ${t('days')[6]}: ${t('appt')}`:'');
+}
+function hours(){const n=nowBE();const r=[[t('mt'),'08.00u – 17.00u',n.d>=1&&n.d<=4],[t('days')[5],'08.00u – 15.00u',n.d===5],[t('days')[6],t('appt'),n.d===6],[t('hol'),t('shut'),n.d===0]];
+  const html=r.map(x=>`<i class="${x[2]?'today':''}">${esc(x[0])}</i><b class="${x[2]?'today':''}">${esc(x[1])}</b>`).join('');$('hours').innerHTML=html;$('hours2').innerHTML=html}
+function prods(){const q=$('q').value.trim().toLowerCase();
+  const list=P.filter(p=>!q||[p[3].nl,p[3].fr,p[3].en,p[4][L],p[5].join(' ')].join(' ').toLowerCase().includes(q));
+  $('prods').innerHTML=list.map(tile).join('');$('none').hidden=list.length>0}
+let cur=null;
+function detail(p){cur=p;$('dImg').src=`img/${p[1]}.jpg`;$('dT').textContent=p[3][L];$('dP').textContent=p[4][L];
+  const wi=p[5].filter(m=>IMG[m]),no=p[5].filter(m=>!IMG[m]);
+  $('dG').innerHTML=wi.map(m=>`<button class="prod" type="button" data-ask="${esc(p[3][L]+': '+m)}"><img src="img/p/${IMG[m]}.jpg" alt="${esc(m)}" loading="lazy"><b>${esc(m)}</b></button>`).join('');
+  $('dG').hidden=!wi.length;$('dM').innerHTML=no.map(m=>`<li>${esc(m)}</li>`).join('');$('dM').hidden=!no.length;$('dWeb').href=S+p[2]}
+function render(){document.documentElement.lang=L;
+  document.querySelectorAll('[data-i]').forEach(e=>{e.textContent=t(e.dataset.i)});
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
+  $('q').placeholder=t('search');$('q').setAttribute('aria-label',t('search'));
+  $('homeTiles').innerHTML=P.filter(p=>p[6]).map(tile).join('');
+  $('why').innerHTML=t('why').map(w=>`<div class="card"><h3>${esc(w[0])}</h3><p>${esc(w[1])}</p></div>`).join('');
+  $('brands').innerHTML=BR.map(b=>`<span>${esc(b)}</span>`).join('');
+  $('servs').innerHTML=SV.map(s=>`<div class="card"><h3>${esc(s[1][L])}</h3><p>${esc(s[2][L])}</p><div class="btns"><button class="btn" type="button" data-ask="${esc(s[1][L])}">${t('ask')}</button><a class="btn ghost" href="${S}${s[0]}" target="_blank" rel="noopener">${t('more')}</a></div></div>`).join('');
+  $('trains').innerHTML=TR.map(s=>`<div class="card" style="background:var(--gray)"><h3>${esc(s[0][L])}</h3><p>${esc(s[1][L])}</p><div class="btns"><button class="btn" type="button" data-ask="${esc(s[0][L])}">${t('ask')}</button><a class="btn ghost" href="${S}/opleidingen/" target="_blank" rel="noopener">${t('more')}</a></div></div>`).join('');
+  const sel=$('fi').selectedIndex;
+  $('fi').innerHTML=[t('general'),...P.map(p=>p[3][L]),...SV.map(s=>s[1][L]),...TR.map(s=>s[0][L])].map(o=>`<option>${esc(o)}</option>`).join('');
+  $('fi').selectedIndex=sel>0?sel:0;
+  if(cur)detail(cur);prods();status();hours();}
+
+const views=['home','producten','service','offerte','contact'];
+function route(){const h=location.hash.slice(1);const p=P.find(x=>x[0]===h);
+  const v=p?'detail':views.includes(h)?h:'home';if(p)detail(p);
+  ['home','producten','detail','service','offerte','contact'].forEach(x=>$('v-'+x).classList.toggle('on',x===v));
+  const tab=v==='detail'?'producten':v;
+  document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  window.scrollTo(0,0)}
+addEventListener('hashchange',route);
+addEventListener('scroll',()=>$('top').classList.toggle('on',scrollY>500),{passive:true});
+$('top').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+document.querySelector('.lang').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;L=b.dataset.l;try{localStorage.setItem('dwk-l',L)}catch(x){}render()});
+$('q').addEventListener('input',prods);
+function ask(label){let o=[...$('fi').options].findIndex(x=>x.text===label);if(o<0&&label.includes(': ')){o=[...$('fi').options].findIndex(x=>x.text===label.split(': ')[0]);const m=label.split(': ').slice(1).join(': ');if(!$('fm').value.includes(m))$('fm').value=(($('fm').value?$('fm').value+'\n':'')+m+': ')}if(o>=0)$('fi').selectedIndex=o;location.hash='offerte';setTimeout(()=>$('fn').focus(),60)}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-ask]');if(b)ask(b.dataset.ask)});
+$('dAsk').addEventListener('click',()=>{if(cur)ask(cur[3][L])});
+
+const F=['fn','fc','fp','fe','fm'];
+try{const d=JSON.parse(localStorage.getItem('dwk-f')||'{}');F.forEach(k=>{if(d[k])$(k).value=d[k]})}catch(e){}
+$('f').addEventListener('input',()=>{try{const d={};F.forEach(k=>d[k]=$(k).value);localStorage.setItem('dwk-f',JSON.stringify(d))}catch(e){}});
+$('f').addEventListener('submit',e=>{e.preventDefault();
+  const ok=['fn','fp','fm'].every(k=>$(k).value.trim());$('err').hidden=ok;if(!ok){$('out').classList.remove('on');return}
+  const v=k=>$(k).value.trim();
+  const lines=[`${t('fInt')}: ${$('fi').value}`,'',v('fm'),'',`${t('fName')}: ${v('fn')}`];
+  if(v('fc'))lines.push(`${t('fComp')}: ${v('fc')}`);lines.push(`${t('fPhone')}: ${v('fp')}`);if(v('fe'))lines.push(`${t('fMail')}: ${v('fe')}`);
+  const body=lines.join('\n');$('msg').textContent=body;
+  $('mail').href=`mailto:info@dwk-welding.be?subject=${encodeURIComponent(t('subj')+' – '+$('fi').value)}&body=${encodeURIComponent(body)}`;
+  $('out').classList.add('on');$('out').scrollIntoView({behavior:'smooth',block:'start'})});
+let tm;function toast(s){const x=$('toast');x.textContent=s;x.classList.add('on');clearTimeout(tm);tm=setTimeout(()=>x.classList.remove('on'),1800)}
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('msg').textContent);toast(t('copied'))}catch(e){const r=document.createRange();r.selectNodeContents($('msg'));const s=getSelection();s.removeAllRanges();s.addRange(r)}});
+
+if(window.Capacitor){const n=document.querySelector('[data-i="install"]');if(n)n.style.display='none'}
+render();route();setInterval(status,60000);
+}
+</script>
+</body>
+</html>

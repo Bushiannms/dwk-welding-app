@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">DWK Welding Solutions</string>
+    <string name="title_activity_main">DWK Welding Solutions</string>
+    <string name="package_name">be.dwkwelding.app</string>
+    <string name="custom_url_scheme">be.dwkwelding.app</string>
+</resources>
