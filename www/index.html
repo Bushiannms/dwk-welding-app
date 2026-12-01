@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="manifest" href="manifest.json">
 <meta name="apple-mobile-web-app-title" content="DWK">
-<style>@font-face{font-family:'Mulish';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/mulish-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Mulish';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/mulish-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Mulish';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/mulish-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Mulish';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/mulish-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Mulish';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/mulish-latin-800-normal.woff2) format('woff2')}.promo{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;align-items:center;margin-top:18px;padding:18px 20px;background:var(--ink);color:#fff;text-decoration:none;border-left:5px solid var(--blue);border-radius:3px}.promo-ic{grid-row:span 2;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--blue)}.promo-ic svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round}.promo-tx b{display:block;font-size:18px;font-weight:800}.promo-tx span{display:block;font-size:14px;opacity:.85;margin-top:2px}.promo-go{grid-column:2;justify-self:start;margin-top:6px;font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#9cc8ef}.promo-go::after{content:" →"}.promo:active{opacity:.9}
+<style>@font-face{font-family:'Mulish';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/mulish-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Mulish';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/mulish-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Mulish';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/mulish-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Mulish';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/mulish-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Mulish';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/mulish-latin-800-normal.woff2) format('woff2')}.promo{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:26px 22px 24px;background:var(--ink);color:#fff;text-decoration:none;border-top:5px solid var(--blue);border-radius:3px}.promo-ic{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--blue)}.promo-ic svg{width:28px;height:28px;fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round}.promo-tx b{display:block;font-size:21px;font-weight:800}.promo-tx span{display:block;font-size:16px;opacity:.88;margin-top:6px}.promo-go{margin-top:4px;padding:12px 22px;border-radius:3px;font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--blue)}.promo-go::after{content:" →"}.promo:active{opacity:.9}
 </style>
 <style>
 /* VOICE: dwk-welding.be in je broekzak: zakelijk, helder, technisch
@@ -28,8 +28,8 @@ h1{font-size:clamp(30px,7vw,48px)}h2{font-size:clamp(24px,5vw,32px);color:var(--
 a{color:inherit}
 button,input,select,textarea{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px}
-header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;padding:calc(8px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 8px max(16px,env(safe-area-inset-left));background:#fff;border-bottom:1px solid var(--line)}
-.logo{display:block;height:58px;width:auto}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;padding:calc(8px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 8px max(16px,env(safe-area-inset-left));background:#fff;border-bottom:3px solid var(--blue)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#333}.logo svg{width:64px;height:64px;flex:none}.logo-t{display:flex;flex-direction:column;line-height:1}.logo-t b{font-size:38px;font-weight:800;letter-spacing:.5px}.logo-t small{font-size:15px;font-weight:500;margin-top:3px;letter-spacing:.2px;white-space:nowrap}@media(max-width:390px){.logo{gap:8px}.logo svg{width:56px;height:56px}.logo-t b{font-size:33px}.logo-t small{font-size:13px}}@media(max-width:340px){.logo svg{width:48px;height:48px}.logo-t b{font-size:28px}.logo-t small{font-size:11.5px}}
 header a{flex:1;display:flex}
 .lang{display:flex;gap:2px;background:var(--gray);border-radius:4px;padding:3px}
 .lang button{border:0;background:none;min-width:40px;min-height:38px;border-radius:3px;font-weight:700;font-size:14px;letter-spacing:.08em;cursor:pointer;color:var(--ink)}
@@ -105,7 +105,7 @@ footer a{text-decoration:none}
 .social a{display:grid;place-items:center;width:44px;height:44px;background:var(--ink);color:#fff;font-weight:800;border-radius:3px}
 nav{position:fixed;left:0;right:0;bottom:0;z-index:6;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
 nav a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 2px;min-height:62px;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8a8f94}
-nav svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}nav a span{max-width:100%;overflow:hidden;text-overflow:clip;white-space:nowrap}@media(max-width:400px){nav a{font-size:10.5px;letter-spacing:.02em}}@media(max-width:340px){nav a{font-size:9.5px;letter-spacing:0}}
 nav a[aria-current=page]{color:var(--blue)}
 .top{position:fixed;right:16px;bottom:calc(76px + env(safe-area-inset-bottom));z-index:6;width:52px;height:52px;border:0;background:var(--blue);color:#fff;display:grid;place-items:center;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s}
 .top.on{opacity:1;pointer-events:auto}
@@ -116,7 +116,7 @@ nav a[aria-current=page]{color:var(--blue)}
 </head>
 <body>
 <header>
-  <a href="#home" aria-label="DWK Welding Solutions"><img class="logo" src="img/logo.jpg" alt="DWK welding solutions" width="300" height="117"></a>
+  <a href="#home" class="logo" aria-label="DWK Welding Solutions"><svg viewBox="18 22 520 520" aria-hidden="true"><g transform="translate(18 22)"><circle cx="280" cy="272" r="250" fill="#4b99d9"/><path d="M400 440 L505 500 L470 395 Z" fill="#4b99d9"/><path d="M175 168 Q175 130 213 130 L352 130 Q390 130 390 168 L390 322 A107.5 107.5 0 0 1 175 322 Z" fill="#fff"/><rect x="152" y="190" width="261" height="36" rx="4" fill="#fff"/><rect x="207" y="198" width="150" height="80" fill="#4b99d9"/></g></svg><span class="logo-t"><b>DWK</b><small>welding solutions</small></span></a>
   <div class="lang" role="group" aria-label="Taal / Langue / Language">
     <button data-l="nl">NL</button><button data-l="fr">FR</button><button data-l="en">EN</button>
   </div>
@@ -137,7 +137,7 @@ nav a[aria-current=page]{color:var(--blue)}
       <a class="qa" href="https://www.google.com/maps/search/?api=1&query=Krommebeekpark+7+8800+Roeselare" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span data-i="route"></span></a>
     </div>
   </div>
-  <div class="wrap" style="padding-bottom:0">
+  <div class="wrap" style="padding-bottom:0;padding-top:22px">
     <a class="promo" href="https://dwk-welding.be/" target="_blank" rel="noopener">
       <span class="promo-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span>
       <span class="promo-tx"><b data-i="promoT"></b><span data-i="promoP"></span></span>
