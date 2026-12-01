@@ -1,4 +1,4 @@
-name: Android APK
+name: Android APK + AAB
 
 on:
   push:
@@ -12,6 +12,8 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      HAS_KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -36,11 +38,31 @@ jobs:
           echo "sdk.dir=$ANDROID_HOME" > local.properties
           ./gradlew assembleDebug --no-daemon
 
+      - name: Build signed AAB for Google Play
+        if: env.HAS_KEYSTORE == 'true'
+        working-directory: android
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          VERSION_CODE: ${{ github.run_number }}
+        run: |
+          echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/upload.jks"
+          export ANDROID_KEYSTORE_PATH="$RUNNER_TEMP/upload.jks"
+          ./gradlew bundleRelease --no-daemon
+          rm -f "$RUNNER_TEMP/upload.jks"
+
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
           name: dwk-welding-solutions-apk
           path: android/app/build/outputs/apk/debug/app-debug.apk
+
+      - name: Upload AAB artifact
+        if: ${{ hashFiles('android/app/build/outputs/bundle/release/app-release.aab') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: dwk-welding-solutions-aab
+          path: android/app/build/outputs/bundle/release/app-release.aab
 
       - name: Commit APK to repo
         run: |
@@ -48,6 +70,9 @@ jobs:
           cp android/app/build/outputs/apk/debug/app-debug.apk apk/DWK-Welding-Solutions.apk
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add apk/DWK-Welding-Solutions.apk
+          if [ -f android/app/build/outputs/bundle/release/app-release.aab ]; then
+            cp android/app/build/outputs/bundle/release/app-release.aab apk/DWK-Welding-Solutions.aab
+          fi
+          git add apk/
           git commit -m "Build APK ${GITHUB_SHA::7}"
           git push
