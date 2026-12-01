@@ -446,7 +446,7 @@ const PGI=['<path d="M3 3h18v12H3zM8 21h8M12 15v6"/><path d="M7 11l3-3 3 3 4-4"/
 const PGI2=['<path d="M12 3v9"/><path d="M6.3 7.5a8 8 0 1 0 11.4 0"/>','<circle cx="12" cy="12" r="9"/><path d="M12 12l4-4M7 15h10"/>','<path d="M5 12l5 5L20 7"/>','<path d="M4 18l5-6 4 3 7-9"/>'];
 const PGT={nl:{back:'Terug',ask:'Offerte opvragen',stats:['Tijdsbesparing','Kostenvermindering','Minder nabewerking'],sv:'Meer info'},fr:{back:'Retour',ask:'Demander un devis',stats:['Gain de temps','Réduction des coûts','Moins de finition'],sv:'Plus d’infos'},en:{back:'Back',ask:'Request a quote',stats:['Time saved','Cost reduction','Less post-processing'],sv:'More info'}};
 let pgAsk='';const X=v=>{if(L==='nl'||typeof v!=='string')return v;const r=(window.PGX||{})[v];return r?r[L==='fr'?0:1]:v};
-function slide(x){const a=Array.isArray(x)?x:[x];return `<div class="sl">${a.map((s,i)=>`<img src="${esc(s)}" alt="" loading="lazy"${i?'':' class="on"'}>`).join('')}${a.length>1?`<span class="dots">${a.map((s,i)=>`<i${i?'':' class="on"'}></i>`).join('')}</span>`:''}</div>`}
+function slide(x){if(typeof x==='string'&&x.includes('.mp4')){const[v,po]=x.split('|');return `<video src="${esc(v)}"${po?` poster="${esc(po)}"`:''} controls playsinline preload="metadata" style="margin:0"></video>`}const a=Array.isArray(x)?x:[x];return `<div class="sl">${a.map((s,i)=>`<img src="${esc(s)}" alt="" loading="lazy"${i?'':' class="on"'}>`).join('')}${a.length>1?`<span class="dots">${a.map((s,i)=>`<i${i?'':' class="on"'}></i>`).join('')}</span>`:''}</div>`}
 function blk(b){const k=b[0];
  if(k==='h')return `<h2>${esc(X(b[1]))}</h2>`;
  if(k==='h3')return `<h3>${esc(X(b[1]))}</h3>`;

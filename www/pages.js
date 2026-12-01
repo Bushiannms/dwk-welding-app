@@ -111,7 +111,7 @@ ndo: {tab: 'service', t: 'Niet-destructief lasonderzoek', b: [
   ['row', I('x-mt'), [['h', 'Magnetisch Onderzoek (MT) op lassen'],
     ['p', 'Bij Magnetisch Onderzoek op uw laswerk wordt de oppervlakte-integriteit van ferromagnetische materialen gecontroleerd.'],
     ['p', 'Het werkstuk wordt magnetisch gemaakt met een yoke (handjuk). Lasfouten in en vlak onder het oppervlak veroorzaken \'lekken\' in de magnetische fluxen. Deze worden zichtbaar door een vloeistof met kleine magnetische deeltjes aan te brengen op het werkstuk.'], ['link', 'Het belang van magnetisch onderzoek', 'mt']], true],
-  ['row', I('x-pt'), [['h', 'Penetrant Onderzoek (PT) op lassen'],
+  ['row', 'video/pt-penetrant.mp4|' + I('pt-poster'), [['h', 'Penetrant Onderzoek (PT) op lassen'],
     ['p', 'Penetrant Onderzoek op uw laswerk wordt gebruikt om defecten te vinden die een open verbinding met de oppervlakte hebben. PT-onderzoek wordt hoofdzakelijk gebruikt bij non-ferro metalen. Een vloeistof met een lage viscositeit wordt op het te onderzoeken object aangebracht. Door de lage viscositeit wordt de vloeistof in de scheurtjes gezogen. Na een inwerktijd wordt de overtollige vloeistof afgespoeld waarna een ontwikkelaar de kleurstof terug uit de scheurtjes trekt waardoor deze zichtbaar worden.']]],
   ['row', I('x-vt'), [['h', 'Visueel Onderzoek (VT) op lassen'],
     ['p', 'De naam geeft het hier helemaal weg. Visueel onderzoek op uw laswerk gebeurt door een NDO-inspecteur door te controleren stukken visueel te beoordelen. Dit om foutjes zoals corrosie, uitlijningsfouten, beschadigingen en scheuren te ontdekken.'],
