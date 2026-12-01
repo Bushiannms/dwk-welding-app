@@ -1627,5 +1627,77 @@ window.PGX={
 "Dan geeft DWK Welding je de keuze tussen de nieuwe Kemppi Minarc 150, de Kemppi Minarc Evo 180 of voor de Kemppi Master S.": [
 "DWK Welding vous propose le nouveau Kemppi Minarc 150, le Kemppi Minarc Evo 180 ou le Kemppi Master S.",
 "DWK Welding offers you the choice of the new Kemppi Minarc 150, the Kemppi Minarc Evo 180 or the Kemppi Master S."
+],
+"Het belang van magnetisch onderzoek": [
+"L’importance de la magnétoscopie",
+"The importance of magnetic testing"
+],
+"Het belang van Magnetisch Niet-Destructief Onderzoek": [
+"L’importance du contrôle non destructif par magnétoscopie",
+"The importance of magnetic non-destructive testing"
+],
+"In de wereld van lassen is kwaliteit een absolute prioriteit. Een essentieel instrument om deze kwaliteit te waarborgen is magnetisch niet-destructief onderzoek (NDO). Deze techniek speelt een cruciale rol bij het detecteren van defecten en onvolkomenheden in gelaste verbindingen, wat op zijn beurt de veiligheid, betrouwbaarheid en prestaties van structuren en apparaten verbetert.": [
+"Dans le monde du soudage, la qualité est une priorité absolue. Un outil essentiel pour la garantir est le contrôle non destructif (CND) par magnétoscopie. Cette technique joue un rôle crucial dans la détection des défauts et imperfections des assemblages soudés, ce qui améliore la sécurité, la fiabilité et les performances des structures et équipements.",
+"In the world of welding, quality is an absolute priority. An essential tool to guarantee this quality is magnetic non-destructive testing (NDT). This technique plays a crucial role in detecting defects and imperfections in welded joints, which in turn improves the safety, reliability and performance of structures and equipment."
+],
+"Waarom is magnetisch onderzoek zo belangrijk?": [
+"Pourquoi la magnétoscopie est-elle si importante ?",
+"Why is magnetic testing so important?"
+],
+"Vroegtijdige detectie van defecten.": [
+"Détection précoce des défauts.",
+"Early detection of defects."
+],
+"Magnetisch NDO maakt het mogelijk om interne en externe gebreken in gelaste verbindingen op te sporen zonder de integriteit van het werkstuk in gevaar te brengen. Door deze defecten vroegtijdig op te sporen, kunnen maatregelen worden genomen om mogelijke falen te voorkomen voordat het zich voordoet.": [
+"La magnétoscopie permet de détecter des défauts dans les assemblages soudés sans compromettre l’intégrité de la pièce. En les détectant tôt, on peut prendre des mesures pour éviter une défaillance avant qu’elle ne survienne.",
+"Magnetic NDT makes it possible to detect internal and external flaws in welded joints without compromising the integrity of the workpiece. By finding these defects early, measures can be taken to prevent failure before it happens."
+],
+"Kwaliteitsborging.": [
+"Assurance qualité.",
+"Quality assurance."
+],
+"Het uitvoeren van magnetisch NDO biedt een gestructureerde aanpak voor kwaliteitsborging in het lasproces. Door regelmatige inspecties uit te voeren, kunnen fabrikanten ervoor zorgen dat hun lassen voldoen aan de vereiste normen en specificaties.": [
+"La magnétoscopie offre une approche structurée de l’assurance qualité dans le processus de soudage. Grâce à des inspections régulières, les fabricants s’assurent que leurs soudures respectent les normes et spécifications requises.",
+"Magnetic NDT provides a structured approach to quality assurance in the welding process. Through regular inspections, manufacturers can make sure their welds meet the required standards and specifications."
+],
+"Verhoogde betrouwbaarheid.": [
+"Fiabilité accrue.",
+"Increased reliability."
+],
+"Door defecten op te sporen die anders onopgemerkt zouden blijven, verhoogt magnetisch NDO de betrouwbaarheid van gelaste constructies en componenten. Dit is vooral belangrijk in sectoren zoals de bouw, de lucht- en ruimtevaart, de auto-industrie en de olie- en gasindustrie, waar zelfs kleine fouten catastrofale gevolgen kunnen hebben.": [
+"En détectant des défauts qui passeraient sinon inaperçus, la magnétoscopie augmente la fiabilité des constructions et composants soudés. C’est particulièrement important dans la construction, l’aéronautique, l’automobile et le pétrole et gaz, où même de petites erreurs peuvent avoir des conséquences catastrophiques.",
+"By finding defects that would otherwise go unnoticed, magnetic NDT increases the reliability of welded structures and components. This is especially important in sectors such as construction, aerospace, automotive and oil and gas, where even small flaws can have catastrophic consequences."
+],
+"Voordelen van magnetisch niet-destructief onderzoek:": [
+"Avantages de la magnétoscopie :",
+"Benefits of magnetic non-destructive testing:"
+],
+"Nauwkeurigheid: het biedt een nauwkeurige beoordeling van lassen zonder schade aan het werkstuk.": [
+"Précision : une évaluation précise des soudures sans endommager la pièce.",
+"Accuracy: it gives a precise assessment of welds without damaging the workpiece."
+],
+"Efficiëntie: het proces is snel en kan op grote schaal worden toegepast, waardoor kostbare tijd wordt bespaard.": [
+"Efficacité : le procédé est rapide et applicable à grande échelle, ce qui fait gagner un temps précieux.",
+"Efficiency: the process is fast and can be applied on a large scale, saving valuable time."
+],
+"Veelzijdigheid: magnetisch NDO kan worden toegepast op verschillende materialen, waaronder ferromagnetische metalen zoals staal en ijzer.": [
+"Polyvalence : applicable à différents matériaux, dont les métaux ferromagnétiques comme l’acier et le fer.",
+"Versatility: magnetic NDT can be used on various materials, including ferromagnetic metals such as steel and iron."
+],
+"Kostenbesparend: door gebreken vroegtijdig op te sporen, worden reparatiekosten en downtime geminimaliseerd.": [
+"Économique : en détectant les défauts tôt, on réduit les coûts de réparation et les temps d’arrêt.",
+"Cost-saving: by finding flaws early, repair costs and downtime are kept to a minimum."
+],
+"Kortom, magnetisch niet-destructief onderzoek is een onmisbaar instrument voor het waarborgen van de kwaliteit en veiligheid van gelaste constructies. Door regelmatige inspecties uit te voeren met behulp van deze techniek, kunnen fabrikanten hun producten verbeteren en de gemoedsrust van hun klanten vergroten.": [
+"En bref, la magnétoscopie est un outil indispensable pour garantir la qualité et la sécurité des constructions soudées. Grâce à des inspections régulières avec cette technique, les fabricants améliorent leurs produits et rassurent leurs clients.",
+"In short, magnetic non-destructive testing is an indispensable tool for guaranteeing the quality and safety of welded structures. By carrying out regular inspections with this technique, manufacturers can improve their products and give their customers peace of mind."
+],
+"Is er magnetisch onderzoek nodig op één of meerdere van jouw werkstukken?": [
+"Besoin d’une magnétoscopie sur une ou plusieurs de vos pièces ?",
+"Need magnetic testing on one or more of your workpieces?"
+],
+"Contacteer de onderzoekers van DWK-Welding!": [
+"Contactez les inspecteurs de DWK-Welding !",
+"Contact the DWK-Welding inspectors!"
 ]
 };

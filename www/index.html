@@ -464,12 +464,13 @@ function blk(b){const k=b[0];
  if(k==='gal')return `<div class="pg-gal">${b[1].map(x=>`<img src="${esc(x)}" alt="" loading="lazy">`).join('')}</div>`;
  if(k==='models')return `<div class="pg-tiles">${b[1].map(m=>`<button class="prod" type="button" style="all:unset;cursor:pointer;display:block;background:#fff;border:1px solid var(--line)" data-ask="${esc(pgAsk+': '+m)}">${IMG[m]?`<img src="img/p/${IMG[m]}.jpg" alt="" loading="lazy" style="width:100%;aspect-ratio:1;object-fit:contain;display:block">`:''}<span style="display:block;padding:10px;font-weight:700;font-size:14px">${esc(m)}</span></button>`).join('')}</div>`;
  if(k==='tiles')return `<div class="pg-tiles">${b[1].map(x=>x[2]?`<a href="#${esc(x[2])}"><img src="${esc(x[0])}" alt="" loading="lazy"><span>${esc(X(x[1]))} ›</span></a>`:`<div><img src="${esc(x[0])}" alt="" loading="lazy"><span>${esc(X(x[1]))}</span></div>`).join('')}</div>`;
+ if(k==='link')return `<p><a class="btn" href="#${esc(b[2])}">${esc(X(b[1]))}</a></p>`;
  if(k==='band')return `</div><div class="pg-band${b[2]?' '+b[2]:''}"><div class="wrap">${b[1].map(blk).join('')}</div></div><div class="wrap">`;
  return ''}
 function pgHTML(key,ask){const pg=PG[key];if(!pg)return '';pgAsk=ask;return `<div class="pg"><div class="wrap">${pg.b.map(blk).join('')}</div></div>`}
 function page(key){const pg=PG[key];const tr=TR.find(x=>x[2]===key),sv=SV.find(x=>x[3]===key),pr=pg.back&&P.find(x=>x[0]===pg.back);
  const title=tr?tr[0][L]:sv?sv[1][L]:X(pg.t);$('pgT').textContent=title;
- $('pgBack').href='#'+(pg.back||'service');$('pgBackT').textContent=pr?pr[3][L]:t('servT');
+ const bs=pg.back&&SV.find(x=>x[3]===pg.back);$('pgBack').href='#'+(pg.back||'service');$('pgBackT').textContent=pr?pr[3][L]:bs?bs[1][L]:t('servT');
  $('pgB').innerHTML=pgHTML(key,tr?tr[0][L]:sv?sv[1][L]:(pr?pr[3][L]+': ':'')+pg.t).replace(/<div class="wrap"><\/div>/g,'')}
 let pgCur=null;
 setInterval(()=>{document.querySelectorAll('.view.on .sl').forEach(sl=>{const im=sl.querySelectorAll('img');if(im.length<2)return;const d=sl.querySelectorAll('.dots i');let i=[...im].findIndex(x=>x.classList.contains('on'));im[i].classList.remove('on');d[i]&&d[i].classList.remove('on');i=(i+1)%im.length;im[i].classList.add('on');d[i]&&d[i].classList.add('on')})},5000);
