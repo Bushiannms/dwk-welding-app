@@ -279,6 +279,7 @@ nav a[aria-current=page]{color:var(--blue)}
 <div class="toast" id="toast" role="status"></div>
 
 <script src="pages.js"></script>
+<script src="pages-tr.js"></script>
 <script>
 {
 const S='https://dwk-welding.be';
@@ -315,7 +316,7 @@ const SV=[
 ['/projectondersteuning/',{nl:'Projectondersteuning',fr:'Support de projet',en:'Project support'},{nl:'Lastechnische begeleiding van uw project.',fr:'Accompagnement technique de votre projet.',en:'Welding engineering support for your project.'},'project'],
 ['/normeringen/',{nl:'Normeringen',fr:'Normes',en:'Standards'},{nl:'Hulp bij normen en codes.',fr:'Aide pour normes et codes.',en:'Help with standards and codes.'}],
 ['/lasserskwalificatie/',{nl:'Lasserskwalificatie',fr:'Qualification des soudeurs',en:'Welder qualification'},{nl:'Kwalificatietesten voor uw lassers.',fr:'Tests de qualification pour vos soudeurs.',en:'Qualification testing for your welders.'},'kwal'],
-['/niet-destructief-onderzoek/',{nl:'Niet-destructief lasonderzoek',fr:'Contrôle non destructif',en:'Non-destructive testing'},{nl:'NDO van uw lasnaden.',fr:'CND de vos soudures.',en:'NDT of your welds.'}],
+['/niet-destructief-onderzoek/',{nl:'Niet-destructief lasonderzoek',fr:'Contrôle non destructif',en:'Non-destructive testing'},{nl:'NDO van uw lasnaden.',fr:'CND de vos soudures.',en:'NDT of your welds.'},'ndo'],
 ['/projectspecifiek-toevoegmateriaal/',{nl:'Projectspecifiek toevoegmateriaal',fr:"Métal d'apport spécifique",en:'Project-specific filler'},{nl:'Ook hardfacing: veel soorten hardlasdraad standaard op stock.',fr:'Y compris le rechargement dur : large stock.',en:'Including hardfacing: many hardfacing wires in stock.'}]
 ];
 const TR=[
@@ -444,30 +445,30 @@ function demoHTML(){const d=DM[L]||DM.nl;return `<img class="demo-ban" src="img/
 const PGI=['<path d="M3 3h18v12H3zM8 21h8M12 15v6"/><path d="M7 11l3-3 3 3 4-4"/>','<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.5"/><path d="M14 9h4M14 13h4M5 17c1-2 7-2 8 0"/>','<circle cx="12" cy="12" r="9"/><path d="M12 16V8M8 12l4-4 4 4"/>','<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'];
 const PGI2=['<path d="M12 3v9"/><path d="M6.3 7.5a8 8 0 1 0 11.4 0"/>','<circle cx="12" cy="12" r="9"/><path d="M12 12l4-4M7 15h10"/>','<path d="M5 12l5 5L20 7"/>','<path d="M4 18l5-6 4 3 7-9"/>'];
 const PGT={nl:{back:'Terug',ask:'Offerte opvragen',stats:['Tijdsbesparing','Kostenvermindering','Minder nabewerking'],sv:'Meer info'},fr:{back:'Retour',ask:'Demander un devis',stats:['Gain de temps','Réduction des coûts','Moins de finition'],sv:'Plus d’infos'},en:{back:'Back',ask:'Request a quote',stats:['Time saved','Cost reduction','Less post-processing'],sv:'More info'}};
-let pgAsk='';
+let pgAsk='';const X=v=>{if(L==='nl'||typeof v!=='string')return v;const r=(window.PGX||{})[v];return r?r[L==='fr'?0:1]:v};
 function slide(x){const a=Array.isArray(x)?x:[x];return `<div class="sl">${a.map((s,i)=>`<img src="${esc(s)}" alt="" loading="lazy"${i?'':' class="on"'}>`).join('')}${a.length>1?`<span class="dots">${a.map((s,i)=>`<i${i?'':' class="on"'}></i>`).join('')}</span>`:''}</div>`}
 function blk(b){const k=b[0];
- if(k==='h')return `<h2>${esc(b[1])}</h2>`;
- if(k==='h3')return `<h3>${esc(b[1])}</h3>`;
- if(k==='p')return `<p>${esc(b[1])}</p>`;
- if(k==='ul')return `<ul>${b[1].map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+ if(k==='h')return `<h2>${esc(X(b[1]))}</h2>`;
+ if(k==='h3')return `<h3>${esc(X(b[1]))}</h3>`;
+ if(k==='p')return `<p>${esc(X(b[1]))}</p>`;
+ if(k==='ul')return `<ul>${b[1].map(x=>`<li>${esc(X(x))}</li>`).join('')}</ul>`;
  if(k==='img')return slide(b[1]);
  if(k==='row')return `<div class="pg-row${b[3]?' rev':''}">${slide(b[1])}<div>${b[2].map(blk).join('')}</div></div>`;
  if(k==='logos')return `<div class="pg-logos">${b[1].filter(n=>BL[n]).map(n=>`<img src="img/brands/${BL[n]}.jpg" alt="${esc(n)}">`).join('')}</div>`;
- if(k==='feat')return `<div class="pg-feat">${b[1].map(f=>`<div><div><h3>${esc(f[1])}</h3><p>${esc(f[2])}</p></div><img src="${esc(f[0])}" alt="" loading="lazy"></div>`).join('')}</div>`;
- if(k==='icons'){const ic=b[2]?PGI2:PGI;return `${b[3]?`<div class="pg-row">${b[2]?slide(b[2]):''}<div><h2>${esc(b[3])}</h2>${b[4]?`<p>${esc(b[4])}</p>`:''}</div></div>`:''}<div class="pg-ic">${b[1].map((f,i)=>`<div><span class="ci"><svg viewBox="0 0 24 24">${ic[i%4]}</svg></span><div><h3>${esc(f[0])}</h3><p>${esc(f[1])}</p></div></div>`).join('')}</div>`}
- if(k==='tbl')return `${b[2]?`<h3>${esc(b[2])}</h3>`:''}<table class="pg-tbl">${b[1].map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}</table>`;
+ if(k==='feat')return `<div class="pg-feat">${b[1].map(f=>`<div><div><h3>${esc(X(f[1]))}</h3><p>${esc(X(f[2]))}</p></div><img src="${esc(f[0])}" alt="" loading="lazy"></div>`).join('')}</div>`;
+ if(k==='icons'){const ic=b[2]?PGI2:PGI;return `${b[3]?`<div class="pg-row">${b[2]?slide(b[2]):''}<div><h2>${esc(X(b[3]))}</h2>${b[4]?`<p>${esc(X(b[4]))}</p>`:''}</div></div>`:''}<div class="pg-ic">${b[1].map((f,i)=>`<div><span class="ci"><svg viewBox="0 0 24 24">${ic[i%4]}</svg></span><div><h3>${esc(X(f[0]))}</h3><p>${esc(X(f[1]))}</p></div></div>`).join('')}</div>`}
+ if(k==='tbl')return `${b[2]?`<h3>${esc(X(b[2]))}</h3>`:''}<table class="pg-tbl">${b[1].map(r=>`<tr><td>${esc(X(r[0]))}</td><td>${esc(X(r[1]))}</td></tr>`).join('')}</table>`;
  if(k==='stats'){const v=[90,65,95],tt=(PGT[L]||PGT.nl).stats;return `<div class="pg-stats">${v.map((n,i)=>`<div><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="#e6e6e6" stroke-width="7"/><circle cx="50" cy="50" r="42" fill="none" stroke="#4b99d9" stroke-width="7" stroke-dasharray="${(2.639*n).toFixed(1)} 264" transform="rotate(-90 50 50)" stroke-linecap="round"/><text x="50" y="58" text-anchor="middle" font-size="22" fill="#172029">${n}%</text></svg><b>${esc(tt[i])}</b></div>`).join('')}</div>`}
- if(k==='cta')return `<div class="pg-cta">${b[1]?`<p>${esc(b[1])}</p>`:''}<button class="btn" type="button" data-ask="${esc(pgAsk)}">${esc(L==='nl'?b[2]:(PGT[L]||PGT.nl).ask)}</button></div>`;
+ if(k==='cta')return `<div class="pg-cta">${b[1]?`<p>${esc(X(b[1]))}</p>`:''}<button class="btn" type="button" data-ask="${esc(pgAsk)}">${esc(X(b[2]))}</button></div>`;
  if(k==='video')return `<video src="${esc(b[1])}" poster="${esc(b[2])}" controls playsinline preload="metadata"></video>`;
  if(k==='gal')return `<div class="pg-gal">${b[1].map(x=>`<img src="${esc(x)}" alt="" loading="lazy">`).join('')}</div>`;
  if(k==='models')return `<div class="pg-tiles">${b[1].map(m=>`<button class="prod" type="button" style="all:unset;cursor:pointer;display:block;background:#fff;border:1px solid var(--line)" data-ask="${esc(pgAsk+': '+m)}">${IMG[m]?`<img src="img/p/${IMG[m]}.jpg" alt="" loading="lazy" style="width:100%;aspect-ratio:1;object-fit:contain;display:block">`:''}<span style="display:block;padding:10px;font-weight:700;font-size:14px">${esc(m)}</span></button>`).join('')}</div>`;
- if(k==='tiles')return `<div class="pg-tiles">${b[1].map(x=>x[2]?`<a href="#${esc(x[2])}"><img src="${esc(x[0])}" alt="" loading="lazy"><span>${esc(x[1])} ›</span></a>`:`<div><img src="${esc(x[0])}" alt="" loading="lazy"><span>${esc(x[1])}</span></div>`).join('')}</div>`;
+ if(k==='tiles')return `<div class="pg-tiles">${b[1].map(x=>x[2]?`<a href="#${esc(x[2])}"><img src="${esc(x[0])}" alt="" loading="lazy"><span>${esc(X(x[1]))} ›</span></a>`:`<div><img src="${esc(x[0])}" alt="" loading="lazy"><span>${esc(X(x[1]))}</span></div>`).join('')}</div>`;
  if(k==='band')return `</div><div class="pg-band${b[2]?' '+b[2]:''}"><div class="wrap">${b[1].map(blk).join('')}</div></div><div class="wrap">`;
  return ''}
 function pgHTML(key,ask){const pg=PG[key];if(!pg)return '';pgAsk=ask;return `<div class="pg"><div class="wrap">${pg.b.map(blk).join('')}</div></div>`}
 function page(key){const pg=PG[key];const tr=TR.find(x=>x[2]===key),sv=SV.find(x=>x[3]===key),pr=pg.back&&P.find(x=>x[0]===pg.back);
- const title=tr?tr[0][L]:sv?sv[1][L]:pg.t;$('pgT').textContent=title;
+ const title=tr?tr[0][L]:sv?sv[1][L]:X(pg.t);$('pgT').textContent=title;
  $('pgBack').href='#'+(pg.back||'service');$('pgBackT').textContent=pr?pr[3][L]:t('servT');
  $('pgB').innerHTML=pgHTML(key,tr?tr[0][L]:sv?sv[1][L]:(pr?pr[3][L]+': ':'')+pg.t).replace(/<div class="wrap"><\/div>/g,'')}
 let pgCur=null;
