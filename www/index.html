@@ -20,6 +20,7 @@
 .pg-q{position:relative;background:#f3f3f3;padding:22px 20px 16px;margin:20px 0}.pg-q blockquote{margin:0}.pg-q blockquote::before{content:"\201D";position:absolute;right:12px;top:-30px;font-size:84px;font-weight:800;line-height:1;color:var(--blue)}.pg-q p{font-style:italic;margin:0 0 6px}.pg-q .who{display:flex;gap:12px;align-items:center;margin-top:12px}.pg-q .who img{width:64px;height:64px;border-radius:50%;object-fit:cover}.pg-q .who b{display:block;color:var(--blue)}.pg-q .who span{font-size:13.5px;color:var(--mute)}.pg-nums{background:#0f1f2e;color:#fff}.pg-nums .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;text-align:center}.pg-nums b{display:block;font-size:clamp(30px,8vw,44px);color:#4b99d9;font-weight:600}.pg-nums span{font-size:13px;letter-spacing:.06em;text-transform:uppercase}.pg-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:10px 0 16px}.pg-cards>div{background:#eef6fb;padding:18px}.pg-cards h3{margin-top:0}.pg-cards i{display:block;font-size:14px;margin-bottom:8px;color:var(--mute)}.pg-cards p{font-size:15px}.pg-tags{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 16px}.pg-tags a{background:#e6e6e6;color:var(--ink);text-decoration:none;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:10px 12px}
 .pg-hero{position:relative;background:#14212d linear-gradient(135deg,#1c2b38 0%,#0f1a24 60%,#14212d 100%);color:#fff;border-bottom:4px solid var(--blue);overflow:hidden}.pg-hero::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(75,153,217,.35),transparent 70%)}.pg-hero .wrap{position:relative;z-index:1;padding-top:22px;padding-bottom:26px}.pg-hero .back{color:#9cc8ef;text-decoration:none;font-weight:600;font-size:15px}.pg-hero h1{color:#fff;font-size:clamp(26px,7vw,40px);line-height:1.15;margin:10px 0 0;text-wrap:balance}.pg-lead{display:flex;gap:14px;align-items:flex-start;background:#eef6fb;border-left:5px solid var(--blue);padding:16px 18px;margin:0 0 20px}.pg-lead svg{flex:none;width:30px;height:30px;fill:none;stroke:var(--blue);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-top:2px}.pg-lead p{margin:0;font-size:18px;font-weight:700;line-height:1.4;color:var(--ink)}
 .pg .sl,.pg video{margin-bottom:22px}.pg-row{margin-bottom:10px}.pg-row>div>.sl{margin-top:4px}.pg-logo{display:block;width:min(220px,60%);height:auto;margin:6px 0 18px}.pg-row>div>h2:first-child,.pg-row>div>h3:first-child{margin-top:0}
+.models li.blogo{padding:0;background:#fff;border:1px solid var(--line)}.models li.blogo img{display:block;height:56px;width:auto}
 </style>
 <style>
 /* VOICE: dwk-welding.be in je broekzak: zakelijk, helder, technisch
@@ -185,7 +186,7 @@ nav a[aria-current=page]{color:var(--blue)}
       <p id="dP" style="margin:0 0 14px"></p>
       <h3 data-i="rangeT" style="color:var(--ink);font-size:17px"></h3>
       <div class="pgrid" id="dG"></div><ul class="models" id="dM"></ul>
-      <div class="btns"><button class="btn" type="button" id="dAsk" data-i="quoteBtn"></button><a class="btn ghost" id="dWeb" target="_blank" rel="noopener" data-i="more"></a></div>
+      <div class="btns"><button class="btn" type="button" id="dAsk" data-i="quoteBtn"></button><a id="dWeb" hidden></a></div>
     </div>
   </div>
 </div><div id="dX"></div></section>
@@ -367,7 +368,7 @@ let cur=null;
 function detail(p){cur=p;$('dImg').src=`img/${p[1]}.jpg`;$('dT').textContent=p[3][L];$('dP').textContent=p[4][L];
   const wi=p[5].filter(m=>IMG[m]),no=p[5].filter(m=>!IMG[m]);
   $('dG').innerHTML=wi.map(m=>MPG[m]?`<a class="prod" href="#${MPG[m]}" style="text-decoration:none;color:inherit"><img src="img/p/${IMG[m]}.jpg" alt="${esc(m)}" loading="lazy"><b>${esc(m)} ›</b></a>`:`<button class="prod" type="button" data-ask="${esc(p[3][L]+': '+m)}"><img src="img/p/${IMG[m]}.jpg" alt="${esc(m)}" loading="lazy"><b>${esc(m)}</b>${MSUB[m]?`<small style="display:block;font-weight:500;color:var(--blue);font-size:12.5px;line-height:1.3;margin-top:3px">${esc(MSUB[m][L]||MSUB[m].nl)}</small>`:''}</button>`).join('');
-  $('dG').hidden=!wi.length;$('dM').innerHTML=no.map(m=>`<li>${esc(m)}</li>`).join('');$('dM').hidden=!no.length;$('dWeb').href=S+p[2];$('dX').innerHTML=(p[0]==='cobot'?cobotHTML():'')+(PG[p[0]]?pgHTML(p[0],p[3][L]).replace(/<div class="wrap"><\/div>/g,''):'')}
+  $('dG').hidden=!wi.length;const BA={'Abicor Binzel':'Binzel'};const lg=no.filter(m=>BL[BA[m]||m]),tx=no.filter(m=>!BL[BA[m]||m]);$('dM').innerHTML=lg.map(m=>`<li class="blogo"><img src="img/brands/${BL[BA[m]||m]}.jpg" alt="${esc(m)}"></li>`).join('')+tx.map(m=>`<li>${esc(m)}</li>`).join('');$('dM').hidden=!no.length;$('dWeb').href=S+p[2];$('dX').innerHTML=(p[0]==='cobot'?cobotHTML():'')+(PG[p[0]]?pgHTML(p[0],p[3][L]).replace(/<div class="wrap"><\/div>/g,''):'')}
 
 const AB={
 nl:{t:'Uw partner voor lasapparatuur, lastoebehoren en lastechnisch ingenieursbureau',i:'DWK Welding Solutions is een modern dynamisch bedrijf, met hoofdkantoor in Roeselare en bestaat uit twee divisies: DWK Welding en DWK Solutions',
