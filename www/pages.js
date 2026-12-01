@@ -1,0 +1,246 @@
+/* Pagina-inhoud zoals op dwk-welding.be (NL). Blokken:
+ ['h',tekst] ['h3',tekst] ['p',tekst] ['ul',[..]] ['img',src|[srcs]] ['row',src|[srcs],[blokken],omgekeerd]
+ ['logos',[merken]] ['feat',[[img,titel,tekst]..]] ['icons',[[titel,tekst]..],img?,titel?,intro?] ['tbl',[[k,v]..],titel]
+ ['stats'] ['cta',vraag,knop] ['video',src,poster] ['gal',[srcs]] ['models',[namen]] ['tiles',[[img,label,hash]..]] ['band',[blokken]]
+ Meerdere afbeeldingen in een lijst wisselen elke 5 seconden. */
+window.PG = (() => {
+const I = n => 'img/pg/' + n + '.jpg';
+const off = ['cta', 'Interesse in dit toestel?', 'Offerte opvragen'];
+const laserIcons = (img, title, intro) => ['icons', [
+  ['Eenvoudig in gebruik', 'Dankzij het grote en duidelijke touch-screen zijn deze laserlastoestellen erg eenvoudig in te stellen. Parameters kiezen en lassen maar!'],
+  ['Snel lassen', 'Deze laser lasapparaten lassen wel 4 keer sneller dan traditioneel TIG lassen!'],
+  ['Hoge laskwaliteit en uniformiteit', 'Een perfecte lasnaad, diep smeltbad en een hoge kwaliteit van de las dankzij de laserlastoestellen.'],
+  ['Minder nabewerking', 'Minder slijpen en reinigen na het lassen door de gerichte single fiber laser.']], img, title, intro];
+const theoTxt = ['DWK Welding is gespecialiseerd in het aanbieden en verkopen van THEO single-fiber laser lasapparaten en laser toebehoren.',
+  'THEO is een compact, gebruiksvriendelijk en zeer efficiënt handheld lasersysteem, ontwikkeld door MaxPhotonics. Koop een Theo laserlasmachine en verbeter je lassnelheid aanzienlijk, verkort de trainingstijd sterk en ontvang een superieure return on investment in vergelijking met traditionele lasmethoden. Het fiberlasersysteem is luchtgekoeld en er is geen externe koeler nodig.',
+  'Maak een afspraak voor een demo in onze demoruimte specifiek ontwikkeld voor laser lasapparatuur. Breng gerust je eigen werkstukken mee. Enkel zo kun je de effectiviteit en snelheidswinst van een laser lasapparaat ervaren.'];
+const theoMore = [['h3', 'Compacte lastoorts'], ['p', 'Het THEO laser lasapparaat is uitgerust met een uiterst compacte lastoorts van slechts 680 gram. De geavanceerde optiek zorgt ervoor dat de laserstraal erg efficiënt en met een laag energieverbruik op het werkstuk komt. Het ergonomische ontwerp zorgt voor een hoog comfort en gebruiksgemak, terwijl de tweetraps-lasveiligheidsknop de operator in staat stelt om veilig te werken met behoud van een zeer hoge laskwaliteit.'],
+  ['h3', 'Gemakkelijk te vervoeren'], ['p', 'Het compacte formaat en lichtgewicht ontwerp zorgen voor eenvoudige bediening en transport. Afhankelijk van het gekozen model weegt het apparaat tussen 25-39 kg.'],
+  ['h3', 'LED-scherm met intuïtieve software'], ['p', 'Een 7" LED touchscreen met een intuïtieve, gepersonaliseerde en gebruiksvriendelijke interface. Hiermee kan elke gebruiker eenvoudig en snel een taak selecteren uit de 32 vooraf gedefinieerde instellingen. De intelligente software selecteert de juiste lasparameters, afhankelijk van de geselecteerde materialen en hun dikte.'],
+  ['p', 'Ervaar moeiteloos lassen als nooit tevoren met de MA1 Series, lassen wordt eenvoudiger dan je ooit voor mogelijk hield!'],
+  ['ul', ['Het lichtste compacte handlasersysteem in de industrie', 'Echt draagbaar ontwerp: vanaf 28 kg, 220V', 'Gecertificeerde veiligheid en kwaliteit (CE/FDA/ETL/ISO/EN)', 'PL-d: ISO 13849-1', 'Uitzonderlijke efficiëntie: tot 4x sneller dan TIG', 'Superieure lasertechnologie: 14 µm laserspotgrootte', 'Gemakkelijk te leren en te bedienen', 'Lichtste lastoorts in de industrie', 'Inclusief draadaanvoerapparaat', 'Uitstekende lasresultaten', 'Ongeëvenaarde lasdiepte: tot 6,5 mm', 'Energiebesparing: tot 80% minder elektriciteit', 'Levensduur van laserbron tot 10 jaar', '100% ontwikkeld door Maxphotonics']]];
+const theoTbl = (w, d, gew) => ['tbl', [['Vermogen', w], ['Koeling', 'Luchtgekoeld'], ['Golflengte', '1080 nm'], ['Max. inbranddiepte roestvrij staal', d[0]], ['Koolstofstaal', d[1]], ['Aluminium', d[2]], ['Gegalvaniseerd staal', d[3]], ['Messing', d[4]], ['Koper', d[5]], ['Roerlassen', '0-4 mm'], ['Bedrijfstemperatuur', '0-40 °C'], ['Gewicht', gew], ['Afmetingen (L x B x H)', '667 x 276 x 542 mm'], ['Wire feeder: aandrijving', '4 rollen, één motor'], ['Diameter aandrijfrollen', '32 mm'], ['Gewicht draadspoel (max.)', '20 kg'], ['Diameter draadspoel (max.)', '300 mm'], ['Gewicht wire feeder', '16 kg'], ['Afmetingen wire feeder', '600 x 240 x 370 mm']]];
+const theoNote = ['p', 'DWK Welding is geen exclusief of officieel aangestelde distributeur van THEO of MaxPhotonics.'];
+const ask = (q, b) => ['cta', q, b || 'Offerte opvragen'];
+
+return {
+/* ---------- Opleidingen ---------- */
+vt: {tab: 'service', t: 'Opleiding Visueel Lasinspecteur', b: [
+  ['h', 'Visueel lasinspecteur VT w Level 2'],
+  ['p', 'In de lastechnische industrie worden steeds meer eisen gesteld aan het verrichte laswerk en daarbij behorende lasonderzoek. Van groot belang is het visueel onderzoek van het laswerk. Met een juiste visuele controle op de meest voorkomende lasonvolkomenheden kunnen in een vroeg stadium problemen worden voorkomen. Anderzijds weet u exact of dat de constructie conform de geldende normen zijn.'],
+  ['p', 'De vijfdaagse opleiding Visueel Lasinspecteur VT w Level 2 geeft inzicht in alle aspecten van het visueel beoordelen van laswerk en voldoet aan alle eindtermen van de norm ISO 9712.'],
+  ['p', 'DWK Welding Solutions is een erkend opleidingscentrum Visueel Lasinspecteur van MP-certifications, dewelke is gecertificeerd door DNV. Er is de mogelijkheid om deze opleiding twee keer per jaar klassikaal te volgen. Daarnaast zijn inhouse opleidingen eveneens mogelijk.'],
+  ['video', 'video/vt-inspectie.mp4', I('vt-poster')],
+  ['icons', [['Theorie + Praktijk', 'De opleiding bestaat uit 5 dagen opleiding (1 dag per week), die zowel uit theoretische en praktische lessen bestaan.'],
+    ['Ervaren docenten', 'De theoretische lessen worden gegeven door ervaren lasingenieurs die tevens VT level 2 gecertificeerd zijn. De praktische lessen worden gegeven door ervaren VT level 2 lasinspecteurs die je tips en tricks van het vak leren.'],
+    ['Kwaliteit', 'DNV-GL Certification B.V. reikt bij het slagen van het examen en vervullen van de voorwaarden het certificaat ISO9712 Visueel Lasinspecteur VT-w Level 2 uit. Het DNV certificaat is geaccrediteerd door de Raad van Accreditatie conform ISO 17024.'],
+    ['Tijdsbesparend', 'Onmiddellijk de dag na de laatste les is er mogelijkheid om het examen ISO9712 VTw level 2 af te leggen.']]],
+  ['h3', 'Voor wie is deze opleiding bestemd?'], ['p', 'De opleiding is bestemd voor uitvoerende lassers, ploegleiders, QA/QC medewerkers en inspecteurs die meer inzicht willen krijgen op de visuele controle van het laswerk.'],
+  ['h3', 'Voorkennis'], ['p', 'U hebt minimaal 4 maanden werkervaring die met lassen te maken heeft.'],
+  ['h3', 'Kostprijs opleiding'], ['p', '€ 1.695 excl. BTW – exclusief examen'],
+  ['h3', 'Kostprijs examen'], ['p', '€ 945 excl. BTW – inclusief DNV certificaat 9712 (verplicht bij inschrijving)'],
+  ['band', [['h3', 'Volgende lessenreeks'], ['p', 'DWK Welding Roeselare – Krommebeekpark 7, 8800 Roeselare'], ['p', 'Lessenreeks voorjaar 2027:'], ['ul', ['Dinsdag 16 februari', 'Dinsdag 23 februari', 'Dinsdag 2 maart', 'Dinsdag 9 maart', 'Dinsdag 16 maart', 'Examen: woensdag 17 maart']]]],
+  ask('Inschrijven voor de opleiding?', 'Inschrijven'),
+  ['gal', [I('vt-1'), I('vt-2'), I('vt-3'), I('vt-4'), I('vt-5'), I('vt-6')]]]},
+iwt: {tab: 'service', t: 'Opleiding IWT', b: [
+  ['h', 'International Welding Technologist'],
+  ['img', I('ewf')],
+  ['p', 'De IWT-opleiding richt zich op professionals die hun kennis van lastechniek willen verdiepen en een grotere verantwoordelijkheid willen opnemen binnen productie- of constructiebedrijven. Deze opleiding is onder andere geschikt voor:'],
+  ['ul', ['Technici met een achtergrond in metaal, mechanica of werktuigbouwkunde', 'Ervaren lassers die willen doorgroeien naar een coördinerende functie', 'Werkplaatsverantwoordelijken of ploegleiders', 'Medewerkers betrokken bij engineering, kwaliteitscontrole of inspectie van laswerk']],
+  ['p', 'Ook kandidaten met ruime praktijkervaring in de las- of metaalindustrie kunnen in aanmerking komen voor deelname.'],
+  ['h3', 'Schrijf je werknemers vandaag nog in'],
+  ['ul', ['Het diploma IWT garandeert competentie, veiligheid en wereldwijd vertrouwen.', 'Het diploma IWT biedt een meerwaarde voor uw bedrijf op de (inter)nationale markten.', 'Steeds vaker worden ondernemingen, in het kader van audits door certificatie-instellingen, gevraagd om de competenties van bepaalde niveaus van toezichthouders aan te tonen op het vlak van uitvoeringsnormen of kwaliteitsborgingssystemen voor lassen.', 'IIW-diploma\'s en -certificeringen worden wereldwijd erkend en voldoen aan de eisen van ISO 14731 en van een groot aantal productnormen en codes die wereldwijd worden toegepast.']],
+  ['icons', [['Theorie + Praktijk', 'De opleiding bestaat uit 369 lesuren, elke donderdag van 10u tot 18u. Start op 10 september 2026 tot eind juni 2027. Met uitzondering van schoolvakanties. Er wordt door de cursist een zelfstudie verwacht van 165 uur.'],
+    ['Examens', 'Deze worden afgenomen door de Belgische Vereniging voor Lastechniek. De kostprijs voor deelname aan het examen bedraagt €1240 excl. BTW.'],
+    ['Organisatie', 'EWF, BVL, IIW & DWK-Welding'],
+    ['Kostprijs', '€ 7.950 exclusief lesmateriaal, examens en BTW. Lesmateriaal: €850 excl. BTW']]],
+  ['band', [['h3', 'De voordelen van een diploma IWT'], ['ul', ['Wereldwijde erkenning: een IIW-diploma (International Institute of Welding) wordt gerespecteerd en erkend in meer dan 55 landen.', 'Professionele onderscheiding: het onderscheidt u van anderen binnen een (inter)nationaal netwerk van betrouwbare lasprofessionals.', 'Loopbaanontwikkeling: het diploma opent deuren naar nieuwe functies, projecten en (inter)nationale opportuniteiten.', 'Prestige: houder zijn van een IIW-diploma is een teken van kwaliteit en uitmuntendheid, en toont aan dat uw vaardigheden en kennis op het hoogste niveau werden gevalideerd.']]], 'blue'],
+  ['h3', 'Wat doet een International Welding Technologist?'],
+  ['p', 'Een International Welding Technologist (IWT) speelt een centrale rol binnen het volledige lasproces. Van voorbereiding tot kwaliteitscontrole: de IWT zorgt ervoor dat alle werkzaamheden correct, veilig en volgens de geldende normen worden uitgevoerd. Tijdens uw professionele activiteiten als IWT houdt u zich onder meer bezig met:'],
+  ['ul', ['Het technisch voorbereiden en coördineren van laswerkzaamheden', 'Het opvolgen van laskwaliteit en productieprocessen', 'Het beoordelen en beheren van lasprocedures (WPS) en kwalificaties (WPQR)', 'Het toepassen van internationale normen zoals EN ISO 3834, EN 1090, 15085, PED regelgeving en EN ISO 14731', 'Het fungeren als aanspreekpunt voor productie, klanten en certificerende instanties']],
+  ['p', 'Als IWT vormt u de technische schakel tussen ontwerp, productie en kwaliteitscontrole.'],
+  ['h3', 'Carrière en toekomstmogelijkheden'],
+  ['p', 'Met een IWT-kwalificatie vergroot u uw professionele mogelijkheden binnen de industrie. Bedrijven die werken volgens internationale normen hebben nood aan deskundige medewerkers die lasprocessen technisch kunnen begeleiden. Mogelijke functies na het behalen van het diploma zijn onder andere:'],
+  ['ul', ['Lascoördinator volgens EN ISO 14731', 'QA/QC verantwoordelijke voor lasprocessen', 'Werkplaats- of productieverantwoordelijke', 'Technisch specialist in lastechniek', 'Inspecteur of technisch adviseur']],
+  ['p', 'De opleiding vormt bovendien een sterke basis voor verdere specialisaties binnen de internationale lasopleidingsstructuur.'],
+  ['h3', 'Toelatingsvoorwaarden'],
+  ['p', 'Verplichte toegangsvoorwaarde vereist – ISCED-niveau 3XX. Toegangsvoorwaarden zijn voldaan als aan 1 en 2; of 1 en 3; of 1 en 4 voldaan is.'],
+  ['ul', ['1. Hoger secundair onderwijs van elke categorie en elke subcategorie. Het onderwijs wordt gevolgd aan hogescholen, scholen, beroepsscholen en technische instituten die zijn erkend door het bevoegde ministerie (bijvoorbeeld Onderwijs, Arbeid, enz.) van de nationale overheid.', '2. De opleiding moet een opleiding zijn op het gebied van wetenschap, technologie en wiskunde (STM), mits deze ten minste de volgende vakken omvat: wiskunde, natuurkunde en scheikunde.', '3. STM-opleidingen die geen natuurkunde en scheikunde omvatten (wiskunde moet wel worden behandeld in het niveau 3-opleidingsprogramma, met directe toegang tot programma\'s op ISCED-niveau 6 of 7), kunnen worden aanvaard als de kandidaten ten minste twee jaar ervaring hebben in de metaalbewerking of op het gebied van lassen in de vijf jaar voorafgaand aan de aanvraag.', '4. Andere opleidingen dan STM Education kunnen worden geaccepteerd als aanvragers ten minste 5 jaar ervaring hebben in metaalbewerking of op het gebied van lassen in de laatste 8 jaar voorafgaand aan de aanvraag. Deze aanvragers moeten zich ervan bewust zijn dat de wiskunde dikwijls basiskennis is om het IWT-opleidingsprogramma te beginnen. Aanvragers moeten slagen voor het IWS 0-examen om te worden toegelaten tot het IWT-opleidingsprogramma.']],
+  ['h3', 'Klachten'], ['p', 'Klachten over deze IWT opleiding kunnen overgemaakt worden aan het BLV.'],
+  ['band', [['h3', 'Volgende lessenreeks'], ['p', 'DWK Welding Roeselare – Krommebeekpark 7, 8800 Roeselare'], ['ul', ['Start: donderdag 10 september 2026', 'Elke donderdag tot eind juni 2027, met uitzondering van schoolvakanties']]]],
+  ask('Inschrijven voor de opleiding?', 'Inschrijven'),
+  ['gal', [I('vt-3'), I('vt-2'), I('vt-6')]]]},
+
+/* ---------- Ondersteuning ---------- */
+project: {tab: 'service', t: 'Projectondersteuning', b: [
+  ['row', [I('project'), I('x-tunnel'), I('x-ut1'), I('x-mt'), I('x-ut2'), I('x-kantoor')], [
+    ['p', 'Een DWK lasingenieur met NDT erkenning kan u bijstaan met allerhande lastechnische vraagstukken. Dit van eenvoudige vragen tot het volledig begeleiden van projecten.']]],
+  ['h3', 'Lascoördinator'], ['p', 'DWK-Welding biedt professionele lascoördinatie om ervoor te zorgen dat uw lasprojecten vlekkeloos verlopen. Onze ervaren lascoördinatoren zorgen voor de juiste planning, coördinatie en kwaliteitscontrole, waardoor u zich kunt concentreren op andere aspecten van uw project.'],
+  ['h3', 'Lasingenieur'], ['p', 'Onze deskundige lasingenieurs met NDT-erkenning staan klaar om uw lastechnische uitdagingen aan te pakken. Of het nu gaat om het optimaliseren van lasprocessen, het oplossen van complexe lastechnische vraagstukken of het verbeteren van de algehele laskwaliteit, onze lasingenieurs staan paraat om uw project naar nieuwe hoogten te tillen.'],
+  ['h3', 'Lasplannen opmaken'], ['p', 'Bij DWK-Welding begrijpen we het belang van nauwkeurige en gedetailleerde lasplannen. Onze experts zorgen voor de opmaak van uitgebreide lasplannen die voldoen aan de hoogste normen. Van materiaalspecificaties tot lasprocedures, wij zorgen ervoor dat uw lasprojecten gestructureerd en efficiënt worden uitgevoerd.'],
+  ['h3', 'ITP-opmaak (Inspection and Test Plan)'], ['p', 'Een gedegen Inspection and Test Plan (ITP) is essentieel voor het waarborgen van de kwaliteit van uw laswerk. DWK-Welding neemt de verantwoordelijkheid voor de opmaak van uw ITP, waarin inspectie- en testactiviteiten gedetailleerd worden beschreven. Zo kunt u met vertrouwen uw lasproject tegemoet zien.'],
+  ['h3', 'WPQR-opmaak (Welding Procedure Qualification Record)'], ['p', 'Onze toegewijde experts zijn bedreven in het opstellen van Welding Procedure Qualification Records (WPQR). Met grondige kennis van lasprocedures en -normen zorgen wij ervoor dat uw laswerk voldoet aan alle vereiste specificaties en normen, waardoor de kwaliteit en duurzaamheid worden gewaarborgd.'],
+  ['h3', 'Afnemen van lasserskwalificatie'], ['p', 'DWK-Welding neemt de verantwoordelijkheid voor het afnemen van lasserskwalificaties. Onze bekwame professionals voeren nauwgezette tests uit om ervoor te zorgen dat uw lassers voldoen aan de vereiste normen en competenties. Vertrouw op DWK-Welding voor een grondige kwalificatie van uw lassers.'],
+  ['tiles', [[I('kwal'), 'Lasserskwalificatie', 'kwal']]],
+  ['band', [['p', 'Onze klanten bevinden zich in erg diverse sectoren. Hierdoor hebben we de nodige expertise opgebouwd om snel en accuraat te handelen. Denk onder andere aan deze sectoren:'], ['ul', ['Mastenbouw', 'Offshore constructies', 'Piping projecten', 'Industriegebouwen', 'Kranen', 'Nucleaire industrie', 'Politie (Speciale Eenheden)', 'Waterbouwwerken']]]],
+  ask('Projectondersteuning nodig? DWK Welding Solutions, steeds tot uw dienst!')]},
+atelier: {tab: 'service', t: 'Eigen service-atelier', b: [
+  ['h', 'Onderhoud, herstelling en kalibratie van lastoestellen en toortsen van alle merken!'],
+  ['row', I('atelier-1'), [['h3', 'Onderhoud en herstelling van lasapparaten'],
+    ['p', 'Bij DWK Welding zijn we gespecialiseerd in het onderhoud en de herstelling van alle soorten lasapparaten, plasmasnijders, lastoortsen, … in ons eigen atelier.'],
+    ['p', 'Het is van cruciaal belang om lasapparaten regelmatig te onderhouden om potentiële problemen te identificeren en ongeplande stilstand te voorkomen. Schoonmaken en controleren van interne en externe onderdelen vergroot de levensduur van de lastoestellen. Het is minstens even belangrijk de bedrading, kabels en slangen ook te controleren op mogelijke beschadigingen of gebreken.'],
+    ['p', 'Daarnaast is het controleren van slijtage of schade aan elektroden, contactpunten ook van groot belang. Versleten of beschadigde onderdelen moeten tijdig worden vervangen om de veiligheid en efficiëntie te waarborgen.'],
+    ['p', 'DWK Welding biedt gespecialiseerde service aan en heeft ervaren technici die vertrouwd zijn met de specifieke vereisten van verschillende lasapparaten.'],
+    ['p', 'Door een gespecialiseerd bedrijf zoals DWK Welding in te schakelen voor het onderhoud en herstelling van lasapparaten, kunt u profiteren van professionele diensten en expertise. Dit minimaliseert het risico op onjuiste reparaties en zorgt ervoor dat uw lasapparaten optimaal blijven presteren. Vertrouwen op een deskundig team verhoogt de levensduur en betrouwbaarheid van uw lasapparatuur, wat essentieel is voor een efficiënte metaalbewerking.'],
+    ask('', 'Offerte opvragen')]],
+  ['row', I('atelier-2'), [['h3', 'Kalibratie van lasapparaten'],
+    ['p', 'De kalibratie van lastoestellen is een belangrijk aspect in het onderhoud. Het zorgt ervoor dat de apparaten nauwkeurig en betrouwbaar blijven werken, en dat de uitgevoerde laswerkzaamheden voldoen aan de vereiste normen. De technici van DWK Welding zijn gespecialiseerd in het kalibreren van lastoestellen van alle merken.'],
+    ['p', 'Kalibratie omvat het afstellen en bijstellen van verschillende parameters, zoals stroomsterkte, spanning en lasparameters, om ervoor te zorgen dat ze overeenkomen met de gewenste specificaties. Door regelmatige kalibratie kunnen afwijkingen in de meetwaarden worden gedetecteerd en gecorrigeerd, waardoor de nauwkeurigheid van de lasresultaten wordt gewaarborgd.'],
+    ['p', 'Het laten uitvoeren van regelmatige kalibratie door een gespecialiseerd bedrijf zoals DWK Welding biedt verschillende voordelen. Ten eerste zorgt het voor de naleving van industriële normen en specificaties, waardoor de kwaliteit en betrouwbaarheid van de laswerkzaamheden worden gewaarborgd. Bovendien kan een nauwkeurige kalibratie bijdragen aan het minimaliseren van lasfouten en het verbeteren van de efficiëntie van het lasproces.'],
+    ['p', 'Of u nu een Kemppi lasapparaat of een ander merk bezit, het is belangrijk om te investeren in regelmatige kalibratie om de prestaties en betrouwbaarheid ervan te optimaliseren.'],
+    ask('Onderhoud, herstelling of kalibratie nodig van één van uw lastoestellen? Wacht niet tot het probleem erger wordt en contacteer ons snel.')], true]]},
+kwal: {tab: 'service', t: 'Lasserskwalificatie', b: [
+  ['row', I('kwal'), [['h', 'Lasserskeuring'], ['p', 'DWK is een door DNV erkende examenorganisatie en bevoegd om lasserscertificeringen af te nemen volgens de volgende normen:'], ['ul', ['EN ISO 9606-serie', 'EN ISO 14732', 'ASME BPVC Sectie IX', 'AWS D.1-serie']]]],
+  ['p', 'Om aan te geven dat een lasser in staat is om te lassen volgens een bepaalde procedure wordt een WPQR (Welder Performance Qualification Record) of WOPQR (Welding Operator Performance Qualification Record) opgemaakt.'],
+  ['p', 'Goedgekeurde lassers en lasprocedures zijn belangrijk om een kwalitatief hoogstaand product af te leveren en zijn zelfs noodzakelijk in verschillende sectoren zoals bijvoorbeeld:'],
+  ['ul', ['Gelaste structuren en structureel staalwerk', 'Scheepsbouw', 'Vervaardiging van hef- en hijs apparatuur', 'Producenten drukvaten en ketels', 'Vervaardiging van opslagtanks', 'Pijpleidingen, buizen en fittingen', 'Materiaal voor transport van gevaarlijke stoffen']],
+  ['h3', 'Keuring van de lasser'],
+  ['p', 'Tijdens de test last de lasser een werkstuk volgens de vereiste normcriteria in het bijzijn van een DWK inspecteur. Na de laswerken en het noteren van de parameters voert de DWK inspecteur een visuele controle uit om te onderzoeken of het werkstuk voldoet aan de noodzakelijke criteria. Na een positieve visuele inspectie worden verdere non-destructieve en/of destructieve testen uitgevoerd in het labo volgens voorgeschreven staat in de te keuren norm.'],
+  ['p', 'Wanneer alle labotesten een positief resultaat geven, wordt een certificaat uitgereikt aan de lasser.'],
+  ['p', 'De klant voorziet de werkstukken die gelast moeten te worden en overhandigt de DWK inspecteur alle documentatie die betrekking hebben op de kwalificaties van de te keuren lasser voor de test kan gestart worden. Daarnaast zorgt de klant voor een veilige lasomgeving met voldoende licht om de test optimaal uit te kunnen voeren.'],
+  ['h3', 'Normen'],
+  ['p', 'De testen worden uitgevoerd op basis van de geldende normen in de sector. De meest voorkomende normen zijn:'],
+  ['ul', ['EN ISO 9606 (kwalificatie lasser): kwalificatie van lassers met onderverdeling in staal; aluminium; koper en koperlegeringen; nikkel en nikkellegeringen; titanium, zirkonium en hun legeringen.', 'EN ISO 14732 (kwalificatie operator): kwalificatie van lasoperatoren, bedieners en lasinstellers.', 'ASME BPVC Sectie IX: de ASME Boiler and Pressure Vessel Code (BPVC) is een verzameling voorschriften en richtlijnen ontwikkeld door de American Society of Mechanical Engineers (ASME) om het veilige ontwerp, de veilige constructie en de veilige werking van boilers en drukvaten te garanderen. Van de verschillende secties van de BPVC speelt sectie IX een cruciale rol bij het definiëren van de normen voor laskwalificaties.', 'AWS D.1-serie: AWS D1.1 is een essentiële norm voor het lassen van staalconstructies, opgesteld door de American Welding Society. Deze norm legt strikte eisen op aan het ontwerp, de fabricage en de kwaliteitsbewaking van laswerk. Het is een gangbare standaard die waarborgt dat gelaste staalconstructies veilig en betrouwbaar zijn.']],
+  ['h3', 'Klachtenprocedure'], ['p', 'Eventuele klachten kunnen worden gestuurd naar: klachten@dwk-welding.be'],
+  ask('Uw lassers laten keuren? DWK Welding Solutions, steeds tot uw dienst!')]},
+
+/* ---------- Producten ---------- */
+lastafels: {b: [
+  ['row', I('lt-main'), [['h', 'Een nieuwe lastafel kopen doe je bij DWK Welding aan de beste prijzen!'],
+    ['p', 'Kies voor de originele Demmeler lastafel en span uw werkstukken op zonder compromissen. Een Demmeler opspantafel betaalt zichzelf in no-time terug in tijdswinst, efficiëntie en laskwaliteit.'],
+    ['p', 'Demmeler heeft zeker de geschikte lastafel voor uw type project. Of het nu gaat om zeer complexe of om lichtere projecten, Demmeler opspantafels hebben producten die passen bij uw werkstuk. Door het doordachte en flexibele constructiesysteem dat Demmeler op de markt heeft gebracht, kunt u de lastafel uitbreiden en aanpassen naar uw eigen wensen.'],
+    ['h3', 'Welke lastafel kopen?'], ['p', 'DWK Welding maakte een handige overzichtspagina waar je de verschillen en voordelen per type opspantafel kunt ontdekken en zo direct de juiste keuze kunt maken.']]],
+  ['h', 'Las- en opspantafels'],
+  ['tiles', [[I('lt-16'), 'Lastafel voor lichte toepassingen – Ø16'], [I('lt-22'), 'Lastafel tot middelzware toepassingen – Ø22'], [I('lt-28'), 'Lastafel tot zware toepassingen – Ø28']]],
+  ['h', 'Toebehoren voor uw lastafel'],
+  ['tiles', [[I('lt-poten'), 'Tafelpoten'], [I('lt-opspan'), 'Opspansets'], [I('lt-overig'), 'Overige toebehoren']]],
+  ['band', [['h', 'Waarom een Demmeler lastafel kopen?'], ['feat', [[I('lt-w1'), 'Poot met mof', 'De huls aan de voet voorkomt bekneling en vermindert slijtage aan de kabels en slangen van uw (las-)apparatuur.'], [I('lt-w2'), 'Gepatenteerde PPS bouten', 'Zelfcentrerend, vormgesloten en contactbesparend opspannen. De Demmeler PPS-spanbout maakt het mogelijk.'], [I('lt-w3'), 'Nauwkeurige schaalverdeling', 'Asaanduiding in x- en y-richting. Elke Demmeler lastafel wordt standaard geleverd met precisieschaling.'], [I('lt-w4'), 'Beschermende verzinkboren', 'Optimale plaatsing van bouten en klemmen op uw lastafel. Dit met gelijktijdige bescherming van het tafelblad tegen beschadiging door materialen.'], [I('lt-w5'), 'Extra boringen', 'Extra boringen in de zijsteun van uw Demmeler lastafel zorgen voor nog meer klemmogelijkheden.']]]]]]},
+afzuiging: {b: [
+  ['h3', 'Plymovent afzuigarmen'],
+  ['ul', ['KUA: afzuigarm met metalen buis, aanbevolen voor onderhouds- en productielaswerkzaamheden en werkbanktoepassingen. Ideaal voor middelgrote werkplekken. Arm van 2, 3 en 4 meter.', 'EconomyArm (EA): afzuigarm met slang, aanbevolen voor onderhoudslassen, licht gebruik en werkbanktoepassingen. Arm van 3 en 4 meter.']],
+  ['p', 'De MobileGo is het basismodel. Het filteroppervlak is 15 m² en wordt gecombineerd met de EconomyArm. MobileGo is ideaal wanneer je ongeveer 1 spoel massief lasdraad of 7,5 kg elektroden per maand gebruikt. De MobileGo Plus wordt standaard geleverd met een KUA-arm en heeft een bijna dubbel zo grote filtercapaciteit: 26 m². Aanbevolen bij 2 spoelen massief lasdraad of 15 kg elektroden per maand.'],
+  ['row', I('afz-ruimte'), [['h', 'Ruimtelijke lasrookafzuiging'],
+    ['p', 'Ruimtelijke lasrookafzuiging zorgt er voor dat de concentratie lasrook onder controle wordt gehouden door één of enkele centrale punten in de hal. Het centraal filtersysteem zorgt voor een constante luchtcirculatie in uw werkplaats. Hierdoor wordt de vervuilde lucht herhaaldelijk gefilterd waardoor de lasrook- en stofdeeltjes worden opgevangen. De vervuilde lucht wordt onderaan aangezogen waarna de gefilterde, zuivere lucht op hoogte terug wordt uitgeblazen.'],
+    ['p', 'Hierdoor is de filtertoren in staat om een erg groot bereik te halen, waardoor er minder units nodig zijn in grotere werkplaatsen.'],
+    ['p', 'Bij een totaaloplossing dient er telkens een individuele oplossing gezocht te worden volgens verschillende criteria: aantal lassers, welke materialen, wat zich waar bevindt, aantal poorten, grootte van de ruimte… Zowel de engineering, volledige installatie als de ingebruikstelling wordt door DWK Welding uitgevoerd.'], ask('', 'Offerte opvragen')]],
+  ['row', I('afz-kap'), [['h', 'Afzuigkappen'],
+    ['p', 'Uiteraard zijn er ook omstandigheden waarbij afzuigarmen bij de bron en ruimtelijke afzuiging niet of moeilijk kan worden toegepast. Sommige systemen vereisen namelijk een uitgebreid toepassingsontwerp op de lasrookafzuiging te maximaliseren. Denk bijvoorbeeld aan robotmatig lassen, plasma- of laserlassen.'],
+    ['p', 'Andere afzuigingsmethoden kunnen bestaan uit afzuigtafels met afzuiging door de achterkant (backdraft) of via roosters in het werkblad (downdraft). Afzuigtafels en afzuigkappen worden dikwijls gebruikt op plaatsen waar kleine onderdelen worden gelast of waar afzuigarmen onpraktisch zijn.'], ask('', 'Offerte opvragen')], true]]},
+bescherming: {b: [
+  ['row', I('besch-1'), [['h', 'Beschermingsmateriaal'], ['p', 'DWK Welding verdeelt en verkoopt beschermingsmateriaal van onder andere Cepro en Weldas. We hebben onder andere onderstaande producten in ons gamma:'],
+    ['ul', ['Lasgordijnen', 'Kartonnen anti-spat wanden', 'Lamellen', 'Lasdekens', 'Lasschermen', 'Cabinesystemen', 'Lashandschoenen', 'Lasschorten', '…']], ['logos', ['Cepro', 'Weldas']],
+    ask('Nood aan nieuw beschermingsmateriaal? Bel of mail ons en we helpen je graag verder.')]],
+  ['img', I('besch-2')]]},
+beits: {b: [
+  ['row', I('beits-1'), [['h', 'Beitsproducten en beitsmachines'],
+    ['p', 'De beitsproducten van Chimiderouil behoren ook tot ons assortiment. Deze is reeds 50 jaar Franse topfabricant van beitsproducten en volledige beitsinstallaties. We kunnen standaardproducten aanbieden zoals:'],
+    ['ul', ['Inox beitspasta', 'Inox sproeibeits met ingebouwde ontvetter. Ideaal voor grotere oppervlaktes', 'Alu beits']],
+    ['p', 'Deze producten zijn verkrijgbaar in 5L en/of 30 L verpakking.'],
+    ['p', 'De beitsmachine Varin Cleaner II is eenvoudig draagbaar waardoor hij makkelijk kan meegenomen worden op locatie. In tegenstelling tot beitspasta is er geen inwerktijd nodig, waardoor u veel sneller kunt werken. Daarnaast is het gebruikte beitsmiddel niet giftig en kan het werkstuk eenvoudig met een vochtige doek worden afgeveegd.']]],
+  ['img', I('beits-2')],
+  ask('Meer informatie nodig over ons beitsmateriaal? Bel of mail ons en we helpen je graag verder.')]},
+toortsen: {b: [
+  ['h', 'Lastoortsen'], ['p', 'DWK Welding verdeelt en verkoopt Binzel, Trafimet en Kemppi toortsen voor MIG/MAG toepassingen en Kemppi laspistolen voor TIG toepassingen.'], ['logos', ['Binzel', 'Trafimet', 'Kemppi']],
+  ['h3', 'Eigen service atelier'], ['p', 'Ons eigen service atelier herstelt en reviseert uw oude of slecht werkende lastoortsen. Ook wanneer deze niet bij ons werden aangekocht, kunt u de toortsen bij ons laten herstellen.'],
+  ['tiles', [[I('atelier-1'), 'Eigen service-atelier', 'atelier']]],
+  ['row', I('toorts'), [['h', 'Specialist aangepaste lastoortsen'], ['p', 'Wist je dat wij bij DWK Welding niet alleen specialist zijn in standaard lastoortsen, maar dat onze expertise veel verder gaat? Of je nu op zoek bent naar verlengde toortsen, toortsen met speciale gasmondstukken van Binzel, of zelfs de nieuwe toortsen met roteerbare halzen van Trafimet, bij ons vind je altijd de juiste oplossing!']], true],
+  ask('Nood aan een nieuwe halfautomaat of TIG-toorts of heb je een slecht werkend laspistool? Bel of mail ons en we helpen je graag verder.')]},
+manipulator: {b: [
+  ['h', 'Lasmanipulatoren'], ['p', 'Heeft u nood aan een lasmanipulator of toevoegingen aan uw manipulatie-apparatuur? DWK Welding verdeelt en verkoopt ProArc manipulatoren. Vereenvoudig het rondom lassen van uw werkstuk. Met een ProArc manipulator is dit veiliger, minder vermoeiend en vooral efficiënter werken.'], ['logos', ['ProArc']],
+  ask('Nood aan een nieuwe manipulator? Bel of mail ons en we helpen je graag verder.', 'Contacteer ons')]},
+autogeen: {b: [
+  ['row', I('gloor'), [['h', 'Autogeeninstallaties'], ['p', 'DWK Welding verdeelt en verkoopt autogeeninstallaties en onderdelen voor autogeeninstallaties van Gloor en GCE.'], ['ul', ['Reduceerventielen', 'Las- en snijbranders', 'Veiligheidsvoorzieningen', 'Snelkoppelingen', 'Tweelingslangen', 'Toebehoren']], ['logos', ['Gloor', 'GCE']],
+    ask('Nood aan een nieuwe autogeeninstallatie? Bel of mail ons en we helpen je graag verder.', 'Contacteer ons')]]]},
+puntlas: {b: [
+  ['h', 'Puntlasapparatuur'], ['p', 'DWK Welding verdeelt en verkoopt Tecna puntlasapparatuur en toebehoren.'], ['ul', ['Stationaire puntlasmachines', 'Puntlastangen', 'Tafelmodel puntlasmachines', 'Verrijdbare puntlasmachines', 'Toebehoren']], ['logos', ['Tecna']],
+  ask('Nood aan een nieuwe puntlasser? Bel of mail ons en we helpen je graag verder.', 'Contacteer ons')]},
+toevoeg: {b: [['img', [I('x-hardfacing')]], ['p', 'Ook projectspecifiek toevoegmateriaal en hardfacing: veel soorten hardlasdraad standaard op stock.']]},
+laser: {b: [['tiles', [[I('lc-main'), 'Lasercabine', 'lasercabine'], ['img/p/fastbeam.jpg', 'Kemppi FastBeam 3', 'fastbeam'], [I('th45'), 'THEO MA1-45', 'theo45'], [I('th65'), 'THEO MA1-65', 'theo65']]]]},
+lasapparaten: {b: [['img', [I('x-x3')]], ['tiles', [[I('tig'), 'TIG lastoestellen', 'tig'], [I('mma'), 'Elektrode lastoestellen (MMA)', 'mma'], [I('kg'), 'Kemppi KempGouge ARC 800', 'kempgouge']]]]},
+
+/* ---------- Toestellen / subpagina's ---------- */
+lasercabine: {tab: 'producten', back: 'laser', t: 'Lasercabine', b: [
+  ['row', I('lc-main'), [['h', 'Veilige, modulaire lasercabines voor laserlassen'],
+    ['p', 'Laserlassen biedt tal van voordelen op het vlak van snelheid, nauwkeurigheid en laskwaliteit. Om laserbewerkingen veilig uit te voeren, is een geschikte afscherming essentieel. DWK Welding verdeelt veilige, modulaire lasercel voor laserlasinstallaties, ontworpen om een gecontroleerde en veilige werkomgeving te creëren.'],
+    ['p', 'De lasercabines zijn modulair opgebouwd en kunnen worden aangepast aan de beschikbare ruimte, de toepassing en de gewenste configuratie. Dankzij het geïntegreerde dak en de verschillende veiligheidsvoorzieningen vormt de cabine een complete afscherming rond de laserlasinstallatie.'],
+    ['h3', 'Veiligheid centraal'], ['p', 'De lasercel kan worden uitgerust met verschillende veiligheidsopties die ervoor zorgen dat de laserinstallatie alleen kan worden gebruikt wanneer aan de vereiste veiligheidsvoorwaarden is voldaan.']]],
+  ['row', [I('lc-int'), I('lc-int2'), I('lc-int3')], [['h3', 'Modulair opgebouwd'],
+    ['p', 'Elke productieomgeving is anders. Daarom zijn de lasercabines modulair opgebouwd en kunnen ze worden afgestemd op de beschikbare ruimte en de gewenste laserlasopstelling.'],
+    ['p', 'Van een compacte lasercel tot een grotere configuratie voor geautomatiseerde laserlasprocessen: de cabine kan worden opgebouwd volgens de specifieke noden van uw productieomgeving.'],
+    ['p', 'Ook de positionering van toegangsdeuren, bedieningselementen, camerabewaking en andere veiligheidsvoorzieningen kan in functie van de toepassing worden bepaald.'],
+    ['h3', 'Een veilige werkomgeving voor laserlassen'],
+    ['p', 'Een professionele lasercel zorgt ervoor dat laserlaswerkzaamheden gecontroleerd en afgeschermd kunnen worden uitgevoerd. De combinatie van een volledig gesloten cabine, een geïntegreerd dak en verschillende veiligheidsvoorzieningen maakt deze oplossing geschikt voor bedrijven die laserlassen professioneel willen integreren in hun productieproces.']], true],
+  ['band', [['h', 'Mogelijke veiligheidsvoorzieningen'], ['feat', [[I('lc-keypad'), 'Automatische deurvergrendeling met keypad', 'De toegang tot de lasercel kan worden beveiligd met een codegestuurde deurvergrendeling.'], [I('lc-exit'), 'Emergency release', 'Een noodontgrendeling maakt het mogelijk om de cabine in een noodsituatie snel te verlaten.'], [I('lc-cam'), 'Camera met externe monitor', 'Dankzij een camerafeed langs de buitenkant van de lasercabine kan het lasproces vanuit een veilige positie opgevolgd worden.'], [I('lc-status'), 'Statusverlichting', 'Een duidelijk zichtbaar indicatielicht geeft de status van de lasercel aan, bijvoorbeeld groen of rood.'], [I('lc-nood'), 'Externe noodknop', 'De externe noodknop zorgt er voor dat de laser automatisch uitgeschakeld wordt en de deurvergrendeling onderbroken wordt zodat bij een noodgeval de cel veilig kan worden betreden.'], [I('lc-magneet'), 'Magneetcontacten', 'De positie van de deuren wordt gecontroleerd als onderdeel van het veiligheidssysteem.']]]]],
+  ask('Op zoek naar een veilige lasercabine voor uw laserlasinstallatie? DWK Welding bekijkt samen met u welke configuratie het beste aansluit bij uw toepassing, beschikbare ruimte en gewenste veiligheidsvoorzieningen.', 'Contacteer ons')]},
+fastbeam: {tab: 'producten', back: 'laser', t: 'Kemppi FastBeam 3', b: [
+  ['row', 'img/p/fastbeam.jpg', [['h', 'Kemppi FastBeam 3'],
+    ['p', 'FastBeam 3 brengt de prestaties van een 3 kW-fiberlaser samen in een handgeleid lassysteem dat is gemaakt voor echte industriële productie. Het in Finland gefabriceerde systeem combineert hoge lassnelheden en een diepe inbranding met een smalle warmte-beïnvloede zone, wat vervorming en nabewerking helpt verminderen.'],
+    ['p', 'Met Penetration Shape Control kunnen lassers de bundelvorm, balans en het vermogen afstemmen op de verbinding, terwijl de wobble-breedte instelbaar is van 0 tot 5 mm bij een frequentie van 20 tot 200 Hz voor nauwkeurige controle over het lasprofiel.'],
+    ['p', 'Weld Assist vereenvoudigt het instellen van parameters en de integratie met WeldEye levert lasgegevens en traceerbaarheid.'],
+    ['p', 'Meerlaagse veiligheidsfuncties, een stroombron op wielen, een ControlPad met een bereik tot 10 meter, gecontroleerde toevoegdraadaanvoer en een ergonomische watergekoelde toorts maken FastBeam 3 de ideale keuze.']]],
+  ['h3', 'Kenmerken Kemppi FastBeam 3'],
+  ['ul', ['In Finland geproduceerde 3 kW fiberlaser', 'Reserveonderdelen blijven lang verkrijgbaar', 'Hoge snelheid en diepe inbranding', 'Smalle door warmte beïnvloede zone', 'Penetration Shape Control', 'Verstelbare bundeloscillatie van 0-5 mm bij 20-200 Hz', 'Weld Assist voor snelle, geleide instelling van parameters', 'Watergekoelde laserbron en LT3-lastoorts', 'Externe koeler met hoge capaciteit en keuze uit slangen van voor 5 en 10 m', 'CoolFeed 300 voor lasdraad van 0,8-1,6 mm', 'Dubbele draadaanvoer met twee CoolFeed 300-units', 'ControlPad-bediening tot 10 m verwijderd vanaf de stroombron', 'Ergonomische LT3-toorts', 'Optionele CoolFeed-zwenkarm', 'Dubbele onderwagen voor transport van mobiele systemen']],
+  ['tbl', [['Aansluitspanning', '3~400V / 50/60Hz'], ['Laserklasse', 'Klasse 4'], ['Diameter optische vezel', '50 µm'], ['Lengte optische vezel', '10 m'], ['Maximaal laservermogen', '3000 W'], ['Lasergolflengte', '1070 nm'], ['Laserstraalkwaliteit', 'BPP 0.7'], ['Bedrijfstemperatuur bereik', '5 – 40 °C'], ['Beschermingsgraad', 'IP33'], ['EMC-klasse', 'A'], ['Afmetingen (L x B x H)', '1100 x 468 x 847 mm'], ['Gewicht zonder accessoires', '110 kg']], 'Eigenschappen Kemppi FastBeam 3'],
+  off,
+  ['row', I('fb-reel'), [['h3', 'Finse betrouwbaarheid voor langdurige productie'], ['p', 'De FastBeam 3, vervaardigd in Finland, biedt betrouwbare prestaties voor dagelijks industrieel laserlassen. Reserveonderdelen blijven lang verkrijgbaar en betrouwbare ondersteuning bevordert de productiviteit en verhoogt de waarde van de investering.']]],
+  ['row', I('fb-weld'), [['h3', 'Sneller in te stellen en nauwkeurige lascontrole'], ['p', 'FastBeam 3 koppelt de kracht van een 3 kW fiberlaser aan een verstelbare bundelvorm, balans, oscillatie en kracht, zodat lassers hun lassnelheid kunnen verhogen met behoud van controle over inbranding en lasprofiel, met sterkere lassen als resultaat.']]],
+  ['row', I('fb-safe'), [['h3', 'Toonaangevende veiligheid bij laserlassen'], ['p', 'FastBeam 3 biedt veiliger handheld laserlassen met kleurgecodeerde statuslampjes, een beperkte startperiode na toortscontact en automatische uitschakeling van de laser met dubbele back-up.']]],
+  ['row', I('fb-pad'), [['h3', 'Robuuste controlpad'], ['p', 'Bedien FastBeam 3 met de robuuste ControlPad met touchscreen en de meegeleverde kabel van 10 meter.']]],
+  ['stats'],
+  laserIcons(I('fb-torch'), 'Voordelen Kemppi FastBeam 3 laser lasapparaten', 'Kemppi FastBeam 3 laser lasapparaten zijn compacte, mobiele handbediende laserlasapparaten met waterkoeling. Een externe koeler met hoge capaciteit koelt zowel de laserbron als de LT3-lastoorts, voor een stabiele laskwaliteit, ook bij langdurig lassen.'),
+  ask('Ook overtuigd over de kwaliteiten van de Kemppi laser lastoestellen?', 'Contacteer ons')]},
+theo45: {tab: 'producten', back: 'laser', t: 'THEO MA1-45', b: [
+  ['row', I('th45'), [['h', 'THEO MA1-45'], ...theoTxt.map(x => ['p', x])]],
+  ...theoMore,
+  theoTbl('1200 W', ['4,5 mm', '4,5 mm', '4 mm', '4,5 mm', '3,5 mm', '1,5 mm'], '38 kg'),
+  off, ['stats'],
+  laserIcons(I('th-torch'), 'Voordelen THEO laser lasapparaten', 'THEO laser lasapparaten zijn erg compacte, draagbare handbediende laser lasapparaten met luchtkoeling. Dit komt omdat de laser erg energie-efficiënt werkt en dus veel minder warmte genereert dan de klassieke lasapparaten.'),
+  theoNote]},
+theo65: {tab: 'producten', back: 'laser', t: 'THEO MA1-65', b: [
+  ['row', I('th65'), [['h', 'THEO MA1-65'], ...theoTxt.map(x => ['p', x])]],
+  ...theoMore,
+  theoTbl('1500 W', ['6,5 mm', '6,5 mm', '5,5 mm', '6,5 mm', '4,5 mm', '3 mm'], '39 kg'),
+  off, ['stats'],
+  laserIcons(I('th-torch'), 'Voordelen THEO laser lasapparaten', 'THEO laserlasapparaten zijn erg compacte, draagbare handbediende laser lasapparaten met luchtkoeling. Dit komt omdat de laser erg energie-efficiënt werkt en dus veel minder warmte genereert dan de klassieke lasapparaten.'),
+  theoNote]},
+kempgouge: {tab: 'producten', back: 'lasapparaten', t: 'Kemppi KempGouge ARC 800', b: [
+  ['row', I('kg'), [['h', 'KempGouge ARC 800'], ['p', '3x 400V | 20–800A'],
+    ['p', 'KempGouge levert 800 A gutsstroom bij 50% inschakelduur. De karakteristiekcurve is specifiek ontworpen voor gutsen met een koolstofelektrode. De gutseigenschappen zijn geoptimaliseerd en het geluidsniveau is zeer laag. Het pakket bevat de stroombron, het functiepaneel en de transportunit voor goede mobiliteit. De KempGouge laat u lasfouten herstellen, lasnaad afschuining maken, metalen snijden, openingen maken, gietijzer reinigen en overtollig metaal verwijderen.'],
+    ['p', 'KempGouge ARC 800 biedt productiviteit en gemak tijdens gutswerkzaamheden. Als het apparaat is voorzien van de optionele R10-afstandsbediening, kan de gutsstroom rechtstreeks vanaf de werkplek worden ingesteld. Hierdoor hoeft de lasser niet meer heen en weer te lopen tussen het werkstuk en de stroombron. De guts-lastang GT4000 is ontworpen voor gebruik met de KempGouge en is geschikt voor ronde of platte elektroden. De voor het gutsen benodigde perslucht kan worden afgesteld met de regelknop op de lastang.']]],
+  ['h3', 'Kenmerken Kemppi KempGouge ARC 800'], ['ul', ['Speciaal ontworpen voor gutsen met een koolstofelektrode', 'Bijzonder energie-efficiënt', 'Compact en eenvoudig te verplaatsen', 'Stroomsterkte in te stellen met het functiepaneel of met de afstandsbediening']],
+  ['h3', 'Een snelle, effectieve en veilige manier om:'], ['ul', ['Grondlagen te openen', 'Slechte lassen en scheuren te verwijderen', 'Lasnaden voor te bereiden', 'Metaal te snijden', 'Openingen te maken']],
+  ['img', I('kg-gouge')], ['p', 'KempGouge ARC 800 maakt gutsen met een koolstofelektrode eenvoudig.'],
+  ['row', I('kg-gt'), [['p', 'Gutstang GT4000 is ontworpen voor gebruik met de KempGouge en is geschikt voor ronde of platte elektroden.']]],
+  ['row', I('kg-r10'), [['p', 'De KempGouge ARC 800 kan uitgerust worden met een R10-afstandsbediening waarmee de gutsstroom rechtstreeks vanuit de werkplek geregeld kan worden.']]],
+  ['tbl', [['Aansluitspanning', '3x 400V'], ['Nullastspanning', '50V'], ['Inschakelduur', '50% – 800A'], ['Lasstroom max.', '800A'], ['Afmetingen (L x B x H)', '700 x 660 x 1400 mm'], ['Gewicht (incl. transportunit)', '115 kg']], 'Eigenschappen Kemppi KempGouge ARC 800'],
+  off]},
+tig: {tab: 'producten', back: 'lasapparaten', t: 'TIG lastoestellen', b: [
+  ['row', I('tig'), [['h', 'TIG lasapparaat'],
+    ['p', 'Een nauwkeurige ontsteking en een rustige, stabiele lasstroom zijn de basiskenmerken van elk model in ons assortiment TIG-lasapparatuur. U kunt optionele afstandsbedieningen kiezen die passen bij de omstandigheden van de werkplaats of het werkterrein. Zo kunnen de lassers zich concentreren op kwaliteit.'],
+    ['p', 'DWK Welding heeft een ruime stock aan Kemppi lastoestellen en kan dus erg snel uitleveren. We helpen je graag verder om het perfecte lasapparaat te vinden voor uw noden!'], ask('', 'Offerte opvragen')]],
+  ['models', ['Minarc T DC', 'MOST Pontig 200 AC/DC', 'Minarc T AC/DC', 'Master T AC/DC', 'Master T DC']],
+  ['h3', 'Is een TIG lastoestel het juiste toestel voor je noden?'],
+  ['p', 'Dan geeft DWK Welding je de keuze uit het compacte Kemppi Minarc T DC lasapparaat, het geavanceerde Kemppi Master T lasapparaat, of ga je voor de nieuwe compacte krachtpatser Kemppi Minarc T AC/DC.'],
+  ['p', 'Maar dit is niet alles, recent voegden we het Most PonTig 200 AC/DC lasapparaat toe aan onze catalogus. Een kleine krachtpatser tot 200A in een erg gunstige prijscategorie!'],
+  ['tiles', [[I('mma'), 'Elektrode lastoestellen (MMA)', 'mma'], [I('kg'), 'Kemppi KempGouge ARC 800', 'kempgouge']]]]},
+mma: {tab: 'producten', back: 'lasapparaten', t: 'Elektrode lastoestellen', b: [
+  ['row', I('mma'), [['h', 'Elektrode lasapparaat (MMA)'],
+    ['p', 'Compact, lichtgewicht en vakkundig. De elektrodelasapparatuur (MMA) van Kemppi voldoet in ieder opzicht aan professionele lasvereisten. De regeling van boogontsteking en stabiliteitsdynamiek zorgt ervoor dat elke elektrode moeiteloos brandt en kwaliteitslassen produceert.'],
+    ['p', 'Alle modellen zijn geschikt voor gebruik in combinatie met stroomgeneratoren en kunnen werken binnen een breed gebied aan omstandigheden, van temperaturen onder nul tot woestijnhitte.'],
+    ['p', 'DWK Welding heeft een ruime stock aan Kemppi lastoestellen en kan dus erg snel uitleveren. We helpen je graag verder om het perfecte lasapparaat te vinden voor uw noden! Contacteer ons en maak vrijblijvend een afspraak met één van onze vertegenwoordigers.'], ask('', 'Contacteer ons')]],
+  ['models', ['Minarc 150', 'Minarc Evo 180', 'Master S 400/500']],
+  ['h3', 'Valt de keuze voor een elektrode lastoestel?'],
+  ['p', 'Dan geeft DWK Welding je de keuze tussen de nieuwe Kemppi Minarc 150, de Kemppi Minarc Evo 180 of voor de Kemppi Master S.'],
+  ['tiles', [[I('tig'), 'TIG lastoestellen', 'tig'], [I('kg'), 'Kemppi KempGouge ARC 800', 'kempgouge']]]]}
+};
+})();
