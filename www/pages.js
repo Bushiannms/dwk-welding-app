@@ -346,6 +346,23 @@ vuylsteke: {tab: 'home', back: 'nieuws', t: 'Hoe Vuylsteke Constructie bijdroeg 
   ['tags', [['Kemppi X5 watergekoeld', 'lasapparaten'], ['Kobelco metaalgevulde lasdraad', 'toevoeg'], ['Mechanisatie via tracks', 'tractor'], ['Projectondersteuning', 'project'], ['Visueel Lasinspecteur (opleiding)', 'vt'], ['Technisch advies', 'project']]],
   ask('Wil je ook efficiënter en kwalitatiever lassen? Laat je gegevens achter en we nemen snel contact met je op om samen de mogelijkheden te bekijken.', 'Contacteer ons')]},
 nieuws: {tab: 'home', t: 'Nieuws', b: [
-  ['tiles', [[I('fo-prod'), 'Klant aan het woord: Forena en de DWK Lascobot', 'forena'], [I('vu-jtube'), 'Klant aan het woord: Vuylsteke Constructie en het Prinses Elisabeth energie-eiland', 'vuylsteke'], [I('scorpio-poster'), 'Demo Promotech Scorpio lastractor', 'scorpio'], [I('dragon-hs-poster'), 'Demo Promotech Dragon HS & Hypertherm Powermax 125', 'dragon'], [I('mt-poster'), 'Het belang van Magnetisch Niet-Destructief Onderzoek', 'mt'], ['img/p/minarc-m-223.jpg', 'Nieuw: Kemppi Minarc M 223 Auto', 'minarc223']]]]}
+  ['tiles', [[I('fo-prod'), 'Klant aan het woord: Forena en de DWK Lascobot', 'forena'], [I('vu-jtube'), 'Klant aan het woord: Vuylsteke Constructie en het Prinses Elisabeth energie-eiland', 'vuylsteke'], [I('scorpio-poster'), 'Demo Promotech Scorpio lastractor', 'scorpio'], [I('dragon-hs-poster'), 'Demo Promotech Dragon HS & Hypertherm Powermax 125', 'dragon'], [I('mt-poster'), 'Het belang van Magnetisch Niet-Destructief Onderzoek', 'mt'], ['img/p/minarc-m-223.jpg', 'Nieuw: Kemppi Minarc M 223 Auto', 'minarc223']]]]},
+normen: {tab: 'service', t: 'Normeringen', b: [
+  ['row', I('normen'), [['p', 'Ontdek de uitgebreide expertise van DWK Welding op het gebied van laskwaliteitssystemen. Onze ervaren lasingenieurs staan paraat om u te begeleiden bij het behalen en handhaven van hoogwaardige laskwaliteit volgens specifieke normen.']]],
+  ['cards', [['EN 1090 – Constructieve stalen en aluminium constructies', '', 'Voor projecten die constructieve stalen en aluminium constructies vereisen, zorgen onze deskundige lasingenieurs ervoor dat uw lassen voldoen aan de rigoureuze normen van EN 1090. Dit waarborgt niet alleen de veiligheid maar ook de duurzaamheid van uw constructies.'],
+    ['EN 15085 – Lassen van spoorwegvoertuigen en -onderdelen', '', 'Als het gaat om de productie van spoorwegvoertuigen en -onderdelen, is naleving van EN 15085 essentieel. DWK Welding begeleidt u bij het voldoen aan deze norm, waarbij we de hoogste normen van lasintegriteit en -kwaliteit handhaven.'],
+    ['EN 17660 – Lassen van betonstaal', '', 'Onze lasingenieurs bieden begeleiding bij het implementeren van hoogwaardige lastechnieken volgens EN 17660, waardoor uw constructies in betonstaal aan strenge normen voldoen en de gewenste kwaliteit bereiken.'],
+    ['ISO 3834 – Kwaliteitsborging in het lassen', '', 'Bij DWK Welding begrijpen we het belang van kwaliteitsborging in het lassen. We ondersteunen u bij het implementeren van alle niveaus van ISO 3834, waardoor uw lassen consistent en betrouwbaar zijn, ongeacht de complexiteit van het project.'],
+    ['PED – Drukapparatuurrichtlijn', '', 'Voor projecten met drukapparatuur is naleving van de PED van cruciaal belang. Onze experts begeleiden u bij het implementeren van de vereiste procedures om te voldoen aan de strenge eisen van de Drukapparatuurrichtlijn.']]],
+  ['p', 'Bij DWK Welding streven we ernaar om de hoogste normen van laskwaliteit te handhaven en u te voorzien van de nodige begeleiding om te voldoen aan specifieke normen die relevant zijn voor uw industrie. Vertrouw op ons voor deskundig advies en professionele ondersteuning op maat van uw projectbehoeften.'],
+  ask('Meer informatie nodig? DWK Welding Solutions, steeds tot uw dienst!')]},
+toevoegproj: {tab: 'service', t: 'Speciaal toevoegmateriaal', b: [
+  ['row', I('hardfacing2'), [['h', 'Projectspecifiek toevoegmateriaal'],
+    ['p', 'DWK Welding is tevens gespecialiseerd in projectspecifieke lasdraad zoals bijvoorbeeld voor het oplassen, ook wel hardfacing genoemd.'],
+    ['p', 'Hardfacing is een metaalbewerkingsproces waarbij harder materiaal op een basismetaal wordt aangebracht. Het wordt door middel van gespecialiseerde laselektroden of lasdraden aan het basismateriaal gelast.'],
+    ['p', 'De experten van DWK-Welding hebben de expertise om het juiste speciaal toevoegmateriaal te selecteren voor jouw specifieke toepassing.'],
+    ['p', 'We hebben heel wat speciale toevoegmaterialen standaard op stock liggen en kunnen daardoor erg snel uitleveren.']]],
+  ['tiles', [['img/t-toevoeg.jpg', 'Toevoegmaterialen', 'toevoeg']]],
+  ask('Meer informatie gewenst? DWK Welding Solutions, steeds tot uw dienst!')]}
 };
 })();

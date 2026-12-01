@@ -315,10 +315,10 @@ const P=[
 const SV=[
 ['/lastechnisch-ingenieursbureau/',{nl:'Onderhoud, herstelling en kalibratie',fr:'Entretien, réparation et calibrage',en:'Maintenance, repair and calibration'},{nl:'Eigen service atelier voor toortsen en lasapparatuur.',fr:'Atelier propre pour torches et postes.',en:'Own workshop for torches and machines.'},'atelier'],
 ['/projectondersteuning/',{nl:'Projectondersteuning',fr:'Support de projet',en:'Project support'},{nl:'Lastechnische begeleiding van uw project.',fr:'Accompagnement technique de votre projet.',en:'Welding engineering support for your project.'},'project'],
-['/normeringen/',{nl:'Normeringen',fr:'Normes',en:'Standards'},{nl:'Hulp bij normen en codes.',fr:'Aide pour normes et codes.',en:'Help with standards and codes.'}],
+['/normeringen/',{nl:'Normeringen',fr:'Normes',en:'Standards'},{nl:'Hulp bij normen en codes.',fr:'Aide pour normes et codes.',en:'Help with standards and codes.'},'normen'],
 ['/lasserskwalificatie/',{nl:'Lasserskwalificatie',fr:'Qualification des soudeurs',en:'Welder qualification'},{nl:'Kwalificatietesten voor uw lassers.',fr:'Tests de qualification pour vos soudeurs.',en:'Qualification testing for your welders.'},'kwal'],
 ['/niet-destructief-onderzoek/',{nl:'Niet-destructief lasonderzoek',fr:'Contrôle non destructif',en:'Non-destructive testing'},{nl:'NDO van uw lasnaden.',fr:'CND de vos soudures.',en:'NDT of your welds.'},'ndo'],
-['/projectspecifiek-toevoegmateriaal/',{nl:'Projectspecifiek toevoegmateriaal',fr:"Métal d'apport spécifique",en:'Project-specific filler'},{nl:'Ook hardfacing: veel soorten hardlasdraad standaard op stock.',fr:'Y compris le rechargement dur : large stock.',en:'Including hardfacing: many hardfacing wires in stock.'}]
+['/projectspecifiek-toevoegmateriaal/',{nl:'Projectspecifiek toevoegmateriaal',fr:"Métal d'apport spécifique",en:'Project-specific filler'},{nl:'Ook hardfacing: veel soorten hardlasdraad standaard op stock.',fr:'Y compris le rechargement dur : large stock.',en:'Including hardfacing: many hardfacing wires in stock.'},'toevoegproj']
 ];
 const TR=[
 [{nl:'Visueel lasinspecteur',fr:'Inspecteur visuel de soudure',en:'Visual welding inspector'},{nl:'Leer lasnaden visueel beoordelen.',fr:'Apprendre à évaluer visuellement les soudures.',en:'Learn to assess welds visually.'},'vt'],
@@ -468,7 +468,7 @@ function blk(b){const k=b[0];
  if(k==='tiles')return `<div class="pg-tiles">${b[1].map(x=>x[2]?`<a href="#${esc(x[2])}"><img src="${esc(x[0])}" alt="" loading="lazy"><span>${esc(X(x[1]))} ›</span></a>`:`<div><img src="${esc(x[0])}" alt="" loading="lazy"><span>${esc(X(x[1]))}</span></div>`).join('')}</div>`;
  if(k==='quote')return `<div class="pg-q"><blockquote><p>${esc(X(b[1]))}</p></blockquote>${b[3]?`<div class="who">${b[2]?`<img src="${esc(b[2])}" alt="" loading="lazy">`:''}<div><b>${esc(b[3])}</b><span>${esc(X(b[4]))}</span></div></div>`:''}</div>`;
  if(k==='nums')return `</div><div class="pg-nums"><div class="wrap">${b[1].map(n=>`<div><b>${esc(n[0])}</b><span>${esc(X(n[1]))}</span></div>`).join('')}</div></div><div class="wrap">`;
- if(k==='cards')return `<div class="pg-cards">${b[1].map(c=>`<div><h3>${esc(X(c[0]))}</h3><i>${esc(X(c[1]))}</i><p>${esc(X(c[2]))}</p></div>`).join('')}</div>`;
+ if(k==='cards')return `<div class="pg-cards">${b[1].map(c=>`<div><h3>${esc(X(c[0]))}</h3>${c[1]?`<i>${esc(X(c[1]))}</i>`:''}<p>${esc(X(c[2]))}</p></div>`).join('')}</div>`;
  if(k==='tags')return `<div class="pg-tags">${b[1].map(x=>`<a href="#${esc(x[1])}">${esc(X(x[0]))}</a>`).join('')}</div>`;
  if(k==='link')return `<p><a class="btn" href="#${esc(b[2])}">${esc(X(b[1]))}</a></p>`;
  if(k==='band')return `</div><div class="pg-band${b[2]?' '+b[2]:''}"><div class="wrap">${b[1].map(blk).join('')}</div></div><div class="wrap">`;
@@ -526,6 +526,8 @@ let tm;function toast(s){const x=$('toast');x.textContent=s;x.classList.add('on'
 $('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('msg').textContent);toast(t('copied'))}catch(e){const r=document.createRange();r.selectNodeContents($('msg'));const s=getSelection();s.removeAllRanges();s.addRange(r)}});
 
 if(window.Capacitor){const n=document.querySelector('[data-i="install"]');if(n)n.style.display='none'}
+if(window.Capacitor&&Capacitor.Plugins&&Capacitor.Plugins.App){const A=Capacitor.Plugins.App;A.addListener('backButton',()=>{const h=location.hash.slice(1);if(history.length>1&&h&&h!=='home')history.back();else if(h&&h!=='home')location.hash='home';else A.exitApp()})}
+
 render();route();setInterval(status,60000);
 }
 </script>

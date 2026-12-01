@@ -2191,5 +2191,89 @@ window.PGX={
 "Nieuw: Kemppi Minarc M 223 Auto": [
 "Nouveau : Kemppi Minarc M 223 Auto",
 "New: Kemppi Minarc M 223 Auto"
+],
+"Normeringen": [
+"Normes",
+"Standards"
+],
+"Ontdek de uitgebreide expertise van DWK Welding op het gebied van laskwaliteitssystemen. Onze ervaren lasingenieurs staan paraat om u te begeleiden bij het behalen en handhaven van hoogwaardige laskwaliteit volgens specifieke normen.": [
+"Découvrez l’expertise étendue de DWK Welding en systèmes de qualité du soudage. Nos ingénieurs soudeurs expérimentés vous accompagnent pour atteindre et maintenir une qualité de soudage élevée selon des normes spécifiques.",
+"Discover DWK Welding’s extensive expertise in welding quality systems. Our experienced welding engineers are ready to guide you in achieving and maintaining high welding quality according to specific standards."
+],
+"EN 1090 – Constructieve stalen en aluminium constructies": [
+"EN 1090 – Structures en acier et en aluminium",
+"EN 1090 – Structural steel and aluminium structures"
+],
+"Voor projecten die constructieve stalen en aluminium constructies vereisen, zorgen onze deskundige lasingenieurs ervoor dat uw lassen voldoen aan de rigoureuze normen van EN 1090. Dit waarborgt niet alleen de veiligheid maar ook de duurzaamheid van uw constructies.": [
+"Pour les projets de structures en acier et en aluminium, nos ingénieurs soudeurs veillent à ce que vos soudures répondent aux exigences rigoureuses de l’EN 1090. Cela garantit non seulement la sécurité, mais aussi la durabilité de vos constructions.",
+"For projects that require structural steel and aluminium structures, our expert welding engineers make sure your welds meet the rigorous requirements of EN 1090. This ensures not only the safety but also the durability of your structures."
+],
+"EN 15085 – Lassen van spoorwegvoertuigen en -onderdelen": [
+"EN 15085 – Soudage des véhicules ferroviaires et de leurs composants",
+"EN 15085 – Welding of railway vehicles and components"
+],
+"Als het gaat om de productie van spoorwegvoertuigen en -onderdelen, is naleving van EN 15085 essentieel. DWK Welding begeleidt u bij het voldoen aan deze norm, waarbij we de hoogste normen van lasintegriteit en -kwaliteit handhaven.": [
+"Pour la production de véhicules ferroviaires et de leurs composants, le respect de l’EN 15085 est essentiel. DWK Welding vous accompagne pour satisfaire à cette norme, en maintenant les plus hauts niveaux d’intégrité et de qualité des soudures.",
+"When it comes to producing railway vehicles and components, compliance with EN 15085 is essential. DWK Welding guides you in meeting this standard while maintaining the highest levels of weld integrity and quality."
+],
+"EN 17660 – Lassen van betonstaal": [
+"EN 17660 – Soudage des aciers d’armature",
+"EN 17660 – Welding of reinforcing steel"
+],
+"Onze lasingenieurs bieden begeleiding bij het implementeren van hoogwaardige lastechnieken volgens EN 17660, waardoor uw constructies in betonstaal aan strenge normen voldoen en de gewenste kwaliteit bereiken.": [
+"Nos ingénieurs soudeurs vous accompagnent dans la mise en œuvre de techniques de soudage de qualité selon l’EN 17660, pour que vos constructions en acier d’armature répondent à des normes strictes et atteignent la qualité souhaitée.",
+"Our welding engineers provide guidance in implementing high-quality welding techniques according to EN 17660, so your reinforcing steel structures meet strict standards and reach the desired quality."
+],
+"ISO 3834 – Kwaliteitsborging in het lassen": [
+"ISO 3834 – Assurance qualité en soudage",
+"ISO 3834 – Quality assurance in welding"
+],
+"Bij DWK Welding begrijpen we het belang van kwaliteitsborging in het lassen. We ondersteunen u bij het implementeren van alle niveaus van ISO 3834, waardoor uw lassen consistent en betrouwbaar zijn, ongeacht de complexiteit van het project.": [
+"Chez DWK Welding, nous savons l’importance de l’assurance qualité en soudage. Nous vous aidons à mettre en œuvre tous les niveaux de l’ISO 3834, pour des soudures constantes et fiables, quelle que soit la complexité du projet.",
+"At DWK Welding we understand the importance of quality assurance in welding. We support you in implementing every level of ISO 3834, so your welds are consistent and reliable regardless of project complexity."
+],
+"PED – Drukapparatuurrichtlijn": [
+"PED – Directive équipements sous pression",
+"PED – Pressure Equipment Directive"
+],
+"Voor projecten met drukapparatuur is naleving van de PED van cruciaal belang. Onze experts begeleiden u bij het implementeren van de vereiste procedures om te voldoen aan de strenge eisen van de Drukapparatuurrichtlijn.": [
+"Pour les projets d’équipements sous pression, le respect de la PED est crucial. Nos experts vous accompagnent dans la mise en place des procédures requises pour satisfaire aux exigences strictes de la directive.",
+"For projects involving pressure equipment, compliance with the PED is crucial. Our experts guide you in implementing the procedures needed to meet the strict requirements of the Pressure Equipment Directive."
+],
+"Bij DWK Welding streven we ernaar om de hoogste normen van laskwaliteit te handhaven en u te voorzien van de nodige begeleiding om te voldoen aan specifieke normen die relevant zijn voor uw industrie. Vertrouw op ons voor deskundig advies en professionele ondersteuning op maat van uw projectbehoeften.": [
+"Chez DWK Welding, nous visons à maintenir les plus hauts niveaux de qualité de soudage et à vous apporter l’accompagnement nécessaire pour respecter les normes propres à votre secteur. Comptez sur nous pour des conseils d’expert et un soutien professionnel adapté à vos projets.",
+"At DWK Welding we strive to maintain the highest standards of weld quality and give you the guidance needed to meet the standards relevant to your industry. Rely on us for expert advice and professional support tailored to your project needs."
+],
+"Speciaal toevoegmateriaal": [
+"Métal d’apport spécial",
+"Special filler metals"
+],
+"Projectspecifiek toevoegmateriaal": [
+"Métal d’apport spécifique au projet",
+"Project-specific filler metals"
+],
+"DWK Welding is tevens gespecialiseerd in projectspecifieke lasdraad zoals bijvoorbeeld voor het oplassen, ook wel hardfacing genoemd.": [
+"DWK Welding est aussi spécialisée dans les fils de soudage spécifiques aux projets, par exemple pour le rechargement, aussi appelé hardfacing.",
+"DWK Welding also specialises in project-specific welding wire, for example for build-up welding, also called hardfacing."
+],
+"Hardfacing is een metaalbewerkingsproces waarbij harder materiaal op een basismetaal wordt aangebracht. Het wordt door middel van gespecialiseerde laselektroden of lasdraden aan het basismateriaal gelast.": [
+"Le rechargement dur est un procédé où un matériau plus dur est déposé sur un métal de base, à l’aide d’électrodes ou de fils de soudage spécialisés.",
+"Hardfacing is a metalworking process in which a harder material is applied to a base metal. It is welded onto the base material using specialised electrodes or welding wires."
+],
+"De experten van DWK-Welding hebben de expertise om het juiste speciaal toevoegmateriaal te selecteren voor jouw specifieke toepassing.": [
+"Les experts de DWK-Welding savent sélectionner le métal d’apport spécial adapté à votre application.",
+"DWK-Welding’s experts have the know-how to select the right special filler metal for your specific application."
+],
+"We hebben heel wat speciale toevoegmaterialen standaard op stock liggen en kunnen daardoor erg snel uitleveren.": [
+"Nous avons de nombreux métaux d’apport spéciaux en stock et pouvons donc livrer très rapidement.",
+"We keep many special filler metals in stock as standard, so we can deliver very quickly."
+],
+"Meer informatie gewenst? DWK Welding Solutions, steeds tot uw dienst!": [
+"Besoin de plus d’informations ? DWK Welding Solutions, toujours à votre service !",
+"Want more information? DWK Welding Solutions, always at your service!"
+],
+"Toevoegmaterialen": [
+"Métaux d’apport",
+"Filler metals"
 ]
 };
