@@ -85,7 +85,7 @@ project: {tab: 'service', t: 'Projectondersteuning', b: [
   ['band', [['p', 'Onze klanten bevinden zich in erg diverse sectoren. Hierdoor hebben we de nodige expertise opgebouwd om snel en accuraat te handelen. Denk onder andere aan deze sectoren:'], ['ul', ['Mastenbouw', 'Offshore constructies', 'Piping projecten', 'Industriegebouwen', 'Kranen', 'Nucleaire industrie', 'Politie (Speciale Eenheden)', 'Waterbouwwerken']]]],
   ask('Projectondersteuning nodig? DWK Welding Solutions, steeds tot uw dienst!')]},
 atelier: {tab: 'service', t: 'Eigen service-atelier', b: [
-  ['h', 'Onderhoud, herstelling en kalibratie van lastoestellen en toortsen van alle merken!'],
+  ['lead', 'Onderhoud, herstelling en kalibratie van lastoestellen en toortsen van alle merken!'],
   ['row', I('atelier-1'), [['h3', 'Onderhoud en herstelling van lasapparaten'],
     ['p', 'Bij DWK Welding zijn we gespecialiseerd in het onderhoud en de herstelling van alle soorten lasapparaten, plasmasnijders, lastoortsen, … in ons eigen atelier.'],
     ['p', 'Het is van cruciaal belang om lasapparaten regelmatig te onderhouden om potentiële problemen te identificeren en ongeplande stilstand te voorkomen. Schoonmaken en controleren van interne en externe onderdelen vergroot de levensduur van de lastoestellen. Het is minstens even belangrijk de bedrading, kabels en slangen ook te controleren op mogelijke beschadigingen of gebreken.'],
