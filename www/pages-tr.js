@@ -2275,5 +2275,9 @@ window.PGX={
 "Toevoegmaterialen": [
 "Métaux d’apport",
 "Filler metals"
+],
+"Opleidingen": [
+"Formations",
+"Training"
 ]
 };

@@ -388,7 +388,7 @@ a:['We are happy to advise you on buying a',[['lasapparaten','new welding machin
 function aboutHTML(){const a=AB[L]||AB.nl;
  return `<div class="about"><h2>${esc(a.t)}</h2><p>${esc(a.i)}</p>
  <div class="about-cols"><div><h3>${esc(a.w[0])}</h3><p>${esc(a.w[1])}</p><ul>${a.w[2].map(x=>`<li><a class="l" href="#${x[0]}">${esc(x[1])}</a></li>`).join('')}</ul></div>
- <div><h3>${esc(a.s[0])}</h3><p>${esc(a.s[1])}</p><ul>${a.s[2].map(x=>`<li><a class="l" href="#service">${esc(x)}</a></li>`).join('')}</ul></div></div>
+ <div><h3>${esc(a.s[0])}</h3><p>${esc(a.s[1])}</p><ul>${a.s[2].map((x,i)=>`<li><a class="l" href="#${['ndo','opleidingen','normen','project','kwal'][i]}">${esc(x)}</a></li>`).join('')}</ul></div></div>
  <p>${esc(a.k)}</p><p>${esc(a.a[0])} ${a.a[1].map(x=>`<a class="l" href="#${x[0]}">${esc(x[1])}</a>`).join(', ')},…</p>
  <a class="btn" href="#contact">${esc(a.c)}</a></div>`}
 

@@ -363,6 +363,8 @@ toevoegproj: {tab: 'service', t: 'Speciaal toevoegmateriaal', b: [
     ['p', 'De experten van DWK-Welding hebben de expertise om het juiste speciaal toevoegmateriaal te selecteren voor jouw specifieke toepassing.'],
     ['p', 'We hebben heel wat speciale toevoegmaterialen standaard op stock liggen en kunnen daardoor erg snel uitleveren.']]],
   ['tiles', [['img/t-toevoeg.jpg', 'Toevoegmaterialen', 'toevoeg']]],
-  ask('Meer informatie gewenst? DWK Welding Solutions, steeds tot uw dienst!')]}
+  ask('Meer informatie gewenst? DWK Welding Solutions, steeds tot uw dienst!')]},
+opleidingen: {tab: 'service', t: 'Opleidingen', b: [
+  ['tiles', [[I('vt-1'), 'Opleiding Visueel Lasinspecteur', 'vt'], [I('ewf'), 'Opleiding IWT', 'iwt']]]]}
 };
 })();
