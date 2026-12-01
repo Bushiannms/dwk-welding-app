@@ -1699,5 +1699,497 @@ window.PGX={
 "Contacteer de onderzoekers van DWK-Welding!": [
 "Contactez les inspecteurs de DWK-Welding !",
 "Contact the DWK-Welding inspectors!"
+],
+"Afschuinen met vertrouwen!": [
+"Chanfreiner en toute confiance !",
+"Bevel with confidence!"
+],
+"Een goede las begint bij een perfecte voorbereiding. Daarom kiest DWK Welding resoluut voor kwaliteit als het op afschuinapparatuur aankomt. Als exclusief distributeur van Promotech bieden wij u een uitgebreid gamma geavanceerde machines voor het afschuinen van platen en buizen.": [
+"Une bonne soudure commence par une préparation parfaite. C’est pourquoi DWK Welding mise résolument sur la qualité en matière de chanfreinage. Distributeur exclusif de Promotech, nous vous proposons une large gamme de machines avancées pour chanfreiner tôles et tubes.",
+"A good weld starts with perfect preparation. That’s why DWK Welding firmly chooses quality when it comes to bevelling equipment. As exclusive distributor of Promotech, we offer you a wide range of advanced machines for bevelling plates and pipes."
+],
+"Of het nu gaat om het aanbrengen van een V-naad, een radius of een dubbele afschuining: Promotech-machines leveren constant nauwkeurige resultaten – snel, veilig en zonder warmte-invloeden of vervorming.": [
+"Qu’il s’agisse d’un chanfrein en V, d’un rayon ou d’un double chanfrein, les machines Promotech donnent des résultats toujours précis – rapidement, en sécurité et sans apport de chaleur ni déformation.",
+"Whether you need a V-groove, a radius or a double bevel, Promotech machines deliver consistently accurate results – fast, safe and without heat influence or distortion."
+],
+"DWK Welding begeleidt u in elke stap van het aankoopproces: van demonstratie en technisch advies tot opleiding en dienst na verkoop. Onze jarenlange ervaring in de lassector stelt ons in staat om machines aan te bevelen die écht passen bij uw toepassingen en productieproces.": [
+"DWK Welding vous accompagne à chaque étape de l’achat : de la démonstration et du conseil technique à la formation et au service après-vente. Nos nombreuses années d’expérience dans le soudage nous permettent de recommander des machines vraiment adaptées à vos applications et à votre production.",
+"DWK Welding guides you through every step of the purchase: from demonstration and technical advice to training and after-sales service. Our years of experience in welding let us recommend machines that truly fit your applications and production process."
+],
+"Contacteer ons voor meer informatie": [
+"Contactez-nous pour plus d’infos",
+"Contact us for more information"
+],
+"Demo Promotech Scorpio lastractor": [
+"Démo du tracteur de soudage Promotech Scorpio",
+"Promotech Scorpio welding tractor demo"
+],
+"Demo Promotech Dragon HS & Hypertherm Powermax 125": [
+"Démo Promotech Dragon HS & Hypertherm Powermax 125",
+"Promotech Dragon HS & Hypertherm Powermax 125 demo"
+],
+"Kemppi Minarc M auto is een premium draagbare MIG/MAG-machine voor professionals, hobby-lassers en ambachtelijke lassers. Hij is licht van gewicht, heeft een vermogen van 220 ampère, zorgt voor uitstekende lasresultaten en heeft een nauwkeurige ontsteking.": [
+"Le Kemppi Minarc M Auto est un poste MIG/MAG portable haut de gamme pour professionnels, amateurs et artisans soudeurs. Léger, d’une puissance de 220 A, il offre d’excellents résultats et un amorçage précis.",
+"Kemppi Minarc M Auto is a premium portable MIG/MAG machine for professionals, hobby welders and craft welders. It is lightweight, delivers 220 amps, produces excellent welding results and has precise ignition."
+],
+"Dit toestel positioneert zich perfect tussen de gekende instap- en professionele reeksen en brengen geavanceerde lastechnologie binnen handbereik van een breder publiek.": [
+"Cet appareil se situe parfaitement entre les gammes d’entrée et professionnelles connues, et rend la technologie de soudage avancée accessible à un plus large public.",
+"This machine sits perfectly between the well-known entry-level and professional ranges and brings advanced welding technology within reach of a wider audience."
+],
+"Overal inzetbaar": [
+"Utilisable partout",
+"Use it anywhere"
+],
+"De Kemppi Minarc M is een eenfasige MIG/MAG-machine van 110 V/230 V die een indrukwekkend vermogen levert in een compacte, draagbare behuizing. Met twee modellen die slechts 11 en 12 kg wegen en een vermogen tot 220 A leveren, biedt het een van de beste vermogen-gewichtsverhoudingen in zijn klasse. Dankzij de nauwkeurige digitale regeling van de draadaanvoer en het brede aanbod aan lasmaterialen en lascurves zijn tal van hoogwaardige lastoepassingen mogelijk. De Minarc M is speciaal ontworpen voor gebruik op locatie en beschikt over een robuuste behuizing en een zeer sterk metalen draadaanvoermechanisme.": [
+"Le Kemppi Minarc M est un poste MIG/MAG monophasé 110 V/230 V qui offre une puissance impressionnante dans un boîtier compact et portable. Avec deux modèles de seulement 11 et 12 kg et jusqu’à 220 A, il offre l’un des meilleurs rapports puissance/poids de sa catégorie. Grâce à la régulation numérique précise du dévidage et au large choix de matériaux et de courbes de soudage, de nombreuses applications de qualité sont possibles. Le Minarc M est conçu pour le travail sur chantier, avec un boîtier robuste et un mécanisme de dévidage métallique très solide.",
+"The Kemppi Minarc M is a single-phase 110 V/230 V MIG/MAG machine that delivers impressive power in a compact, portable housing. With two models weighing just 11 and 12 kg and delivering up to 220 A, it offers one of the best power-to-weight ratios in its class. Precise digital wire-feed control and a wide range of filler materials and welding curves make many high-quality applications possible. The Minarc M is designed for on-site use, with a rugged housing and a very strong metal wire-feed mechanism."
+],
+"Puls, euroconnector of koeler nodig?": [
+"Besoin de pulsé, d’un euroconnecteur ou d’un refroidisseur ?",
+"Need pulse, a euro connector or a cooler?"
+],
+"Wilt u meer controle over de koeling en extra veelzijdigheid in uw lasprocessen? De Minarc M 223P gaat een stap verder met puls-lasfuncties, een euro-connector en een optionele koeler.": [
+"Vous voulez plus de contrôle sur le refroidissement et plus de polyvalence ? Le Minarc M 223P va plus loin avec des fonctions de soudage pulsé, un euroconnecteur et un refroidisseur en option.",
+"Want more control over cooling and extra versatility in your welding? The Minarc M 223P goes a step further with pulse welding functions, a euro connector and an optional cooler."
+],
+"Daarmee is deze machine bij uitstek geschikt voor productieomgevingen waar consistentie en hoogwaardige afwerking centraal staan.": [
+"Il est donc particulièrement adapté aux environnements de production où la constance et une finition de qualité sont essentielles.",
+"That makes it ideal for production environments where consistency and high-quality finishing are key."
+],
+"Kenmerken Kemppi Minarc M Auto:": [
+"Caractéristiques Kemppi Minarc M Auto :",
+"Kemppi Minarc M Auto features:"
+],
+"Krachtige 220 ampère MIG/MAG PFC, 1-fase, 110V/120V en 220V/240V": [
+"Puissant MIG/MAG 220 A PFC, monophasé, 110V/120V et 220V/240V",
+"Powerful 220 A MIG/MAG PFC, single-phase, 110V/120V and 220V/240V"
+],
+"Professionele laskwaliteit met digitale boogregeling": [
+"Qualité professionnelle avec régulation numérique de l’arc",
+"Professional weld quality with digital arc control"
+],
+"Uitgebreid lasprogramma menu voor Fe, Ss, Al, CuSi, gevulde draad en gasloze lasdraden 0,6/0,8/0,9/1,0/1,2": [
+"Menu de programmes complet pour Fe, Ss, Al, CuSi, fil fourré et fil sans gaz 0,6/0,8/0,9/1,0/1,2",
+"Extensive welding program menu for Fe, Ss, Al, CuSi, cored wire and gasless wire 0.6/0.8/0.9/1.0/1.2"
+],
+"5 geheugenkanalen": [
+"5 canaux mémoire",
+"5 memory channels"
+],
+"Kleuren-lcd, grafisch navigatiescherm": [
+"Écran LCD couleur de navigation graphique",
+"Colour LCD graphical navigation screen"
+],
+"Draadin- en doorvoer, gasspoeling, hot start, kratervulling, inclusief nastroomfuncties": [
+"Engagement et avance du fil, purge gaz, hot start, remplissage de cratère, post-gaz inclus",
+"Wire inch and feed, gas purge, hot start, crater fill, including post-flow functions"
+],
+"Robuust metalen draadaanvoermechanisme en aandrijfrol met dubbele groef": [
+"Mécanisme de dévidage métallique robuste et galet à double gorge",
+"Rugged metal wire-feed mechanism and double-groove drive roll"
+],
+"Geschikt voor gebruik met primaire kabels tot 100 m lengte": [
+"Utilisable avec des câbles primaires jusqu’à 100 m",
+"Suitable for use with primary cables up to 100 m long"
+],
+"Kant-en-klare las packages": [
+"Packs de soudage prêts à l’emploi",
+"Ready-to-weld packages"
+],
+"Toevoegdraden ø: massieve Fe-draad": [
+"Fils d’apport ø : fil plein Fe",
+"Filler wires ø: solid Fe wire"
+],
+"Fe-gevulde draad": [
+"Fil fourré Fe",
+"Fe cored wire"
+],
+"Draadhaspel max. ø": [
+"Bobine max. ø",
+"Wire spool max. ø"
+],
+"Beschermgassen": [
+"Gaz de protection",
+"Shielding gases"
+],
+"CO₂, Ar, Ar + CO₂ gemengd": [
+"CO₂, Ar, mélange Ar + CO₂",
+"CO₂, Ar, Ar + CO₂ mixed"
+],
+"Aansluiting toorts": [
+"Raccord torche",
+"Torch connection"
+],
+"Vaste aansluiting": [
+"Raccord fixe",
+"Fixed connection"
+],
+"Aantal lascurves": [
+"Nombre de courbes de soudage",
+"Number of welding curves"
+],
+"Pulslassen": [
+"Soudage pulsé",
+"Pulse welding"
+],
+"Nee": [
+"Non",
+"No"
+],
+"Waterkoeling": [
+"Refroidissement par eau",
+"Water cooling"
+],
+"Gewicht (inclusief pistool en kabels)": [
+"Poids (pistolet et câbles compris)",
+"Weight (incl. gun and cables)"
+],
+"Eigenschappen Kemppi Minarc M 223 Auto": [
+"Caractéristiques Kemppi Minarc M 223 Auto",
+"Kemppi Minarc M 223 Auto specifications"
+],
+"Consistent laswerk, zonder zelf voortdurend achter de toorts te staan!": [
+"Des soudures constantes, sans devoir rester en permanence derrière la torche !",
+"Consistent welding without having to stand behind the torch all the time!"
+],
+"Recent mochten we een demo geven met de Promotech Scorpio (battery), een draadloze, programmeerbare lastractor die efficiëntie en constante laskwaliteit combineert.": [
+"Nous avons récemment fait une démo avec le Promotech Scorpio (battery), un tracteur de soudage sans fil et programmable qui combine efficacité et qualité constante.",
+"We recently gave a demo of the Promotech Scorpio (battery), a cordless, programmable welding tractor that combines efficiency with consistent weld quality."
+],
+"Met de Scorpio programmeer je eenvoudig het gewenste laspatroon. Of het nu gaat om continu lassen, steeklassen of zelfs lassen met dubbele toorts: de Scorpio doet het werk nauwkeurig en gecontroleerd.": [
+"Avec le Scorpio, vous programmez facilement le motif de soudage souhaité. Soudage continu, soudage par points ou même à double torche : le Scorpio travaille avec précision et contrôle.",
+"With the Scorpio you easily program the welding pattern you need. Whether continuous welding, stitch welding or even welding with two torches: the Scorpio does the job accurately and under control."
+],
+"Enkele troeven op een rij:": [
+"Quelques atouts :",
+"Key advantages:"
+],
+"Volledig draadloos dankzij de krachtige 18V-accu.": [
+"Entièrement sans fil grâce à la puissante batterie 18 V.",
+"Fully cordless thanks to the powerful 18V battery."
+],
+"Programmeerbare laspatronen met instelbare las- en spronglengtes.": [
+"Motifs de soudage programmables avec longueurs de soudure et de saut réglables.",
+"Programmable welding patterns with adjustable weld and skip lengths."
+],
+"Automatische snelheidsregeling voor een constante warmte-inbreng en gelijkmatige lasrupsen.": [
+"Régulation automatique de la vitesse pour un apport de chaleur constant et des cordons réguliers.",
+"Automatic speed control for constant heat input and even weld beads."
+],
+"Vierwielaandrijving met magnetische tractie voor een stabiele verplaatsing.": [
+"Quatre roues motrices à traction magnétique pour un déplacement stable.",
+"Four-wheel drive with magnetic traction for stable travel."
+],
+"Optioneel ook beschikbaar met pendeloscillator voor slingerlassen.": [
+"Disponible en option avec oscillateur pendulaire pour le soudage oscillé.",
+"Optionally available with a pendulum oscillator for weave welding."
+],
+"Het resultaat? Meer reproduceerbaarheid, minder nabewerking en een efficiënter gebruik van toevoegmateriaal.": [
+"Le résultat ? Plus de reproductibilité, moins de finition et une utilisation plus efficace du métal d’apport.",
+"The result? More repeatability, less post-processing and more efficient use of filler metal."
+],
+"Las- en snijtractoren": [
+"Tracteurs de soudage et de coupage",
+"Welding and cutting tractors"
+],
+"Benieuwd wat de Promotech Scorpio voor jouw productieproces kan betekenen? Contacteer ons gerust voor meer informatie of een demonstratie!": [
+"Curieux de savoir ce que le Promotech Scorpio peut apporter à votre production ? Contactez-nous pour plus d’infos ou une démonstration !",
+"Curious what the Promotech Scorpio can do for your production? Contact us for more information or a demonstration!"
+],
+"Contacteer ons voor een demo": [
+"Contactez-nous pour une démo",
+"Contact us for a demo"
+],
+"Dikke platen afschuinen, geen probleem met de Promotech Dragon HS en Hypertherm Powermax 125": [
+"Chanfreiner des tôles épaisses ? Aucun problème avec le Promotech Dragon HS et l’Hypertherm Powermax 125",
+"Bevelling thick plates? No problem with the Promotech Dragon HS and Hypertherm Powermax 125"
+],
+"Recent mochten we een demo geven met de Promotech Dragon HS, uitgerust met een krachtige Hypertherm Powermax 125.": [
+"Nous avons récemment fait une démo avec le Promotech Dragon HS, équipé d’un puissant Hypertherm Powermax 125.",
+"We recently gave a demo of the Promotech Dragon HS, fitted with a powerful Hypertherm Powermax 125."
+],
+"In de video zie je hoe een dikke staalplaat nauwkeurig onder een hoek wordt afgesneden.": [
+"La vidéo montre la découpe précise en biais d’une tôle d’acier épaisse.",
+"The video shows a thick steel plate being cut accurately at an angle."
+],
+"De combinatie van beide toestellen zorgt voor:": [
+"La combinaison des deux appareils assure :",
+"The combination of both machines gives you:"
+],
+"Gecontroleerd en stabiel snijden dankzij de digitale snelheidsregeling van de Dragon HS.": [
+"Une découpe contrôlée et stable grâce à la régulation numérique de vitesse du Dragon HS.",
+"Controlled, stable cutting thanks to the Dragon HS digital speed control."
+],
+"Krachtige plasmasnijprestaties met de Hypertherm Powermax 125.": [
+"Des performances de découpe plasma puissantes avec l’Hypertherm Powermax 125.",
+"Powerful plasma cutting performance with the Hypertherm Powermax 125."
+],
+"Nauwkeurig afschuinen tot 45°.": [
+"Un chanfreinage précis jusqu’à 45°.",
+"Accurate bevelling up to 45°."
+],
+"Efficiënt werken, ook bij zware industriële toepassingen.": [
+"Un travail efficace, même pour les applications industrielles lourdes.",
+"Efficient work, even in heavy industrial applications."
+],
+"Een sterke combinatie voor wie regelmatig dikke platen moet snijden en voorbereiden voor laswerk!": [
+"Une combinaison solide pour qui doit régulièrement découper et préparer des tôles épaisses au soudage !",
+"A strong combination for anyone who regularly cuts thick plates and prepares them for welding!"
+],
+"Plasmasnijden": [
+"Découpe plasma",
+"Plasma cutting"
+],
+"Meer weten over de mogelijkheden? Contacteer ons gerust voor een demonstratie.": [
+"Envie d’en savoir plus ? Contactez-nous pour une démonstration.",
+"Want to know more? Contact us for a demonstration."
+],
+"Hoe Forena met de DWK Lascobot meer kwaliteit haalt uit elke operator, en elke operator meer laat doen": [
+"Comment Forena tire plus de qualité de chaque opérateur, et en fait faire plus à chacun, avec le Lascobot DWK",
+"How Forena gets more quality from every operator, and lets every operator do more, with the DWK Lascobot"
+],
+"Forena vzw in Menen is een maatwerkbedrijf met ruim 850 medewerkers, waarvan een groot deel mensen met een afstand tot de arbeidsmarkt. In hun metaalafdeling combineren ze een lasrobot, 12 manuele lastoestellen en een gloednieuwe DWK Lascobot. Het resultaat: hogere output, constante kwaliteit en meer inclusieve inzetbaarheid op de werkvloer.": [
+"Forena asbl à Menin est une entreprise de travail adapté de plus de 850 collaborateurs, dont une grande partie éloignée du marché du travail. Dans leur atelier métal, ils combinent un robot de soudage, 12 postes manuels et un tout nouveau Lascobot DWK. Résultat : plus de production, une qualité constante et une organisation du travail plus inclusive.",
+"Forena vzw in Menen is a social enterprise with over 850 employees, many of them at a distance from the labour market. In their metal department they combine a welding robot, 12 manual welding machines and a brand-new DWK Lascobot. The result: higher output, consistent quality and a more inclusive workplace."
+],
+"Productieverantwoordelijken Metaal, Forena vzw, Menen": [
+"Responsables production Métal, Forena asbl, Menin",
+"Production managers Metal, Forena vzw, Menen"
+],
+"Forena vzw ontstond op 1 januari 2025 uit de fusie van maatwerkbedrijven 't Veer (Menen) en Sowepo (Poperinge). Met vestigingen in Menen en Poperinge biedt Forena zinvolle en duurzame tewerkstelling aan mensen die extra ondersteuning nodig hebben. De metaalafdeling in Menen is een volwaardige productie-eenheid met laswerk, plaatbewerking, CNC-ponsen en plooien, gecertificeerd volgens EN1090. Toen DWK Welding de Lascobot introduceerde als scharnierpunt tussen manueel lassen en volledige robotisering, zag Forena meteen de meerwaarde. Niet alleen voor de productiviteit, maar ook voor de manier waarop ze hun medewerkers kunnen inzetten.": [
+"Forena asbl est née le 1er janvier 2025 de la fusion des entreprises de travail adapté ’t Veer (Menin) et Sowepo (Poperinge). Avec des sites à Menin et Poperinge, Forena offre un emploi utile et durable à des personnes ayant besoin d’un soutien supplémentaire. L’atelier métal de Menin est une unité de production complète : soudage, tôlerie, poinçonnage CNC et pliage, certifiée EN1090. Quand DWK Welding a présenté le Lascobot comme charnière entre soudage manuel et robotisation complète, Forena en a tout de suite vu l’intérêt, pour la productivité mais aussi pour la manière d’employer ses collaborateurs.",
+"Forena vzw was formed on 1 January 2025 from the merger of the social enterprises ’t Veer (Menen) and Sowepo (Poperinge). With sites in Menen and Poperinge, Forena provides meaningful, lasting employment for people who need extra support. The metal department in Menen is a full production unit with welding, sheet metal work, CNC punching and bending, certified to EN1090. When DWK Welding introduced the Lascobot as the link between manual welding and full robotisation, Forena saw the added value immediately — not only for productivity, but also for how they can deploy their employees."
+],
+"Een Lascobot kan met 1 operator ongeveer het werk doen van 1,8 lassers. Maar dan met een perfecte kwaliteit. Forena zorgt dat iedere persoon aangepast werk krijgt, waardoor ook een niet-lasser actief kan zijn.": [
+"Un Lascobot avec 1 opérateur fait à peu près le travail de 1,8 soudeur, mais avec une qualité parfaite. Forena veille à ce que chacun reçoive un travail adapté, si bien qu’un non-soudeur peut aussi être actif.",
+"One Lascobot with 1 operator does roughly the work of 1.8 welders, but with perfect quality. Forena makes sure everyone gets suitable work, so even a non-welder can contribute."
+],
+"Productieverantwoordelijke Metaal, Forena vzw": [
+"Responsable production Métal, Forena asbl",
+"Production manager Metal, Forena vzw"
+],
+"De Lascobot past perfect binnen de missie van Forena: mensen inschakelen op een manier die aansluit bij hun mogelijkheden. Doordat de Lascobot het lasproces stuurt en bewaakt, kan een medewerker zonder traditionele lasvaardigheden toch een waardevolle rol spelen in het productieproces. Laden, positioneren, controleren: taken die aansluiten bij een breder profiel van medewerkers.": [
+"Le Lascobot s’inscrit parfaitement dans la mission de Forena : employer les gens selon leurs capacités. Comme le Lascobot pilote et surveille le soudage, un collaborateur sans compétences classiques en soudage peut jouer un rôle utile dans la production : charger, positionner, contrôler, des tâches adaptées à un profil plus large.",
+"The Lascobot fits Forena’s mission perfectly: employing people in a way that matches their abilities. Because the Lascobot controls and monitors the welding process, an employee without traditional welding skills can still play a valuable role in production. Loading, positioning, checking: tasks that suit a wider range of employees."
+],
+"Hogere productiviteit": [
+"Productivité accrue",
+"Higher productivity"
+],
+"Meer output met minder manuele lasuren": [
+"Plus de production avec moins d’heures de soudage manuel",
+"More output with fewer manual welding hours"
+],
+"De DWK Lascobot is opgebouwd rond een Universal Robots UR10e cobot, gekoppeld aan een Kemppi X5 stroombron. Die combinatie brengt het beste van twee werelden samen: de flexibele, veilige bewegingsvrijheid van een collaboratieve robot en de lasnauwkeurigheid van een professionele Kemppi stroombron. Waar vroeger een ervaren lasser continu aanwezig moest zijn, volstaat nu 1 operator om de Lascobot te begeleiden. Dat levert een productiviteitswinst van circa 80% ten opzichte van volledig manueel lassen, zonder dat er extra personeel nodig is.": [
+"Le Lascobot DWK est construit autour d’un cobot Universal Robots UR10e couplé à une source Kemppi X5. Cette combinaison réunit le meilleur des deux mondes : la liberté de mouvement flexible et sûre d’un robot collaboratif et la précision d’une source Kemppi professionnelle. Là où un soudeur expérimenté devait être présent en permanence, 1 opérateur suffit désormais pour accompagner le Lascobot. Cela représente un gain de productivité d’environ 80 % par rapport au soudage entièrement manuel, sans personnel supplémentaire.",
+"The DWK Lascobot is built around a Universal Robots UR10e cobot paired with a Kemppi X5 power source. That combination brings together the best of both worlds: the flexible, safe freedom of movement of a collaborative robot and the welding accuracy of a professional Kemppi power source. Where an experienced welder used to be present all the time, 1 operator is now enough to supervise the Lascobot. That gives a productivity gain of around 80% compared with fully manual welding, without extra staff."
+],
+"Eenvoudige programmatie": [
+"Programmation simple",
+"Simple programming"
+],
+"Teachen: iedereen een programmamaker": [
+"Apprentissage : chacun devient programmeur",
+"Teaching: everyone can program"
+],
+"Een van de opvallendste voordelen van de Lascobot is hoe laagdrempelig de programmatie is. Via de teachmethode worden lasprogramma's aangemaakt door de robot fysiek door de gewenste beweging te leiden. Geen complexe code, geen langdurige opleiding. Nico Slosse, productieverantwoordelijke met een breed takenpakket, neemt de programmatie er als vanzelfsprekend bij op. Maar de eenvoud van het systeem gaat verder: intussen maakt ook Didier, de chef-lasser, zelf programma's aan. En zelfs andere medewerkers op de werkvloer volgen.": [
+"L’un des grands atouts du Lascobot est la simplicité de sa programmation. Avec la méthode d’apprentissage, on crée les programmes en guidant physiquement le robot dans le mouvement voulu. Pas de code complexe, pas de longue formation. Nico Slosse, responsable de production aux tâches variées, s’en charge naturellement. Et cela va plus loin : Didier, le chef soudeur, crée désormais lui-même ses programmes, et d’autres collaborateurs suivent.",
+"One of the Lascobot’s most striking advantages is how easy it is to program. With the teach method, welding programs are created by physically guiding the robot through the desired movement. No complex code, no long training. Nico Slosse, a production manager with a wide range of tasks, takes on the programming as a matter of course. And it goes further: Didier, the head welder, now creates programs himself too, and other employees on the floor are following."
+],
+"Gecertificeerde lassers": [
+"Soudeurs certifiés",
+"Certified welders"
+],
+"DWK als erkend examencentrum bij DNV": [
+"DWK, centre d’examen agréé DNV",
+"DWK as an approved DNV examination centre"
+],
+"DWK Welding is een erkend DNV examencentrum voor lasserskwalificaties. De lasinspecteurs van DWK voeren de keuringen uit op de vertrouwde werkvloer van Forena. Dankzij de vertrouwde omgeving, de eigen machines en de gekende collega's kunnen medewerkers met een afstand tot de arbeidsmarkt hun officieel lascertificaat behalen onder de best mogelijke omstandigheden. Voor Forena, dat werkt volgens EN 1090, zijn gecertificeerde lassers en operatoren een essentiële voorwaarde om aan de norm te voldoen.": [
+"DWK Welding est un centre d’examen agréé DNV pour les qualifications de soudeurs. Les inspecteurs DWK réalisent les épreuves dans l’atelier familier de Forena. Grâce à cet environnement connu, leurs propres machines et des collègues familiers, des personnes éloignées du marché du travail peuvent obtenir leur certificat officiel dans les meilleures conditions. Pour Forena, qui travaille selon EN 1090, des soudeurs et opérateurs certifiés sont indispensables pour respecter la norme.",
+"DWK Welding is an approved DNV examination centre for welder qualifications. DWK’s welding inspectors carry out the tests on Forena’s familiar shop floor. Thanks to the familiar setting, their own machines and known colleagues, employees at a distance from the labour market can earn their official welding certificate under the best possible conditions. For Forena, working to EN 1090, certified welders and operators are essential to meet the standard."
+],
+"Constante laskwaliteit": [
+"Qualité de soudage constante",
+"Consistent weld quality"
+],
+"Menselijk toezicht, machinale precisie": [
+"Supervision humaine, précision machine",
+"Human supervision, machine precision"
+],
+"Manueel lassen is afhankelijk van de dag, de vermoeidheid en de ervaring van de lasser. De Lascobot schakelt die variatie uit. Elke las wordt uitgevoerd met dezelfde parameters, dezelfde snelheid en dezelfde nauwkeurigheid. Voor Forena, dat werkt onder EN1090-certificering, is die voorspelbaarheid essentieel voor de kwaliteitsborging richting klanten.": [
+"Le soudage manuel dépend du jour, de la fatigue et de l’expérience du soudeur. Le Lascobot élimine cette variation. Chaque soudure est réalisée avec les mêmes paramètres, la même vitesse et la même précision. Pour Forena, certifiée EN1090, cette prévisibilité est essentielle pour l’assurance qualité envers ses clients.",
+"Manual welding depends on the day, the welder’s fatigue and experience. The Lascobot removes that variation. Every weld is made with the same parameters, speed and accuracy. For Forena, working under EN1090 certification, that predictability is essential for quality assurance towards customers."
+],
+"Medewerkers bij Forena": [
+"Collaborateurs chez Forena",
+"Employees at Forena"
+],
+"Productiviteit vs. manueel": [
+"Productivité vs. manuel",
+"Productivity vs. manual"
+],
+"Gecertificeerd laswerk": [
+"Soudage certifié",
+"Certified welding"
+],
+"Voor mezelf is de programmatie zo eenvoudig dat naast mezelf ook mensen op de werkvloer zelf programma's kunnen maken via teachen. Zelfs Didier, onze chef-lasser, programmeert intussen zelf.": [
+"La programmation est si simple qu’en plus de moi, des collaborateurs de l’atelier créent eux-mêmes des programmes par apprentissage. Même Didier, notre chef soudeur, programme désormais lui-même.",
+"Programming is so easy that besides me, people on the shop floor create programs themselves by teaching. Even Didier, our head welder, now programs himself."
+],
+"De combinatie van een lasrobot, 12 manuele lastoestellen en de Lascobot geeft Forena een flexibel en schaalbaar productieapparaat. Eenvoudige series gaan naar de Lascobot, complexer maatwerk blijft manueel of gaat naar de robot. DWK Welding ondersteunde Forena niet alleen bij de keuze en installatie, maar ook bij de integratie in de bestaande werkvloer en werkprocessen. Het verhaal van Forena toont aan dat technologie en inclusie geen tegenstelling zijn. Met de juiste lasoplossing van DWK Welding worden ze elkaars versterking.": [
+"La combinaison d’un robot, de 12 postes manuels et du Lascobot donne à Forena un outil de production flexible et évolutif. Les séries simples vont au Lascobot, le sur-mesure plus complexe reste manuel ou va au robot. DWK Welding a accompagné Forena dans le choix et l’installation, mais aussi dans l’intégration dans l’atelier et les processus existants. L’histoire de Forena montre que technologie et inclusion ne s’opposent pas : avec la bonne solution DWK Welding, elles se renforcent.",
+"The combination of a welding robot, 12 manual machines and the Lascobot gives Forena a flexible, scalable production setup. Simple series go to the Lascobot; more complex custom work stays manual or goes to the robot. DWK Welding supported Forena not only with the choice and installation, but also with integration into the existing shop floor and processes. Forena’s story shows that technology and inclusion are not opposites. With the right welding solution from DWK Welding, they strengthen each other."
+],
+"Kemppi te gast bij Forena": [
+"Kemppi en visite chez Forena",
+"Kemppi visits Forena"
+],
+"De installatie bij Forena bleef niet onopgemerkt. Artturi Salmela, verantwoordelijk voor automatisatie bij Kemppi Finland, kwam samen met Martijn Lesscher, Solution Engineer Robotics bij Kemppi Benelux, de cobot-opstelling ter plaatse bekijken. Samen met Oskar Vandenbroecke van DWK kregen ze een rondleiding op de werkvloer van Forena. Het bezoek bevestigt dat de samenwerking tussen DWK, Kemppi en Forena verder reikt dan een gewone leveranciersrelatie. Het is een praktijkcase die ook op internationaal niveau de aandacht trekt.": [
+"L’installation chez Forena n’est pas passée inaperçue. Artturi Salmela, responsable de l’automatisation chez Kemppi Finlande, est venu voir l’installation avec Martijn Lesscher, Solution Engineer Robotics chez Kemppi Benelux. Avec Oskar Vandenbroecke de DWK, ils ont visité l’atelier de Forena. Cette visite confirme que la collaboration entre DWK, Kemppi et Forena va au-delà d’une simple relation fournisseur : c’est un cas pratique qui attire l’attention au niveau international.",
+"The installation at Forena did not go unnoticed. Artturi Salmela, head of automation at Kemppi Finland, came to see the cobot set-up with Martijn Lesscher, Solution Engineer Robotics at Kemppi Benelux. Together with Oskar Vandenbroecke of DWK, they were given a tour of Forena’s shop floor. The visit confirms that the cooperation between DWK, Kemppi and Forena goes beyond an ordinary supplier relationship. It is a practical case that draws attention internationally."
+],
+"Bij DWK vertrekken we altijd vanuit de situatie van de klant. Niet een product verkopen en vertrekken, maar meedenken over hoe een bedrijf zijn lasproductiviteit écht kan verhogen. Dat kan via de juiste apparatuur, via mechanisatie of automatisatie, maar evengoed via opleiding, certificering of ondersteuning door onze ingenieurs. Bij Forena komen al die elementen samen. Dat is precies het soort partnerschap waar wij voor staan, en waar we verder in willen groeien.": [
+"Chez DWK, nous partons toujours de la situation du client. Pas vendre un produit et partir, mais réfléchir avec lui à la façon d’augmenter vraiment sa productivité en soudage. Par le bon matériel, la mécanisation ou l’automatisation, mais aussi par la formation, la certification ou le soutien de nos ingénieurs. Chez Forena, tous ces éléments se rejoignent. C’est exactement le type de partenariat que nous défendons et que nous voulons développer.",
+"At DWK we always start from the customer’s situation. Not selling a product and leaving, but thinking along about how a company can truly increase its welding productivity. That can be through the right equipment, mechanisation or automation, but just as well through training, certification or support from our engineers. At Forena all of those come together. That is exactly the kind of partnership we stand for, and want to grow further."
+],
+"Gebruikte producten en diensten": [
+"Produits et services utilisés",
+"Products and services used"
+],
+"Integratiebegeleiding": [
+"Accompagnement à l’intégration",
+"Integration support"
+],
+"Lasserskwalificaties ISO 9606-1": [
+"Qualifications de soudeurs ISO 9606-1",
+"Welder qualifications ISO 9606-1"
+],
+"Operatorkwalificaties ISO 14732": [
+"Qualifications d’opérateurs ISO 14732",
+"Operator qualifications ISO 14732"
+],
+"Technisch advies": [
+"Conseil technique",
+"Technical advice"
+],
+"Wil je ook efficiënter en kwalitatiever lassen? Laat je gegevens achter en we nemen snel contact met je op om samen de mogelijkheden te bekijken.": [
+"Vous aussi, vous voulez souder plus efficacement et avec plus de qualité ? Laissez vos coordonnées et nous vous contactons rapidement pour étudier les possibilités ensemble.",
+"Want to weld more efficiently and with higher quality too? Leave your details and we’ll contact you quickly to look at the options together."
+],
+"Hoe Vuylsteke Constructie bijdroeg aan het Prinses Elisabeth energie-eiland, met DWK als partner op drie niveaus": [
+"Comment Vuylsteke Constructie a contribué à l’île énergétique Princesse Élisabeth, avec DWK comme partenaire à trois niveaux",
+"How Vuylsteke Constructie contributed to the Princess Elisabeth energy island, with DWK as partner on three levels"
+],
+"Familiebedrijf Vuylsteke Constructie uit Ledegem produceerde 95 J-Tubes voor het eerste kunstmatige energie-eiland ter wereld. Een project dat niet alleen vroeg om de juiste machines, maar ook om betere processen, hogere kwaliteit én toegang tot nieuwe marktniches. DWK Welding was op alle drie de vlakken de aangewezen partner.": [
+"L’entreprise familiale Vuylsteke Constructie de Ledegem a produit 95 J-Tubes pour la première île énergétique artificielle au monde. Un projet qui demandait non seulement les bonnes machines, mais aussi de meilleurs processus, une qualité supérieure et l’accès à de nouvelles niches. Sur ces trois plans, DWK Welding était le partenaire tout désigné.",
+"Family business Vuylsteke Constructie from Ledegem produced 95 J-Tubes for the world’s first artificial energy island. A project that required not only the right machines, but also better processes, higher quality and access to new market niches. DWK Welding was the right partner on all three fronts."
+],
+"Zaakvoerder Vuylsteke constructie, Ledegem": [
+"Gérant Vuylsteke constructie, Ledegem",
+"Managing director Vuylsteke constructie, Ledegem"
+],
+"Wanneer netbeheerder Elia via consortium TM Edison (met offshore-specialisten DEME en Jan De Nul) op zoek gaat naar een partner voor cruciale onderdelen van het Prinses Elisabeth energie-eiland, verwacht je geen West-Vlaamse KMO in de shortlist. Toch was het Vuylsteke Constructie dat de opdracht binnenhaalde. En dat lukte mede omdat DWK Welding hen op drie essentiële niveaus ondersteunde.": [
+"Quand le gestionnaire de réseau Elia, via le consortium TM Edison (avec les spécialistes offshore DEME et Jan De Nul), cherche un partenaire pour des éléments cruciaux de l’île énergétique Princesse Élisabeth, on n’attend pas une PME de Flandre occidentale sur la liste. C’est pourtant Vuylsteke Constructie qui a remporté le contrat, notamment parce que DWK Welding l’a soutenue à trois niveaux essentiels.",
+"When grid operator Elia, through the TM Edison consortium (with offshore specialists DEME and Jan De Nul), looks for a partner for crucial parts of the Princess Elisabeth energy island, you wouldn’t expect a West Flemish SME on the shortlist. Yet Vuylsteke Constructie won the contract — partly because DWK Welding supported them on three essential levels."
+],
+"De opdracht was veeleisend: 95 J-Tubes produceren.": [
+"La mission était exigeante : produire 95 J-Tubes.",
+"The job was demanding: producing 95 J-Tubes."
+],
+"Stalen kabeldoorvoeren van 14,7 meter lang en 11,5 ton zwaar, met een tolerantie van amper 2 à 3 millimeter. Elke beslissing rond materiaal, proces en kwaliteitsbewaking had rechtstreekse impact op het eindresultaat.": [
+"Des passages de câbles en acier de 14,7 mètres de long et 11,5 tonnes, avec une tolérance d’à peine 2 à 3 millimètres. Chaque décision sur le matériau, le procédé et le contrôle qualité avait un impact direct sur le résultat final.",
+"Steel cable ducts 14.7 metres long and weighing 11.5 tonnes, with a tolerance of just 2 to 3 millimetres. Every decision about material, process and quality control had a direct impact on the end result."
+],
+"Net als bij Vuylsteke Constructie zit er bij DWK Welding een schat aan expertise in lastechniek en -optimalisatie. We streven beiden naar dezelfde graad van perfectie en afwerking.": [
+"Comme chez Vuylsteke Constructie, DWK Welding dispose d’une grande expertise en technique et optimisation du soudage. Nous visons tous deux le même niveau de perfection et de finition.",
+"Just like Vuylsteke Constructie, DWK Welding has a wealth of expertise in welding technology and optimisation. We both strive for the same level of perfection and finish."
+],
+"DWK Welding ondersteunde Vuylsteke Constructie op drie niveaus:": [
+"DWK Welding a soutenu Vuylsteke Constructie à trois niveaux :",
+"DWK Welding supported Vuylsteke Constructie on three levels:"
+],
+"Hoger rendement": [
+"Meilleur rendement",
+"Higher output"
+],
+"Meer output met dezelfde moeite": [
+"Plus de production avec le même effort",
+"More output with the same effort"
+],
+"Via de mechanisatie van het lasproces met tracks introduceerde DWK een aanpak waarbij lange, repetitieve lassen geautomatiseerd en consistent uitgevoerd worden. Gecombineerd met de Kobelco metaalgevulde lasdraden (Japanse kwaliteit, geproduceerd in Nederland, met een zeer stabiele lasboog en hoge neersmeltsnelheid) kon Vuylsteke Constructie sneller werken zonder in te boeten op precisie. Minder herwerking, kortere doorlooptijden en 95 J-Tubes op tijd afgeleverd.": [
+"Grâce à la mécanisation du soudage avec des rails, DWK a introduit une approche où les soudures longues et répétitives sont automatisées et réalisées de façon constante. Combinée aux fils fourrés métalliques Kobelco (qualité japonaise, produits aux Pays-Bas, avec un arc très stable et un taux de dépôt élevé), Vuylsteke Constructie a pu travailler plus vite sans perdre en précision. Moins de reprises, des délais plus courts et 95 J-Tubes livrés à temps.",
+"By mechanising the welding process with tracks, DWK introduced an approach where long, repetitive welds are automated and made consistently. Combined with Kobelco metal-cored wires (Japanese quality, made in the Netherlands, with a very stable arc and high deposition rate), Vuylsteke Constructie could work faster without losing precision. Less rework, shorter lead times and 95 J-Tubes delivered on time."
+],
+"Betere kwaliteit": [
+"Meilleure qualité",
+"Better quality"
+],
+"Betere producten én beter opgeleide mensen": [
+"De meilleurs produits et des personnes mieux formées",
+"Better products and better-trained people"
+],
+"De Kemppi X5 watergekoelde lasapparaten zorgden voor laswerk met de allerhoogste precisie, zelfs bij intensief gebruik in uitdagende omstandigheden. Maar kwaliteit zit ook in de mensen. DWK biedt opleidingen aan zoals de cursus Visueel Lasinspecteur en de opleiding tot International Welding Technologist (IWT), die voor het eerst van start gaat in september 2026. Daarmee groeien lassers en technici door naar een hoger niveau. Waar nodig kunnen lasingenieurs van DWK ook ter plaatse ondersteunen bij complexe projecten.": [
+"Les postes Kemppi X5 refroidis par eau ont permis des soudures d’une très grande précision, même en usage intensif dans des conditions difficiles. Mais la qualité tient aussi aux personnes. DWK propose des formations comme Inspecteur visuel de soudure et International Welding Technologist (IWT), qui démarre pour la première fois en septembre 2026. Soudeurs et techniciens progressent ainsi vers un niveau supérieur. Si nécessaire, les ingénieurs DWK peuvent aussi intervenir sur place pour des projets complexes.",
+"Kemppi X5 water-cooled welding machines delivered welds of the highest precision, even with intensive use in demanding conditions. But quality is also about people. DWK offers training such as the Visual Welding Inspector course and the International Welding Technologist (IWT) programme, starting for the first time in September 2026. That lets welders and technicians grow to a higher level. Where needed, DWK welding engineers can also provide on-site support for complex projects."
+],
+"Nieuwe sectoren": [
+"Nouveaux secteurs",
+"New sectors"
+],
+"Toegang tot offshore, drukapparatuur en andere marktniches": [
+"Accès à l’offshore, aux équipements sous pression et à d’autres niches",
+"Access to offshore, pressure equipment and other market niches"
+],
+"Het Vuylsteke-verhaal illustreert perfect hoe DWK bedrijven helpt om actief te worden in veeleisende marktsegmenten zoals offshore of drukapparatuur. De juiste certificeringen, de juiste apparatuur en de juiste begeleiding openden voor Vuylsteke Constructie deuren naar projecten van een ongeziene schaal. Van een lokaal lasbedrijf naar leverancier voor een Europees energie-infrastructuurproject.": [
+"L’histoire de Vuylsteke illustre parfaitement comment DWK aide les entreprises à se lancer sur des marchés exigeants comme l’offshore ou les équipements sous pression. Les bonnes certifications, le bon matériel et le bon accompagnement ont ouvert à Vuylsteke Constructie des projets d’une ampleur inédite. D’un atelier de soudage local à un fournisseur d’un projet européen d’infrastructure énergétique.",
+"The Vuylsteke story perfectly shows how DWK helps companies enter demanding market segments such as offshore or pressure equipment. The right certifications, the right equipment and the right guidance opened doors for Vuylsteke Constructie to projects of unprecedented scale. From a local welding company to a supplier for a European energy infrastructure project."
+],
+"J-Tubes geproduceerd": [
+"J-Tubes produits",
+"J-Tubes produced"
+],
+"Tolerantie op 14 m lengte": [
+"Tolérance sur 14 m de long",
+"Tolerance over 14 m length"
+],
+"Wanneer we de koppen bij elkaar steken, komen we tot oplossingen die de efficiëntie verhogen zonder in te boeten aan kwaliteit.": [
+"Quand nous réfléchissons ensemble, nous trouvons des solutions qui augmentent l’efficacité sans sacrifier la qualité.",
+"When we put our heads together, we find solutions that increase efficiency without compromising quality."
+],
+"Het project bevestigt de meerwaarde van DWK als volwaardige lastechnische partner. Niet enkel een leverancier van apparatuur, maar een partner die meedenkt over rendement, kwaliteit en strategische groei. Precies dat onderscheidt DWK Welding van de concurrentie.": [
+"Le projet confirme la valeur ajoutée de DWK comme partenaire complet en soudage. Pas seulement un fournisseur de matériel, mais un partenaire qui réfléchit au rendement, à la qualité et à la croissance stratégique. C’est précisément ce qui distingue DWK Welding de la concurrence.",
+"The project confirms DWK’s added value as a full welding engineering partner. Not just an equipment supplier, but a partner that thinks along about output, quality and strategic growth. That is exactly what sets DWK Welding apart from the competition."
+],
+"Kemppi X5 watergekoeld": [
+"Kemppi X5 refroidi par eau",
+"Kemppi X5 water-cooled"
+],
+"Kobelco metaalgevulde lasdraad": [
+"Fil fourré métallique Kobelco",
+"Kobelco metal-cored wire"
+],
+"Mechanisatie via tracks": [
+"Mécanisation par rails",
+"Mechanisation with tracks"
+],
+"Visueel Lasinspecteur (opleiding)": [
+"Inspecteur visuel de soudure (formation)",
+"Visual Welding Inspector (training)"
+],
+"Nieuws": [
+"Actualités",
+"News"
+],
+"Klant aan het woord: Forena en de DWK Lascobot": [
+"Témoignage client : Forena et le Lascobot DWK",
+"Customer story: Forena and the DWK Lascobot"
+],
+"Klant aan het woord: Vuylsteke Constructie en het Prinses Elisabeth energie-eiland": [
+"Témoignage client : Vuylsteke Constructie et l’île énergétique Princesse Élisabeth",
+"Customer story: Vuylsteke Constructie and the Princess Elisabeth energy island"
+],
+"Nieuw: Kemppi Minarc M 223 Auto": [
+"Nouveau : Kemppi Minarc M 223 Auto",
+"New: Kemppi Minarc M 223 Auto"
 ]
 };
