@@ -846,7 +846,7 @@ window.PGX={
 ],
 "Inox beitspasta": [
 "Pâte de décapage inox",
-"Stainless steel pickling paste"
+"Stainless pickling paste"
 ],
 "Inox sproeibeits met ingebouwde ontvetter. Ideaal voor grotere oppervlaktes": [
 "Spray de décapage inox avec dégraissant intégré. Idéal pour les grandes surfaces",
@@ -2279,5 +2279,85 @@ window.PGX={
 "Opleidingen": [
 "Formations",
 "Training"
+],
+"Anti-spat wanden": [
+"Parois anti-projections",
+"Anti-spatter walls"
+],
+"DWK cobot": [
+"Cobot DWK",
+"DWK cobot"
+],
+"Demo op aanvraag": [
+"Démo sur demande",
+"Demo on request"
+],
+"Halfautomaat lasdraad": [
+"Fil MIG/MAG",
+"MIG/MAG wire"
+],
+"Inox sproeibeits": [
+"Spray de décapage inox",
+"Stainless pickling spray"
+],
+"KUA afzuigarm": [
+"Bras d’aspiration KUA",
+"KUA extraction arm"
+],
+"Kemppi integratie": [
+"Intégration Kemppi",
+"Kemppi integration"
+],
+"MMA elektroden": [
+"Électrodes MMA",
+"MMA electrodes"
+],
+"MOST Pyxar laserlashelm": [
+"Masque laser MOST Pyxar",
+"MOST Pyxar laser welding helmet"
+],
+"MOST laserbril": [
+"Lunettes laser MOST",
+"MOST laser glasses"
+],
+"Roteerbare halzen": [
+"Cols rotatifs",
+"Rotating necks"
+],
+"Ruimtelijke afzuiging": [
+"Aspiration ambiante",
+"Ambient extraction"
+],
+"SAW draad en flux": [
+"Fil et flux SAW",
+"SAW wire and flux"
+],
+"TIG lasstaven": [
+"Baguettes TIG",
+"TIG rods"
+],
+"Tafelmodel": [
+"Modèle de table",
+"Bench model"
+],
+"Verlengde toortsen": [
+"Torches rallongées",
+"Extended torches"
+],
+"Ø16 lichte toepassingen": [
+"Ø16 applications légères",
+"Ø16 light duty"
+],
+"Ø22 middelzwaar": [
+"Ø22 moyen",
+"Ø22 medium duty"
+],
+"Ø28 zwaar": [
+"Ø28 lourd",
+"Ø28 heavy duty"
+],
+"Hardfacing": [
+"Rechargement dur",
+"Hardfacing"
 ]
 };
