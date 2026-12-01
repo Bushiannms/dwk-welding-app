@@ -34,7 +34,7 @@ a{color:inherit}
 button,input,select,textarea{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;padding:calc(8px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 8px max(16px,env(safe-area-inset-left));background:#fff;border-bottom:3px solid var(--blue)}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#333}.logo svg{width:64px;height:64px;flex:none}.logo-t{display:flex;flex-direction:column;line-height:1}.logo-t b{font-size:38px;font-weight:800;letter-spacing:.5px}.logo-t small{font-size:15px;font-weight:500;margin-top:3px;letter-spacing:.2px;white-space:nowrap}@media(max-width:390px){.logo{gap:8px}.logo svg{width:56px;height:56px}.logo-t b{font-size:33px}.logo-t small{font-size:13px}}@media(max-width:340px){.logo svg{width:48px;height:48px}.logo-t b{font-size:28px}.logo-t small{font-size:11.5px}}
+.logo{display:flex;align-items:center}.logo img{display:block;height:64px;width:auto}@media(max-width:390px){.logo img{height:56px}}@media(max-width:340px){.logo img{height:48px}}
 header a{flex:1;display:flex}
 .lang{display:flex;gap:2px;background:var(--gray);border-radius:4px;padding:3px}
 .lang button{border:0;background:none;min-width:40px;min-height:38px;border-radius:3px;font-weight:700;font-size:14px;letter-spacing:.08em;cursor:pointer;color:var(--ink)}
@@ -121,7 +121,7 @@ nav a[aria-current=page]{color:var(--blue)}
 </head>
 <body>
 <header>
-  <a href="#home" class="logo" aria-label="DWK Welding Solutions"><svg viewBox="18 22 520 520" aria-hidden="true"><g transform="translate(18 22)"><circle cx="280" cy="272" r="250" fill="#4b99d9"/><path d="M400 440 L505 500 L470 395 Z" fill="#4b99d9"/><path d="M175 168 Q175 130 213 130 L352 130 Q390 130 390 168 L390 322 A107.5 107.5 0 0 1 175 322 Z" fill="#fff"/><rect x="152" y="190" width="261" height="36" rx="4" fill="#fff"/><rect x="207" y="198" width="150" height="80" fill="#4b99d9"/></g></svg><span class="logo-t"><b>DWK</b><small>welding solutions</small></span></a>
+  <a href="#home" class="logo" aria-label="DWK Welding Solutions"><img src="img/logo-dwk.png" alt="DWK welding solutions" width="587" height="240"></a>
   <div class="lang" role="group" aria-label="Taal / Langue / Language">
     <button data-l="nl">NL</button><button data-l="fr">FR</button><button data-l="en">EN</button>
   </div>
