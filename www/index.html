@@ -12,6 +12,7 @@
 <link rel="manifest" href="manifest.json">
 <meta name="apple-mobile-web-app-title" content="DWK">
 <style>@font-face{font-family:'Mulish';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/mulish-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Mulish';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/mulish-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Mulish';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/mulish-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Mulish';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/mulish-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Mulish';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/mulish-latin-800-normal.woff2) format('woff2')}.promo{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:26px 22px 24px;background:var(--ink);color:#fff;text-decoration:none;border-top:5px solid var(--blue);border-radius:3px}.promo-ic{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--blue)}.promo-ic svg{width:28px;height:28px;fill:none;stroke:#fff;stroke-width:2;stroke-linejoin:round}.promo-tx b{display:block;font-size:21px;font-weight:800}.promo-tx span{display:block;font-size:16px;opacity:.88;margin-top:6px}.promo-go{margin-top:4px;padding:12px 22px;border-radius:3px;font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--blue)}.promo-go::after{content:" →"}.promo:active{opacity:.9}
+.about-band{margin-top:28px}.about h2{font-size:clamp(22px,5.4vw,30px);line-height:1.25;margin-bottom:18px}.about p{margin:0 0 16px;line-height:1.65}.about-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:24px 0 22px}.about-cols h3{color:var(--blue);font-size:21px;font-weight:600;margin:0 0 12px}.about-cols p{margin:0 0 4px}.about-cols ul{list-style:none;margin:0;padding:0}.about-cols{font-size:15px}.about-cols li{display:flex;gap:5px;line-height:1.5;margin:0 0 6px}.about-cols li::before{content:"\2013";color:var(--mute);flex:none}.about-cols a.l{overflow-wrap:anywhere;hyphens:auto}.about a.l{color:var(--blue);text-decoration:none}.about .btn{margin-top:8px}@media(max-width:330px){.about-cols{grid-template-columns:minmax(0,1fr)}}
 </style>
 <style>
 /* VOICE: dwk-welding.be in je broekzak: zakelijk, helder, technisch
@@ -144,6 +145,7 @@ nav a[aria-current=page]{color:var(--blue)}
       <span class="promo-go" data-i="promoBtn"></span>
     </a>
   </div>
+  <div class="grayband about-band"><div class="wrap" id="about"></div></div>
   <div class="wrap">
     <h2 data-i="gammaT"></h2>
     <div class="tiles" id="homeTiles"></div>
@@ -348,11 +350,34 @@ function detail(p){cur=p;$('dImg').src=`img/${p[1]}.jpg`;$('dT').textContent=p[3
   const wi=p[5].filter(m=>IMG[m]),no=p[5].filter(m=>!IMG[m]);
   $('dG').innerHTML=wi.map(m=>`<button class="prod" type="button" data-ask="${esc(p[3][L]+': '+m)}"><img src="img/p/${IMG[m]}.jpg" alt="${esc(m)}" loading="lazy"><b>${esc(m)}</b></button>`).join('');
   $('dG').hidden=!wi.length;$('dM').innerHTML=no.map(m=>`<li>${esc(m)}</li>`).join('');$('dM').hidden=!no.length;$('dWeb').href=S+p[2]}
+
+const AB={
+nl:{t:'Uw partner voor lasapparatuur, lastoebehoren en lastechnisch ingenieursbureau',i:'DWK Welding Solutions is een modern dynamisch bedrijf, met hoofdkantoor in Roeselare en bestaat uit twee divisies: DWK Welding en DWK Solutions',
+w:['DWK Welding','Een ruime keuze aan lasapparaten en lastoebehoren, onder andere:',[['lasapparaten','Kemppi lastoestellen'],['plasma','Hypertherm plasmasnijders'],['lastafels','Demmeler lastafels'],['laser','THEO laserlasapparaten'],['cobot','Lasautomatisering met COBOT'],['lashelmen','Lashelmen en laserlashelmen'],['toevoeg','Lasdraden en laselektroden']]],
+s:['DWK Solutions','Een gemotiveerd en innovatief lastechnisch ingenieursbureau dat gespecialiseerd is in:',['Niet destructief lasonderzoek','Opleidingen','Normeringen','Projectondersteuning','Lasserskwalificaties']],
+k:'We staan bekend om onze technische kennis, uitstekende service en grote stockvoorraad. We leveren dagelijks met onze eigen bestelwagens.',
+a:['We adviseren u graag bij de aankoop van een',[['lasapparaten','nieuw lastoestel'],['toortsen','lastoebehoren'],['plasma','plasmasnijder'],['lastafels','lastafel'],['cobot','lascobot'],['laser','laserlastoestel']]],c:'Contacteer ons'},
+fr:{t:'Votre partenaire en matériel de soudage, accessoires et bureau d’ingénierie en soudage',i:'DWK Welding Solutions est une entreprise moderne et dynamique, dont le siège est à Roulers, et qui se compose de deux divisions : DWK Welding et DWK Solutions',
+w:['DWK Welding','Un large choix de postes à souder et d’accessoires, entre autres :',[['lasapparaten','Postes à souder Kemppi'],['plasma','Découpeurs plasma Hypertherm'],['lastafels','Tables de soudage Demmeler'],['laser','Postes de soudage laser THEO'],['cobot','Automatisation du soudage avec COBOT'],['lashelmen','Masques de soudage et masques laser'],['toevoeg','Fils et électrodes de soudage']]],
+s:['DWK Solutions','Un bureau d’ingénierie en soudage motivé et innovant, spécialisé en :',['Contrôle non destructif des soudures','Formations','Normalisation','Accompagnement de projets','Qualifications de soudeurs']],
+k:'Nous sommes reconnus pour notre expertise technique, notre excellent service et notre grand stock. Nous livrons tous les jours avec nos propres camionnettes.',
+a:['Nous vous conseillons volontiers pour l’achat d’un',[['lasapparaten','nouveau poste à souder'],['toortsen','accessoires de soudage'],['plasma','découpeur plasma'],['lastafels','table de soudage'],['cobot','cobot de soudage'],['laser','poste de soudage laser']]],c:'Contactez-nous'},
+en:{t:'Your partner for welding equipment, welding accessories and welding engineering',i:'DWK Welding Solutions is a modern, dynamic company headquartered in Roeselare, made up of two divisions: DWK Welding and DWK Solutions',
+w:['DWK Welding','A wide choice of welding machines and accessories, including:',[['lasapparaten','Kemppi welding machines'],['plasma','Hypertherm plasma cutters'],['lastafels','Demmeler welding tables'],['laser','THEO laser welders'],['cobot','Welding automation with COBOT'],['lashelmen','Welding helmets and laser helmets'],['toevoeg','Welding wires and electrodes']]],
+s:['DWK Solutions','A motivated and innovative welding engineering office specialised in:',['Non-destructive weld testing','Training','Standards','Project support','Welder qualifications']],
+k:'We are known for our technical know-how, excellent service and large stock. We deliver daily with our own vans.',
+a:['We are happy to advise you on buying a',[['lasapparaten','new welding machine'],['toortsen','welding accessories'],['plasma','plasma cutter'],['lastafels','welding table'],['cobot','welding cobot'],['laser','laser welder']]],c:'Contact us'}};
+function aboutHTML(){const a=AB[L]||AB.nl;
+ return `<div class="about"><h2>${esc(a.t)}</h2><p>${esc(a.i)}</p>
+ <div class="about-cols"><div><h3>${esc(a.w[0])}</h3><p>${esc(a.w[1])}</p><ul>${a.w[2].map(x=>`<li><a class="l" href="#${x[0]}">${esc(x[1])}</a></li>`).join('')}</ul></div>
+ <div><h3>${esc(a.s[0])}</h3><p>${esc(a.s[1])}</p><ul>${a.s[2].map(x=>`<li><a class="l" href="#service">${esc(x)}</a></li>`).join('')}</ul></div></div>
+ <p>${esc(a.k)}</p><p>${esc(a.a[0])} ${a.a[1].map(x=>`<a class="l" href="#${x[0]}">${esc(x[1])}</a>`).join(', ')},…</p>
+ <a class="btn" href="#contact">${esc(a.c)}</a></div>`}
 function render(){document.documentElement.lang=L;
   document.querySelectorAll('[data-i]').forEach(e=>{e.textContent=t(e.dataset.i)});
   document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
   $('q').placeholder=t('search');$('q').setAttribute('aria-label',t('search'));
-  $('homeTiles').innerHTML=P.filter(p=>p[6]).map(tile).join('');
+  $('homeTiles').innerHTML=P.filter(p=>p[6]).map(tile).join('');$('about').innerHTML=aboutHTML();
   $('why').innerHTML=t('why').map(w=>`<div class="card"><h3>${esc(w[0])}</h3><p>${esc(w[1])}</p></div>`).join('');
   $('brands').innerHTML=BR.map(b=>`<span>${esc(b)}</span>`).join('');
   $('servs').innerHTML=SV.map(s=>`<div class="card"><h3>${esc(s[1][L])}</h3><p>${esc(s[2][L])}</p><div class="btns"><button class="btn" type="button" data-ask="${esc(s[1][L])}">${t('ask')}</button><a class="btn ghost" href="${S}${s[0]}" target="_blank" rel="noopener">${t('more')}</a></div></div>`).join('');
