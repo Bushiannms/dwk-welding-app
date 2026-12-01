@@ -2359,5 +2359,85 @@ window.PGX={
 "Hardfacing": [
 "Rechargement dur",
 "Hardfacing"
+],
+"Bedrijfsgegevens": [
+"Données de l’entreprise",
+"Company details"
+],
+"Bedrijfsnaam": [
+"Nom de l’entreprise",
+"Company name"
+],
+"Contactpersoon": [
+"Personne de contact",
+"Contact person"
+],
+"E-mailadres": [
+"Adresse e-mail",
+"Email address"
+],
+"Telefoonnummer": [
+"Téléphone",
+"Phone number"
+],
+"Factuuradres": [
+"Adresse de facturation",
+"Billing address"
+],
+"Postcode": [
+"Code postal",
+"Postcode"
+],
+"Woonplaats": [
+"Localité",
+"City"
+],
+"PO-nummer": [
+"Numéro de PO",
+"PO number"
+],
+"E-mailadres facturatie": [
+"E-mail de facturation",
+"Billing email"
+],
+"BTW-nummer": [
+"Numéro de TVA",
+"VAT number"
+],
+"Cursist": [
+"Participant",
+"Participant"
+],
+"Naam": [
+"Nom",
+"Name"
+],
+"Geboortedatum": [
+"Date de naissance",
+"Date of birth"
+],
+"Geboorteplaats": [
+"Lieu de naissance",
+"Place of birth"
+],
+"Telefoonnummer cursist": [
+"Téléphone du participant",
+"Participant phone"
+],
+"E-mailadres cursist": [
+"E-mail du participant",
+"Participant email"
+],
+"Opmerkingen": [
+"Remarques",
+"Comments"
+],
+"Vul de verplichte velden in (*).": [
+"Remplissez les champs obligatoires (*).",
+"Please fill in the required fields (*)."
+],
+"Verzenden": [
+"Envoyer",
+"Send"
 ]
 };

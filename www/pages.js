@@ -40,7 +40,7 @@ vt: {tab: 'service', t: 'Opleiding Visueel Lasinspecteur', b: [
   ['h3', 'Kostprijs opleiding'], ['p', '€ 1.695 excl. BTW – exclusief examen'],
   ['h3', 'Kostprijs examen'], ['p', '€ 945 excl. BTW – inclusief DNV certificaat 9712 (verplicht bij inschrijving)'],
   ['band', [['h3', 'Volgende lessenreeks'], ['p', 'DWK Welding Roeselare – Krommebeekpark 7, 8800 Roeselare'], ['p', 'Lessenreeks voorjaar 2027:'], ['ul', ['Dinsdag 16 februari', 'Dinsdag 23 februari', 'Dinsdag 2 maart', 'Dinsdag 9 maart', 'Dinsdag 16 maart', 'Examen: woensdag 17 maart']]]],
-  ask('Inschrijven voor de opleiding?', 'Inschrijven'),
+  ['signup', 'Opleiding Visueel Lasinspecteur'],
   ['gal', [I('vt-1'), I('vt-2'), I('vt-3'), I('vt-4'), I('vt-5'), I('vt-6')]]]},
 iwt: {tab: 'service', t: 'Opleiding IWT', b: [
   ['h', 'International Welding Technologist'],
@@ -68,7 +68,7 @@ iwt: {tab: 'service', t: 'Opleiding IWT', b: [
   ['ul', ['1. Hoger secundair onderwijs van elke categorie en elke subcategorie. Het onderwijs wordt gevolgd aan hogescholen, scholen, beroepsscholen en technische instituten die zijn erkend door het bevoegde ministerie (bijvoorbeeld Onderwijs, Arbeid, enz.) van de nationale overheid.', '2. De opleiding moet een opleiding zijn op het gebied van wetenschap, technologie en wiskunde (STM), mits deze ten minste de volgende vakken omvat: wiskunde, natuurkunde en scheikunde.', '3. STM-opleidingen die geen natuurkunde en scheikunde omvatten (wiskunde moet wel worden behandeld in het niveau 3-opleidingsprogramma, met directe toegang tot programma\'s op ISCED-niveau 6 of 7), kunnen worden aanvaard als de kandidaten ten minste twee jaar ervaring hebben in de metaalbewerking of op het gebied van lassen in de vijf jaar voorafgaand aan de aanvraag.', '4. Andere opleidingen dan STM Education kunnen worden geaccepteerd als aanvragers ten minste 5 jaar ervaring hebben in metaalbewerking of op het gebied van lassen in de laatste 8 jaar voorafgaand aan de aanvraag. Deze aanvragers moeten zich ervan bewust zijn dat de wiskunde dikwijls basiskennis is om het IWT-opleidingsprogramma te beginnen. Aanvragers moeten slagen voor het IWS 0-examen om te worden toegelaten tot het IWT-opleidingsprogramma.']],
   ['h3', 'Klachten'], ['p', 'Klachten over deze IWT opleiding kunnen overgemaakt worden aan het BLV.'],
   ['band', [['h3', 'Volgende lessenreeks'], ['p', 'DWK Welding Roeselare – Krommebeekpark 7, 8800 Roeselare'], ['ul', ['Start: donderdag 10 september 2026', 'Elke donderdag tot eind juni 2027, met uitzondering van schoolvakanties']]]],
-  ask('Inschrijven voor de opleiding?', 'Inschrijven'),
+  ['signup', 'Opleiding IWT'],
   ['gal', [I('vt-3'), I('vt-2'), I('vt-6')]]]},
 
 /* ---------- Ondersteuning ---------- */

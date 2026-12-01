@@ -22,6 +22,7 @@
 .pg .sl,.pg video{margin-bottom:30px}.pg-row{margin-bottom:10px}.pg-row>div>.sl{margin-top:4px}.pg-logo{display:block;width:min(200px,55%);height:auto;margin:10px 0 30px}.pg-row>div>h2:first-child,.pg-row>div>h3:first-child{margin-top:0}
 .models li.blogo{flex:0 0 auto;padding:0;background:#fff;border:1px solid var(--line);margin-bottom:6px}.models li.blogo img{display:block;height:56px;width:auto}
 .hours{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0;justify-content:stretch;background:#fff;border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:4px;box-shadow:0 2px 10px rgba(0,0,0,.06);padding:6px 16px;margin-top:6px;max-width:440px}.hours>*{padding:11px 0;border-bottom:1px solid var(--line)}.hours>*:nth-last-child(-n+2){border-bottom:0}.hours i{font-style:normal;color:var(--ink);font-weight:600}.hours b{font-weight:500;white-space:nowrap;text-align:right;color:#555}.hours .today{color:var(--blue);font-weight:800}
+.pg-form{background:#eef6fb;border-top:4px solid var(--blue);padding:20px 18px;margin:24px 0}.pg-form h2{margin:0 0 6px}.pf-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px}.pf-grid h4{grid-column:1/-1;margin:12px 0 0;color:var(--blue);font-size:16px}.pf-grid label{display:flex;flex-direction:column;gap:4px;font-size:13.5px;font-weight:600}.pf-grid label.full{grid-column:1/-1}.pf-grid input,.pf-grid textarea{font:inherit;font-size:16px;font-weight:400;padding:10px;border:1px solid #cfd8df;border-radius:3px;background:#fff;min-width:0}.pf-err{color:#c0392b;font-weight:600}.pg-form .btn{margin-top:14px}@media(max-width:360px){.pf-grid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <style>
 /* VOICE: dwk-welding.be in je broekzak: zakelijk, helder, technisch
@@ -455,6 +456,8 @@ let pgAsk='';const X=v=>{if(L==='nl'||typeof v!=='string')return v;const r=(wind
 function slide(x){if(typeof x==='string'&&x.includes('.mp4')){const[v,po]=x.split('|');return `<video src="${esc(v)}"${po?` poster="${esc(po)}"`:''} controls playsinline preload="metadata" style="margin:0"></video>`}const a=Array.isArray(x)?x:[x];return `<div class="sl">${a.map((s,i)=>`<img src="${esc(s)}" alt="" loading="lazy"${i?'':' class="on"'}>`).join('')}${a.length>1?`<span class="dots">${a.map((s,i)=>`<i${i?'':' class="on"'}></i>`).join('')}</span>`:''}</div>`}
 function blk(b){const k=b[0];
  if(k==='lead')return `<div class="pg-lead"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8V21h3.2l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.4-.5-.5-2.4z"/></svg><p>${esc(X(b[1]))}</p></div>`;
+ if(k==='signup'){const F=[['Bedrijfsgegevens'],['Bedrijfsnaam','bn'],['Contactpersoon','cp'],['E-mailadres','em',1],['Telefoonnummer','tel',1],['Factuuradres','fa'],['Postcode','pc'],['Woonplaats','wp'],['PO-nummer','po'],['E-mailadres facturatie','emf'],['BTW-nummer','btw'],['Cursist'],['Naam','cn',1],['Geboortedatum','gd'],['Geboorteplaats','gp'],['Telefoonnummer cursist','ct'],['E-mailadres cursist','ce'],['Opmerkingen','op']];
+ return `<form class="pg-form" data-course="${esc(b[1])}" novalidate><h2>${esc(X('Inschrijven'))}</h2><div class="pf-grid">${F.map(f=>f.length===1?`<h4>${esc(X(f[0]))}</h4>`:f[1]==='op'?`<label class="full">${esc(X(f[0]))}<textarea name="${f[1]}" rows="4"></textarea></label>`:`<label>${esc(X(f[0]))}${f[2]?' *':''}<input name="${f[1]}"${f[1]==='gd'?' type="date"':f[1].startsWith('e')||f[1]==='ce'?' type="email"':f[1]==='tel'||f[1]==='ct'?' type="tel"':''}${f[2]?' required':''}></label>`).join('')}</div><p class="pf-err" hidden>${esc(X('Vul de verplichte velden in (*).'))}</p><button class="btn" type="submit">${esc(X('Verzenden'))}</button></form>`}
  if(k==='logoimg')return `<img class="pg-logo" src="${esc(b[1])}" alt="" loading="lazy">`;
  if(k==='h')return `<h2>${esc(X(b[1]))}</h2>`;
  if(k==='h3')return `<h3>${esc(X(b[1]))}</h3>`;
@@ -532,6 +535,11 @@ let tm;function toast(s){const x=$('toast');x.textContent=s;x.classList.add('on'
 $('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('msg').textContent);toast(t('copied'))}catch(e){const r=document.createRange();r.selectNodeContents($('msg'));const s=getSelection();s.removeAllRanges();s.addRange(r)}});
 
 if(window.Capacitor){const n=document.querySelector('[data-i="install"]');if(n)n.style.display='none'}
+
+document.addEventListener('submit',e=>{const f=e.target.closest('.pg-form');if(!f)return;e.preventDefault();
+ const req=[...f.querySelectorAll('[required]')];const ok=req.every(i=>i.value.trim());f.querySelector('.pf-err').hidden=ok;if(!ok)return;
+ const lines=['Inschrijving: '+f.dataset.course,''];f.querySelectorAll('h4,label').forEach(el=>{if(el.tagName==='H4'){lines.push('',el.textContent.toUpperCase());return}const i=el.querySelector('input,textarea');if(i.value.trim())lines.push(el.firstChild.textContent.replace(' *','').trim()+': '+i.value.trim())});
+ location.href=`mailto:info@dwk-welding.be?subject=${encodeURIComponent('Inschrijving '+f.dataset.course)}&body=${encodeURIComponent(lines.join('\n'))}`});
 if(window.Capacitor&&Capacitor.Plugins&&Capacitor.Plugins.App){const A=Capacitor.Plugins.App;A.addListener('backButton',()=>{const h=location.hash.slice(1);if(history.length>1&&h&&h!=='home')history.back();else if(h&&h!=='home')location.hash='home';else A.exitApp()})}
 
 render();route();setInterval(status,60000);
