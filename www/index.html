@@ -506,7 +506,7 @@ function render(){document.documentElement.lang=L;
 const views=['home','producten','service','offerte','contact'];
 function route(){const h=location.hash.slice(1);const p=P.find(x=>x[0]===h);
   const pgk=!p&&PG[h]&&PG[h].tab?h:null;const v=p?'detail':pgk?'page':views.includes(h)?h:'home';if(p)detail(p);if(pgk){pgCur=pgk;page(pgk)}else pgCur=null;
-  ['home','producten','detail','page','service','offerte','contact'].forEach(x=>$('v-'+x).classList.toggle('on',x===v));
+  ['home','producten','detail','page','service','offerte','contact'].forEach(x=>$('v-'+x).classList.toggle('on',x===v));const ft=document.querySelector('footer');if(ft)ft.hidden=v==='contact';
   const tab=v==='detail'?'producten':v==='page'?PG[pgk].tab:v;
   document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   window.scrollTo(0,0)}
